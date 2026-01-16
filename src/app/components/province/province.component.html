@@ -1,0 +1,305 @@
+<div class="map-container">
+  <!-- MAP -->
+  <div #map id="map"></div>
+
+  <!-- BOUTONS SUR LA CARTE -->
+  <div class="positionbuttons">
+    <div class="d-flex w-100 gap-2">
+      <button class="btn btn-light flex-fill border border-warning shadow-lg" data-bs-toggle="modal"
+        data-bs-target="#EmploiModal" (click)="getDataIndicateurCiblageProvince('EMPLOI')">EMPLOI</button>
+      <button class="btn btn-light flex-fill border border-warning shadow-lg" data-bs-toggle="modal"
+        data-bs-target="#EDUCATIONModal" (click)="getDataIndicateurCiblageProvince('EDUCATION')">EDUCATION</button>
+      <button class="btn btn-light flex-fill border border-warning shadow-lg" data-bs-toggle="modal"
+        data-bs-target="#SANTEModal" (click)="getDataIndicateurCiblageProvince('SANTE')">SANTE</button>
+      <button class="btn btn-light flex-fill border border-warning shadow-lg" data-bs-toggle="modal"
+        data-bs-target="#EAUModal" (click)="getDataIndicateurCiblageProvince('EAU')">EAU</button>
+      <button class="btn btn-light flex-fill border border-warning shadow-lg" data-bs-toggle="modal"
+        data-bs-target="#MANTModal" (click)="getDataIndicateurCiblageProvince('MANT')">
+        MISE A NIVEAU TERRITORIALE
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal fade" id="EmploiModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Secteur emploi</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body bg-light">
+        <div class="row g-4">
+
+          <!-- ================= INDICATEURS ================= -->
+          <div class="col-xl-6">
+            <div class="card h-100 border-0 shadow-sm indicator-card">
+              <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-speedometer2 text-primary fs-5"></i>
+                <h6 class="mb-0 fw-bold">Indicateurs & État des lieux</h6>
+              </div>
+
+              <div class="card-body">
+                <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item" style="white-space: pre-line">
+
+                    {{dataIndicateursCiblageProv.Indicateur}}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= CIBLAGE ================= -->
+          <div class="col-xl-6">
+            <div class="card h-100 border-0 shadow-sm ciblage-card">
+              <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-bullseye text-danger fs-5"></i>
+                <h6 class="mb-0 fw-bold">Ciblage</h6>
+              </div>
+
+              <div class="card-body">
+                <ul class="list-group list-group-flush ciblage-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item" style="white-space: pre-line">
+
+                    {{dataIndicateursCiblageProv.Ciblage}}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-footer p-1 pe-2">
+        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="EDUCATIONModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog   modal-dialog-scrollable modal-xl">
+    <div class="modal-content">
+      <div class="modal-header ">
+        <h1 class="modal-title fs-5 " id="exampleModalLabel">Secteur éducation</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body bg-light">
+        <div class="row g-4">
+
+          <!-- ================= INDICATEURS ================= -->
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm indicator-card">
+              <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-speedometer2 text-primary fs-5"></i>
+                <h6 class="mb-0 fw-bold">Indicateurs & État des lieux</h6>
+              </div>
+
+              <div class="card-body">
+                <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item" style="white-space: pre-line">
+                    {{dataIndicateursCiblageProv.Indicateur}}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= CIBLAGE ================= -->
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm ciblage-card">
+              <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-bullseye text-danger fs-5"></i>
+                <h6 class="mb-0 fw-bold">Ciblage</h6>
+              </div>
+
+              <div class="card-body">
+                <ul class="list-group list-group-flush ciblage-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item" style="white-space: pre-line">
+                    {{dataIndicateursCiblageProv.Ciblage}}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-footer p-1 pe-2">
+        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="SANTEModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog   modal-dialog-scrollable modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Secteur santé</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body bg-light">
+        <div class="row g-4">
+
+          <!-- ================= INDICATEURS ================= -->
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm indicator-card">
+              <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-speedometer2 text-primary fs-5"></i>
+                <h6 class="mb-0 fw-bold">Indicateurs & État des lieux</h6>
+              </div>
+
+              <div class="card-body">
+                <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item" style="white-space: pre-line">
+                    {{dataIndicateursCiblageProv.Indicateur}}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= CIBLAGE ================= -->
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm ciblage-card">
+              <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-bullseye text-danger fs-5"></i>
+                <h6 class="mb-0 fw-bold">Ciblage</h6>
+              </div>
+
+              <div class="card-body">
+                <ul class="list-group list-group-flush ciblage-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item" style="white-space: pre-line">
+                    {{dataIndicateursCiblageProv.Ciblage}}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-footer p-1 pe-2">
+        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="EAUModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog   modal-dialog-scrollable modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Secteur eau</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body bg-light">
+        <div class="row g-4">
+
+          <!-- ================= INDICATEURS ================= -->
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm indicator-card">
+              <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-speedometer2 text-primary fs-5"></i>
+                <h6 class="mb-0 fw-bold">Indicateurs & État des lieux</h6>
+              </div>
+
+              <div class="card-body">
+                <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item" style="white-space: pre-line">
+                    {{dataIndicateursCiblageProv.Indicateur}}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= CIBLAGE ================= -->
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm ciblage-card">
+              <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-bullseye text-danger fs-5"></i>
+                <h6 class="mb-0 fw-bold">Ciblage</h6>
+              </div>
+
+              <div class="card-body">
+                <ul class="list-group list-group-flush ciblage-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item" style="white-space: pre-line">
+                    {{dataIndicateursCiblageProv.Ciblage}}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-footer p-1 pe-2">
+        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="MANTModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog   modal-dialog-scrollable modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Secteur mise à niveau territoriale</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body bg-light">
+        <div class="row g-4">
+
+          <!-- ================= INDICATEURS ================= -->
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm indicator-card">
+              <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-speedometer2 text-primary fs-5"></i>
+                <h6 class="mb-0 fw-bold">Indicateurs & État des lieux</h6>
+              </div>
+
+              <div class="card-body">
+                <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item" style="white-space: pre-line">
+                    {{dataIndicateursCiblageProv.Indicateur}}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= CIBLAGE ================= -->
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm ciblage-card">
+              <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-bullseye text-danger fs-5"></i>
+                <h6 class="mb-0 fw-bold">Ciblage</h6>
+              </div>
+
+              <div class="card-body">
+                <ul class="list-group list-group-flush ciblage-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item" style="white-space: pre-line">
+                    {{dataIndicateursCiblageProv.Ciblage}}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-footer p-1 pe-2">
+        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+</div>

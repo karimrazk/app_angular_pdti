@@ -5,9 +5,11 @@
 
 <!-- SIDEBAR -->
 <aside class="gov-sidebar " [class.open]="sidebarOpen">
-  <div class="sidebar-header">
-    <h6 class="mb-0">Tableau de Bord</h6>
-    <small>Administration</small>
+  <div class="sidebar-header text-center">
+    <img src="logo.png" alt="Logo PDTI" class="sidebar-logo-sm" />
+
+    <h6 class=" mb-0 mt-2">Région Guelmim Oued Noun</h6>
+    <small>Province Guelmim</small>
   </div>
 
   <ul class="nav flex-column px-3 mt-3">
@@ -18,7 +20,12 @@
         Accueil
       </a>
     </li>
-
+    <li class="nav-item">
+      <a class="nav-link" routerLink="/province" routerLinkActive="active" (click)="closeSidebarOnMobile()">
+        <i class="bi bi-geo"></i>
+        Province
+      </a>
+    </li>
     <li class="nav-item">
       <a class="nav-link" routerLink="/communes" routerLinkActive="active" (click)="closeSidebarOnMobile()">
         <i class="bi bi-geo-alt"></i>
@@ -26,11 +33,10 @@
       </a>
     </li>
 
-    <li class="nav-title">Provinces</li>
-    <li class="nav-item" *ngFor="let p of provinces">
-      <a class="nav-link" (click)="closeSidebarOnMobile()">
-        <i class="bi bi-geo-alt"></i>
-        {{ p }}
+    <li class="nav-item">
+      <a class="nav-link" routerLink="/tableau-indicateurs" routerLinkActive="active" (click)="closeSidebarOnMobile()">
+        <i class="bi bi-boxes"></i>
+        Tableau des indicateurs
       </a>
     </li>
   </ul>

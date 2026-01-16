@@ -1,0 +1,190 @@
+/* You can add global styles to this file, and also import other style files */
+@import "leaflet/dist/leaflet.css";
+
+:host {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+:host {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+}
+
+.commune-label {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: #000;
+  font-weight: bold;
+  font-size: 14px;
+  text-shadow: 0 0 3px #fff;
+}
+
+.commune-hover-tooltip {
+  background: rgba(255, 255, 255, 0.85);
+  color: #000;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.leaflet-interactive {
+  outline: none !important;
+}
+
+.commune-title-marker div {
+  font-size: 18px;
+  color: #000;
+}
+
+.map-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+/* Légende UI */
+.legend-etab-ui {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  z-index: 10000;
+  width: 300px;
+  background: rgba(255, 255, 255, 0.95);
+  color: rgb(13, 13, 13);
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+}
+
+.legend-etab-ui div strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+}
+
+.map-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  // padding-top: 40px;
+}
+
+/* Carte */
+#map {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Boutons au-dessus de la carte */
+.positionbuttons {
+  position: absolute;
+  top: 10px; /* 🔼 distance du haut */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 95%; /* largeur sur la carte */
+  z-index: 1000; /* AU-DESSUS de Leaflet */
+  pointer-events: auto;
+}
+
+.province-label-box {
+  transform: translate(8px, 8px) !important; // déplacement top-left
+}
+
+.province-label-text {
+  display: inline-block !important;
+  padding: 4px 10px !important;
+
+  font-weight: 700 !important;
+  font-size: 16px !important;
+
+  color: #111 !important;
+  background: rgba(255, 255, 255, 0.75) !important;
+  border-radius: 6px !important;
+
+  white-space: nowrap !important;
+  pointer-events: none !important;
+
+  text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff,
+    1px 1px 0 #fff;
+}
+.colorTransparont {
+  background-color: #fbfdff;
+}
+
+.cardLeft_overflow {
+  /* hauteur fixe */
+  overflow-y: auto; /* scroll vertical */
+  overflow-x: hidden;
+}
+.cardLeft_overflow::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cardLeft_overflow::-webkit-scrollbar-thumb {
+  background-color: rgb(255, 255, 255);
+  border-radius: 4px;
+}
+
+.cardLeft_overflow::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+// Model
+
+/* Cartes */
+.indicator-card .card-header {
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  border-left: 5px solid #0d6efd;
+}
+
+.ciblage-card .card-header {
+  background: linear-gradient(135deg, #fdecea, #ffffff);
+  border-left: 5px solid #dc3545;
+}
+
+/* Listes */
+.indicator-list li,
+.ciblage-list li {
+  font-size: 0.95rem;
+  padding: 0.75rem;
+  background-color: transparent;
+}
+
+/* Hover */
+.indicator-list li:hover,
+.ciblage-list li:hover {
+  background-color: #f8f9fa;
+}
+
+/* Icônes Bootstrap */
+.bi {
+  vertical-align: middle;
+}

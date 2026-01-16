@@ -3,6 +3,14 @@ body {
   font-family: "Segoe UI", system-ui, sans-serif;
   min-height: 100%;
 }
+app-eau {
+  flex: 1;
+  min-width: 0; // ⭐ OBLIGATOIRE
+}
+.layout {
+  display: flex;
+  height: 100vh;
+}
 
 /* Sidebar */
 .gov-sidebar {
@@ -70,17 +78,23 @@ main {
   background-color: #0f2a44;
   color: #ffffff;
 }
-.page-wrapper {
+/*.page-wrapper {
   width: 100%;
   min-height: 100vh;
 }
 
-/* Mobile */
+/* Mobile
 @media (max-width: 991px) {
   .page-wrapper {
     margin-left: 0;
   }
-}
+}*/
 .borderstylecolor {
   border-color: #0f2a44 !important;
+}
+.page-wrapper {
+  flex: 1; /* ⭐ prend l’espace restant */
+  min-width: 0; /* ⭐⭐⭐ OBLIGATOIRE pour Leaflet */
+  height: 100vh; /* hauteur FIXE */
+  overflow: hidden; /* empêche les recalculs */
 }

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <title>Leaflet – Clip Satellite par Commune</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="css/leaflet.css">
+
+    <style>
+      html,
+      body,
+      #map {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        background: white;
+      }
+
+    </style>
+  </head>
+
+  <body>
+
+    <div id="map"></div>
+
+    <script src="js/leaflet.js"></script>
+    <script src="data/communeprovinceGuelmim_1.js"></script>
+    <script src="https://unpkg.com/leaflet-image/leaflet-image.js"></script>
+
+    <script>
+      /* =========================
+         1. INITIALISATION MAP
+      ========================= */
+      var map = L.map('map', {
+        zoomControl: false,
+        minZoom: 10,
+        maxZoom: 19
+      }).fitBounds([
+        [28.37, -10.34],
+        [29.33, -8.58]
+      ]);
+
+      /* =========================
+         2. COUCHE SATELLITE
+      ========================= */
+      map.createPane('pane_sat');
+      map.getPane('pane_sat').style.zIndex = 400;
+
+      var satellite = L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+
+      ).addTo(map);
+
+      /* =========================
+         3. COUCHE COMMUNE (BORDURE)
+      ========================= */
+      map.createPane('pane_commune');
+      map.getPane('pane_commune').style.zIndex = 600;
+
+      var communeLayer = L.geoJSON(json_communeprovinceGuelmim_1, {
+        pane: 'pane_commune',
+        style: {
+          color: '#000000',
+          weight: 1,
+          fillOpacity: 0
+        }
+      }).addTo(map);
+
+      /* =========================
+         4. MASQUE INVERSE (CLIP)
+      ========================= */
+      map.createPane('pane_mask');
+      map.getPane('pane_mask').style.zIndex = 500;
+
+      // Polygone monde (lat, lng)
+      var world = [
+        [90, -180],
+        [90, 180],
+        [-90, 180],
+        [-90, -180]
+      ];
+
+      // Conversion GeoJSON -> Leaflet
+      function toLatLngRing(ring) {
+        return ring.map(function (pt) {
+          return [pt[1], pt[0]]; // lat, lng
+        });
+      }
+
+      var holes = [];
+
+      // Gestion Polygon & MultiPolygon
+      json_communeprovinceGuelmim_1.features.forEach(function (f) {
+
+        if (f.geometry.type === "Polygon") {
+          holes.push(toLatLngRing(f.geometry.coordinates[0]));
+        }
+
+        if (f.geometry.type === "MultiPolygon") {
+          f.geometry.coordinates.forEach(function (poly) {
+            holes.push(toLatLngRing(poly[0]));
+          });
+        }
+      });
+
+      // Création du masque
+      var mask = L.polygon(
+        [world].concat(holes),
+        {
+          pane: 'pane_mask',
+          fillColor: '#ffffff',
+          fillOpacity: 1,
+          stroke: false,
+          interactive: true
+        }
+      ).addTo(map);
+
+      /* =========================
+         5. ORDRE DES COUCHES
+      ========================= */
+      satellite.bringToBack();
+      mask.bringToFront();
+      communeLayer.bringToFront();
+
+      /* =========================
+         6. LIMITER LA CARTE À LA COMMUNE (OPTIONNEL)
+      ========================= */
+      map.setMaxBounds(communeLayer.getBounds());
+
+      /* =========================
+         7. MODE IMAGE (OPTIONNEL)
+      ========================= */
+      // map.dragging.disable();
+      // map.scrollWheelZoom.disable();
+      // map.doubleClickZoom.disable();
+      // map.keyboard.disable();
+
+
+
+    </script>
+
+  </body>
+
+</html>

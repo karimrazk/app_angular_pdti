@@ -5,7 +5,7 @@ body {
 
 /* Sidebar */
 .gov-sidebar {
-  width: 270px;
+  width: 200px;
   height: 100%;
   background-color: #0f2a44;
   color: #ffffff;
@@ -120,4 +120,21 @@ main {
   main {
     margin-left: 285px; /* largeur sidebar + marge */
   }
+}
+
+.sidebar-header {
+  padding: 1rem;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.sidebar-logo {
+  width: 90px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.sidebar-logo-sm {
+  width: 150px;
+  height: auto;
 }

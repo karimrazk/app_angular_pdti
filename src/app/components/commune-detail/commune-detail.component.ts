@@ -1,25 +1,60 @@
-import { Component, SimpleChanges } from '@angular/core';
-import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import {
+
+  AfterViewInit,
+  Component,
+  CUSTOM_ELEMENTS_SCHEMA,
+  ElementRef,
+  OnDestroy,
+  OnInit,
+  ViewChild
+} from '@angular/core';
+import { DomSanitizer } from '@angular/platform-browser';
 import { ActivatedRoute, RouterModule } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { DataServiceService } from '../../services/data-service.service';
 import { PROVINCE_GUELMIM } from '../../constants/app.constants';
+import { EauComponent } from '../eau/eau.component';
+import { EducationComponent } from '../education/education.component';
+import { SanteComponent } from '../sante/sante.component';
+import { EmploiComponent } from '../emploi/emploi.component';
+import { ManuComponent } from '../manu/manu.component';
 
 @Component({
   selector: 'app-commune-detail',
-  imports: [CommonModule, RouterModule],
+  standalone: true,
+  imports: [CommonModule, RouterModule, EauComponent, EducationComponent, SanteComponent, EmploiComponent, ManuComponent],
   templateUrl: './commune-detail.component.html',
   styleUrl: './commune-detail.component.scss'
-})
 
-export class CommuneDetailComponent {
+})
+export class CommuneDetailComponent implements OnInit, OnDestroy {
 
   activeTab: 'emploi' | 'education' | 'sante' | 'eau' | 'manu' = 'emploi';
 
-  mapUrl!: SafeResourceUrl;
-  selected: any = null;
-  provinceData: any = null;
+
+
   province = PROVINCE_GUELMIM;
+  commune!: string;
+  provinceData: any;
+  dataIndicateurCommunebySecteur: any;
+  dataIndicateur: any
+
+  @ViewChild(EauComponent)
+  eauComponent!: EauComponent;
+
+  @ViewChild(EducationComponent)
+  educationComponent!: EducationComponent;
+
+  @ViewChild(SanteComponent)
+  santeComponent!: SanteComponent;
+
+  @ViewChild(EmploiComponent)
+  emploiComponent!: EmploiComponent;
+
+  @ViewChild(ManuComponent)
+  manuComponent!: ManuComponent;
+
+  // @ViewChild(ManuComponent)   manuComponent!: ManuComponent;
 
   constructor(
     private route: ActivatedRoute,
@@ -27,27 +62,83 @@ export class CommuneDetailComponent {
     private dataService: DataServiceService
   ) { }
 
-  ngOnInit() {
-    const id = this.route.snapshot.paramMap.get('id');
-    console.log('ID commune:', id);
 
-    this.mapUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
-      'communes/index.html'
-    );
+  ngOnInit(): void {
 
-    // Charger la province
-    this.dataService.getProvince(this.province).subscribe({
+    // 2️⃣ Récupérer la commune depuis l’URL
+    this.route.paramMap.subscribe(params => {
+      this.commune = params.get('commune')!;
+      this.setActiveTab(this.activeTab)
+    });
+
+  }
+
+
+  // ===================== ONGLET =====================
+  setActiveTab(tab: 'emploi' | 'education' | 'sante' | 'eau' | 'manu') {
+    this.activeTab = tab;
+    console.log(this.activeTab)
+    requestAnimationFrame(() => {
+      setTimeout(() => {
+        if (tab === 'sante') {
+          this.santeComponent?.map?.invalidateSize(true);
+        }
+        if (tab === 'eau') {
+          this.eauComponent?.map?.invalidateSize(true);
+        }
+        if (tab === 'education') {
+          this.educationComponent?.map?.invalidateSize(true);
+        }
+        if (tab === 'emploi') {
+          this.emploiComponent?.map?.invalidateSize(true);
+        }
+        if (tab === 'manu') {
+          this.manuComponent?.map?.invalidateSize(true);
+        }
+      }, 100); // petit délai suffit
+    });
+
+    this.getDataIndicateurCommuneBySecteur(this.commune, tab);
+    this.getDataIndicateurCommuneBySecteurCiblageAction(this.commune, tab);
+  }
+  // ===================== DATA =====================
+  getDataIndicateurCommuneBySecteur(commune: string, secteur: string) {
+    if (!commune) return;
+
+    this.dataService.getDataIndicateurcommune(commune).subscribe({
       next: data => {
-        this.provinceData = data;
-        console.log('Province chargée:', data);
+        // this.dataIndicateurCommunebySecteur = data?.[secteur]?.general ?? [];
+        const secteurData = data?.[secteur];
+        this.dataIndicateurCommunebySecteur = {
+          commune,
+          general: secteurData?.general,
+          indicateur: secteurData?.indicateur?.value ?? null,
+          ciblage: secteurData?.ciblage?.value ?? null
+        };
+
       },
-      error: err => console.error(err)
+      error: err => console.error('Erreur indicateurs', err)
+    });
+  }
+  getDataIndicateurCommuneBySecteurCiblageAction(commune: string, secteur: string) {
+    if (!commune) return;
+
+    this.dataService.getDataIndicateurcommune(commune).subscribe({
+      next: data => {
+        const secteurData = data?.[secteur];
+        this.dataIndicateur = {
+          commune,
+          indicateur: secteurData?.indicateur?.value ?? null,
+          ciblage: secteurData?.ciblage?.value ?? null
+        };
+
+      },
+      error: err => console.error('Erreur indicateurs', err)
     });
   }
 
-  setActiveTab(tab: any) {
-    this.activeTab = tab;
+  ngOnDestroy(): void {
+
+
   }
-
 }
-

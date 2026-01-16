@@ -1,0 +1,4016 @@
+{
+  "region": [
+    {
+      "label": "Région",
+      "value": "Guelmim Oued Noun "
+    },
+    {
+      "label": "Région Ar",
+      "value": "كلميم - واد نون "
+    },
+    {
+      "label": "Chef-lieu de la région",
+      "value": "Province Guelmim",
+      "icon": "bi bi-geo-alt-fill"
+    },
+    {
+      "label": "Provinces",
+      "value": 4,
+      "icon": "bi bi-collection"
+    },
+    {
+      "label": "Communes",
+      "value": "53",
+      "icon": "bi bi-diagram-3"
+    },
+    {
+      "label": "Superficie (km²)",
+      "value": 58268,
+      "icon": "bi bi-arrows-fullscreen"
+    },
+    {
+      "label": "Population (2024)",
+      "value": 448685,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Densité (hab/km²)",
+      "value": 7.7,
+      "icon": "bi bi-person-bounding-box"
+    },
+    {
+      "label": "Population active de 15 ans et plus",
+      "value": 306276,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Taux d'activité des 15 ans et plus (%)",
+      "value": 37.4,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Population inactive de 15 ans et plus",
+      "value": 191639,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Taux de chômage (%)",
+      "value": 31.5,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Taux d'activité des 15 ans et plus (%)",
+      "value": 37.4,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Femmes %",
+      "value": 50.7,
+      "icon": "bi bi-people-fill"
+    }
+  ],
+  "province": [
+    {
+      "label": "Province",
+      "value": "Guelmim",
+      "icon": "bi bi-geo-alt-fill"
+    },
+    {
+      "label": "Chef-lieu ",
+      "value": " CT. Guelmim",
+      "icon": "bi bi-geo-alt-fill"
+    },
+    {
+      "label": "Superficie (km²)",
+      "value": 10783,
+      "icon": "bi bi-arrows-fullscreen"
+    },
+    { "label": "Communes", "value": 20, "icon": "fi fi-rr-apps" },
+    {
+      "label": "Population (2024)",
+      "value": 196267,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Densité (hab/km²)",
+      "value": 18.2,
+      "icon": "bi bi-person-bounding-box"
+    },
+    {
+      "label": "Population active de 15 ans et plus",
+      "value": 141462,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Taux d'activité des 15 ans et plus (%)",
+      "value": 37,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Population inactive de 15 ans et plus",
+      "value": 89157,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Taux de chômage (%)",
+      "value": 31.7,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Taux d'activité des 15 ans et plus (%)",
+      "value": 37,
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "label": "Femmes %",
+      "value": 51.1,
+      "icon": "bi bi-people-fill"
+    }
+  ],
+  "Guelmim": {
+    "general": [
+      { "label": "Nature", "value": "Urbain", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 47,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 126364,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 117988,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Féminins ",
+        "value": 64618,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 61746,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 26.9,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 30343,
+        "icon": "bi bi-house"
+      }
+    ],
+    "education": {
+      "general": [
+        {
+          "label": "La commune jouit de bons indicateurs concernant l’éducation :\n Les taux de scolarisation, d’abandon, de redoublement et de surcharge des classes sont positifs.",
+          "icon": "bi bi-backpack2-fill"
+        },
+        {
+          "label": "Tous les établissements sont raccordés aux réseaux eau, électricité et assainissements.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "Tous les établissements sont clôturés",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "Distance moyenne séparant les quartiers des établissements est de 1,2 km",
+          "icon": "bi bi-123"
+        }
+      ]
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accéès à l'eau potable %",
+          "value": 98,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 11,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 140,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 2,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des step pour la réutilisation des eaux usées"
+      }
+    },
+    "sante": {
+      "general": [
+        {
+          "label": "Insuffisance des structures de santé (18104 habitants pour établissement de soin de santé).",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Insuffisance de ressources médicales et équipements de santé (8 postes de médecine vacants).",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux de mortalité périnatale précoce élevé (2 .71%).",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Niveau faible de la satisfaction globale des patients (services urgence / ambulances).",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques (diabète, hypertension, etc …).(9,93%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "BMH : manque d’équipement pour une prise en charge optimale (2 infirmiers).",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Manque des morgues : problème de capacité.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer l’accès aux soins de santé de proximité pour la population.\n-Renforcer la capacité du Centre Hospitalier Régional en modernisant ses infrastructures.\n-équipements et services, afin d'améliorer la qualité des soins.\n-Renforcer la capacité de transport médical d’urgence -Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n-Fournir une structure adaptée pour la conservation temporaire des corps (morgue) dans le respect\n-des normes sanitaires et religieuses."
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\t Aménagement des 11  places publiques.\n•\tAménagement ou création d’espaces verts et jardins publics. \n•\tInstallation des douze postes de transformation de 450 KVA. \n•\tAménagement de routes sur un linéaire de 62Km de RNC.\n•\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 130 Km, devenue vétuste.\n•\tIntervention au niveau de 03 zones vulnérables exposées aux risques d’inondation.\n•\tTravaux d’aménagement de trottoirs.\n•\tAménagement de parcs de stationnement.\n•\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 39.1,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 26.1,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 33.2,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Jeunes auto-entrepreneurs enregistrés",
+          "value": 982,
+          "icon": "bi bi-person-fill-add"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 99,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "sites touristiques existants aucun n’est aménagés ",
+          "value": 4,
+          "icon": "fi fi-ss-tour-guide-people"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    }
+  },
+  "Taghjijt": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 2867,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+
+      {
+        "label": "Population (2024)",
+        "value": 9033,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 9971,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 4580,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 4453,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 25.8,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 2332,
+        "icon": "bi bi-house"
+      }
+    ],
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structures de promotion des activités sportives.",
+          "icon": "bi bi-backpack2-fill"
+        },
+        {
+          "label": "Absence de centre d’épanouissement.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "Absence de structure de formation et d’hébergement.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "40 élèves parcourent plus de 3 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-123"
+        },
+        {
+          "label": "Absence de structure adéquate et de transport dédiés aux enfants à besoins spécifiques.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Offrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n Renforcer le transport scolaire.\n Renforcer la prise en charge des enfants à besoins spécifiques."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable (y/c 37 foyers desservis par BF) %",
+          "value": 78,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 8,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 0,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 1,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "Les communes et les branchements individuels",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des step pour la réutilisation des eaux usées"
+      }
+    },
+    "sante": {
+      "general": [
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques. (9,46%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux d’accouchement surveillé : faible. (24,52%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Assurer le suivi sanitaire et la prévention des risques au niveau communal.\n-Mettre en place un service de contrôle et gestion des chiens errants pour la sécurité et la santé publique.\n-Offrir un espace fonctionnel pour le personnel sanitaire et les interventions sur le terrain.\n-Renforcement du suivi sanitaire et de la prévention des risques.\n- Amélioration des conditions de travail pour le personnel sanitaire.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale."
+      }
+    },
+
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement des quatre places publiques. \n•\tAménagement ou création d’espaces verts et jardins publics.\n•\tInstallation des trois postes de transformation de 450 KVA.\n•\tAménagement de routes sur un linéaire de 62km de RC, 41Km de RNC et 80Km de pistes.\n•\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n•\tIntervention au niveau de 08 zones vulnérables exposées aux risques d’inondation. \n•\tTravaux d’aménagement de trottoirs. \n•\tAménagement de parcs de stationnement. \n•\tTravaux de ravalement des façades. "
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 28.8,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 18.1,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 37,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de pauvreté multidimensionnelle %",
+          "value": 10.8,
+          "icon": "fi fi-ts-investment"
+        },
+        {
+          "label": "Jeunes auto-entrepreneurs enregistrés",
+          "value": 54,
+          "icon": "bi bi-person-fill-add"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 56,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "sites touristiques existants aucun n’est aménagés ",
+          "value": 4,
+          "icon": "fi fi-ss-tour-guide-people"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    }
+  },
+  "Bouizakarne": {
+    "general": [
+      { "label": "Nature", "value": "Urbain", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 32,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 15953,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 14059,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 7917,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 8036,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 29.1,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 3194,
+        "icon": "bi bi-house"
+      }
+    ],
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RNC).",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement de 06 places publiques (06ha).\n •\tAménagement ou création d’espaces verts et jardins publics (50.000m²).\n •\tInstallation de 07 postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 56Km  RNC et 20Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 40 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs (449.200 m²).\n •\tAménagement de parcs de stationnement sur une superficie de 950.000m².\n •\tTravaux de ravalement des façades (81.000m²)."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 39.9,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 31.5,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 21.1,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Jeunes auto-entrepreneurs enregistrés",
+          "value": 82,
+          "icon": "bi bi-person-fill-add"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 98,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structures de promotion des activités sportives.",
+          "icon": "bi bi-backpack2-fill"
+        },
+        {
+          "label": "Manque d’équipement d’un centre d’épanouissement.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "Manque de transport pour les enfants à besoins spécifiques",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Offrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n Renforcer le transport scolaire.\n Renforcer la prise en charge des enfants à besoins spécifiques."
+      }
+    },
+
+    "sante": {
+      "general": [
+        {
+          "label": "Accès aux soins limités : manque d’établissements de santé.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Absence du BMH équipé.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques (diabète, hypertension, etc …) (13,57%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux d’accouchement surveillé : faible.(25,39%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux de mortalité périnatale précoce élevé. (3,55%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Capacité des morgues faibles et insuffisantes. (6) ",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé de proximité pour les habitants."
+      }
+    },
+
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 98,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 5,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 47.5,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 1,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des step pour la réutilisation des eaux usées"
+      }
+    }
+  },
+  "Aday": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 346,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 2825,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 3005,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 1508,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 1317,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 24.9,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 783,
+        "icon": "bi bi-house"
+      }
+    ],
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structures de promotion des activités sportives.",
+          "icon": "bi bi-backpack2-fill"
+        },
+        {
+          "label": "20 élèves parcourent plus de 2,5 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport scolaire."
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement de 01 places publiques (01ha).\n •\tAménagement ou création d’espaces verts et jardins publics (20.000m²).\n •\tInstallation de 01 poste de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 46Km  RC ,16 km RNC et 11Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 10 Km, devenue vétuste.\n •\tIntervention au niveau des 06 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs (50.600 m²).\n •\tAménagement de parcs de stationnement sur une superficie de 14.000m².\n •\tTravaux de ravalement des façades (41.000m²)."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 25.7,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 11.4,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 55.7,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de pauvreté multidimensionnelle %",
+          "value": 10,
+          "icon": "fi fi-ts-investment"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 79,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 3,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+    "sante": {
+      "general": [
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques.(3,11%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux d’accouchement surveillé : faible. (12,5%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "- Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
+      }
+    },
+
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 98,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 5,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 47.5,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 1,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des step pour la réutilisation des eaux usées"
+      }
+    }
+  },
+  "Aferkat": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 443,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 958,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 1460,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 455,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 503,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 26.3,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 221,
+        "icon": "bi bi-house"
+      }
+    ],
+
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structures de promotion des activités sportives.",
+          "icon": "bi bi-backpack2-fill"
+        },
+        {
+          "label": "Absence d’internat au lycée qualifiant Aferket fréquenté pour les élèves des douars de la commune et des élèves des communes de Labyar et Ras Oumlil.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "10 élèves parcourent plus de 4 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport scolaire.\n Création d’un internat au lycée qualifiant d’Aferket."
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\t Aménagement de 01 place publique (01ha).\n •\t Aménagement ou création d’espaces verts et jardins publics (20.000m²).\n •\t Installation de 01 poste de transformation de 450 KVA.\n •\t Aménagement de routes sur un linéaire de 39Km de RC de 12km de RNC et 13Km de pistes.\n •\t Intervention au niveau de 01 zones vulnérables exposées aux risques d’inondation.\n •\t Travaux d’aménagement de trottoirs (21.960m²).\n •\t Aménagement de parcs de stationnement sur une superficie de 2.000m².\n •\t Travaux de ravalement des façades (14.000m²)."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 39.5,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 8.5,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 78.5,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de pauvreté multidimensionnelle %",
+          "value": 6.9,
+          "icon": "fi fi-ts-investment"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 64,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable (y/c 37 foyers desservis par BF) %",
+          "value": 88,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Foyer disposant d'un dispositif autonome",
+          "value": 39,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 4,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 95,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+      }
+    },
+    "sante": {
+      "general": [
+        {
+          "label": "Indisponibilité du service d’urgence.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Absence du service de maternité.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Renforcer les services de santé maternelle et néonatale."
+      }
+    }
+  },
+  "Ait Boufoulen": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 155,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 941,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 1045,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 458,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 483,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 22.9,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 211,
+        "icon": "bi bi-house"
+      }
+    ],
+    "education": {
+      "general": [
+        {
+          "label": "20 élèves parcourent plus de 5 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Renforcer le transport scolaire."
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\t Aménagement de 01 place publique.\n •\t Aménagement ou création d’espaces verts et jardins publics.\n •\t Installation de 02 postes de transformation de 450 KVA. \n •\t Aménagement des routes et des pistes.\n •\t Réhabilitation et extension du réseau d’assainissement liquide d’existant sur 02 Km, devenue vétuste.\n •\t Travaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\t Travaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 40.6,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 21.2,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 47.8,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de pauvreté multidimensionnelle %",
+          "value": 17.5,
+          "icon": "fi fi-ts-investment"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 100,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "sites touristiques existants aucun n’est aménagés ",
+          "value": 1,
+          "icon": "fi fi-ss-tour-guide-people"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 96,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 12,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 4,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM & les branchements individuels",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+      }
+    },
+
+    "sante": {
+      "general": [
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques. (15,62%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
+      }
+    }
+  },
+  "Amtdi": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 45,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 460,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 1472,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 617,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 520,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 27.9,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 298,
+        "icon": "bi bi-house"
+      }
+    ],
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement de 01 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 01 poste de transformation de 450 KVA.\n •\tAménagement des routes et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 16 Km, devenue vétuste. \n •\tIntervention au niveau des 06 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 24.5,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 12.9,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 47.3,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de pauvreté multidimensionnelle %",
+          "value": 16.8,
+          "icon": "fi fi-ts-investment"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 97,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "sites touristiques existants aucun n’est aménagés ",
+          "value": 4,
+          "icon": "fi fi-ss-tour-guide-people"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structures de promotion des activités sportives.",
+          "icon": "bi bi-backpack2-fill"
+        },
+        {
+          "label": "20 élèves parcourent plus de 2,5 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport scolaire."
+      }
+    },
+
+    "sante": {
+      "general": [
+        {
+          "label": "Absence du service de maternité.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 94,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 9,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 14,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "Association",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+      }
+    }
+  },
+  "Asrir": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 1239,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 3217,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 3566,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins",
+        "value": 1670,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 1547,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 26.1,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 759,
+        "icon": "bi bi-house"
+      }
+    ],
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement de 03 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 04 postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 17Km  RC ,49 km RNC et 61Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 30 Km, devenue vétuste.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 37.1,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 19.2,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 48.3,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de pauvreté multidimensionnelle %",
+          "value": 7.3,
+          "icon": "fi fi-ts-investment"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 36,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "sites touristiques existants aucun n’est aménagés ",
+          "value": 6,
+          "icon": "fi fi-ss-tour-guide-people"
+        },
+        {
+          "label": "zone d’activité économique (non opérationnelle)",
+          "value": 1,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structures de promotion des activités sportives",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "Absence de centre d’épanouissement",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "50 élèves parcourent plus de 3 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Offrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n Renforcer le transport scolaire."
+      }
+    },
+
+    "sante": {
+      "general": [
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques. (27,82%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Absence du service de maternité.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Renforcer les services de santé maternelle et néonatale."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 93,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Foyer disposant d'un dispositif autonome",
+          "value": 10,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 12,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 46,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM & les branchements individuels",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+      }
+    }
+  },
+  "Echatea El Abied": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 1109.55,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 922,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 1158,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 452,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 470,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 20.5,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 213,
+        "icon": "bi bi-house"
+      }
+    ],
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement de 02 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 02 postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 45Km de RC , 60km de RNC et 30Km de pistes.\n •\tIntervention au niveau de 06 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 47.9,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 17.6,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 63.2,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 100,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "sites touristiques existants aucun n’est aménagés ",
+          "value": 5,
+          "icon": "fi fi-ss-tour-guide-people"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+
+    "education": {
+      "general": [
+        {
+          "label": "Jouit de bons indicateurs.",
+          "icon": "bi bi-building-fill"
+        }
+      ]
+    },
+
+    "sante": {
+      "general": [
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques. (17,88%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable (y/c 10 foyers desservis par BF) %",
+          "value": 87,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Foyer disposant d'un dispositif autonome",
+          "value": 88,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 4,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 159,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+      }
+    }
+  },
+  "Fask": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 1536.62,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 3511,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 3943,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 1855,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 1656,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 25.4,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 722,
+        "icon": "bi bi-house"
+      }
+    ],
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement des quatre places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des trois postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 19Km de RNC et 29Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 25.5,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 15.7,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 38.5,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 70,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "sites touristiques existants aucun n’est aménagés ",
+          "value": 3,
+          "icon": "fi fi-ss-tour-guide-people"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structures de promotion des activités sportives.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "20 élèves parcourent plus de 2 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport"
+      }
+    },
+    "sante": {
+      "general": [
+        {
+          "label": "Indisponibilité du service d’urgence.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 74,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 7,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 42,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 1,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM et la commune",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+      }
+    }
+  },
+  "Ifrane Atlas Saghir": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 332.18,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 10315,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 11176,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 5451,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 4864,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 24.9,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 2383,
+        "icon": "bi bi-house"
+      }
+    ],
+
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structures de promotion des activités sportives.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "50 élèves parcourent plus de 2 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport"
+      }
+    },
+
+    "sante": {
+      "general": [
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques. (15,15%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux d’accouchement surveillé : faible. (20,61%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressource humain médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Assurer le suivi sanitaire et la prévention des risques au niveau communal.\n-Mettre en place un service de contrôle et gestion des chiens errants pour la sécurité et la santé publique.\n-Offrir un espace fonctionnel pour le personnel sanitaire et les interventions sur le terrain.\n-Renforcement du suivi sanitaire et de la prévention des risques.\n-Amélioration des conditions de travail pour le personnel sanitaire et vétérinaire.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 97,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 10,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 13.5,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 1,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM et l'association",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "\n •\tAménagement des six  places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des six postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 6km de RC, 50Km de RNC et 46Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 35 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.Aménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 27.6,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 19.3,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 30.1,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Jeunes auto-entrepreneurs enregistrés",
+          "value": 82,
+          "icon": "bi bi-person-fill-add"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 96,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "sites touristiques existants aucun n’est aménagés ",
+          "value": 6,
+          "icon": "fi fi-ss-tour-guide-people"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    }
+  },
+  "Labyar": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 421.35,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 432,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 494,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 221,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 211,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 24.6,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 96,
+        "icon": "bi bi-house"
+      }
+    ],
+
+    "education": {
+      "general": [
+        {
+          "label": "Jouit de bons indicateurs.",
+          "icon": "bi bi-building-fill"
+        }
+      ]
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "Aménagement de 01 place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de poste de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 16km de RC, 07Km de RNC et 05Km de pistes.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\t Travaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 32.2,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 27.3,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 15.2,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 75,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+
+    "sante": {
+      "general": [
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques. (24,71%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Absence du service de maternité.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressource humain médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Distances excessives entre les douars et les centres de santé.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux de malnutrition : élevé. (5,23%)",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable (y/c 29 foyers desservis par BF) %",
+          "value": 98,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 8,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 19,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM et la commune",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+      }
+    }
+  },
+  "Laqsabi Tagoust": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 356.64,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 2554,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 2407,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 1289,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 1265,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 26,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 516,
+        "icon": "bi bi-house"
+      }
+    ],
+
+    "education": {
+      "general": [
+        {
+          "label": "Absence de centre d’épanouissement.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "20 élèves parcourent plus de 2 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Offrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n Renforcer le transport"
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement des 02 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des trois postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 15km de RC, 07Km de RNC et 50Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 15 Km, devenue vétuste.\n •\tIntervention au niveau de 08 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 41.5,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 22.2,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 46.4,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 69,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+
+    "sante": {
+      "general": [
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques. (48,72%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Absence du service de maternité.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux de retard de croissance : élevé. (9,3%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux de malnutrition : élevé. (12,96%)",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable (y/c 10 foyers desservis par BF) %",
+          "value": 74,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Foyer disposant d'un dispositif autonome",
+          "value": 10,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 8,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 13,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+      }
+    }
+  },
+  "Rass Oumlil": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 1975.98,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 815,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 1172,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 396,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 419,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 22.8,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 239,
+        "icon": "bi bi-house"
+      }
+    ],
+
+    "education": {
+      "general": [
+        {
+          "label": "Jouit de bons indicateurs",
+          "icon": "bi bi-building-fill"
+        }
+      ]
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement de 01 place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de deux postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 06km de RNC et 06Km de pistes.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 40.2,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 22.1,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 45.1,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 97,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "sites touristiques existants aucun n’est aménagés ",
+          "value": 1,
+          "icon": "fi fi-ss-tour-guide-people"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+    "sante": {
+      "general": [
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Absence du service de maternité.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Distances excessives entre les douars et les centres de santé..",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 81,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Foyer disposant d'un dispositif autonome",
+          "value": 41,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 12,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 7,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM et la commune",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+      }
+    }
+  },
+  "Tagante": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 45,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 3981,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 192.34,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 1965,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 2016,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 27.4,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 980,
+        "icon": "bi bi-house"
+      }
+    ],
+
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structures de promotion des activités sportives",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurité et accessible."
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "\n •\tAménagement de 01 place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des 02 postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 23Km de RC de 26km de RNC et 21Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 27.6,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 21.1,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 23.6,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 85,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "sante": {
+      "general": [
+        {
+          "label": "Indisponibilité du service d’urgence.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux de malnutrition : élevé. (0,09%)",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 96,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 10,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 8,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 1,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM et l'association",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+      }
+    }
+  },
+  "Taliouine Assaka": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 76.19,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 865,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 1125,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 456,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 409,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 20.4,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 245,
+        "icon": "bi bi-house"
+      }
+    ],
+    "education": {
+      "general": [
+        {
+          "label": "20 élèves parcourent plus de 10 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Renforcer le transport"
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement des 02 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des deux postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 03km de RC, 12Km de RNC et 11Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 31.7,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 22.3,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 29.8,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 94,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+
+    "sante": {
+      "general": [
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques. (31,02%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Indisponibilité du service d’urgence.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux de retard de croissance : élevé. (2,15%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Absence du service de maternité.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 90,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 8,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 11,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP"
+      }
+    }
+  },
+  "Targa Wassay": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 76.19,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 635,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 857,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 282,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 353,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 20.3,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 161,
+        "icon": "bi bi-house"
+      }
+    ],
+
+    "education": {
+      "general": [
+        {
+          "label": "15 élèves parcourent plus de 10 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Renforcer le transport"
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "Aménagement de 01 place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des deux postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 20km de RC, 28Km de RNC et 18Km de pistes.\n •\tIntervention au niveau de 18 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 40.3,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 35,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 13.2,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 100,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "sante": {
+      "general": [
+        {
+          "label": "Taux élevé de la prévalence des maladies chroniques. (13,17%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Taux de malnutrition : élevé. (2,54%)",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Absence du service de maternité.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 58,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Foyer disposant d'un dispositif autonome",
+          "value": 10,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 8,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 21,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM et les branchements individuels ",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP"
+      }
+    }
+  },
+  "Tiglit": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 583.99,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 798,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 930,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 394,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 404,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 30.2,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 154,
+        "icon": "bi bi-house"
+      }
+    ],
+
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structure de promotion des activités sportives",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoire le sport en offrant aux jeunes un espace de pratique sportive de base sécurité et accessible"
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "\n •\tAménagement de 01 place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 01 poste de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 18Km de RC et 35Km de pistes.\n •\tIntervention au niveau de 09 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 37.4,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 18.6,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 50.3,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Jeunes auto-entrepreneurs enregistrés",
+          "value": 19,
+          "icon": "bi bi-person-fill-add"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 57,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "site touristique dans la commune n’est pas aménagé",
+          "value": 1,
+          "icon": "fi fi-br-loan"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      }
+    },
+    "sante": {
+      "general": [
+        {
+          "label": "Indisponibilité du service d’urgence.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 65,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Foyer disposant d'un dispositif autonome",
+          "value": 54,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 4,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 4,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 0,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "La commune",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+      }
+    }
+  },
+  "Timoulay": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 238.61,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 4873,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 5325,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 2514,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 2359,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 24.4,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 1109,
+        "icon": "bi bi-house"
+      }
+    ],
+
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structure de promotion des activités sportives.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "50 élèves parcourent plus de 2,5 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport"
+      }
+    },
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "•\tAménagement des trois places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des trois postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 30km de RC, 15Km de RNC et 05Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 20 Km, devenue vétuste.\n •\tIntervention au niveau de 03 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 25.5,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 17.4,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 31.6,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Jeunes auto-entrepreneurs enregistrés",
+          "value": 42,
+          "icon": "bi bi-person-fill-add"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 94,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 97,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 10,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 13,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Nombre des STEP existantes",
+          "value": 1,
+          "icon": "bi bi-slash-square-fill"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM et l'association",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+      }
+    },
+    "sante": {
+      "general": [
+        {
+          "label": "Absence du service de maternité.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Assurer le suivi sanitaire et la prévention des risques au niveau communal.\n-Mettre en place un service de contrôle et gestion des chiens errants pour la sécurité et la santé publique.\n-Offrir un espace fonctionnel pour le personnel sanitaire et les interventions sur le terrain.\n-Amélioration des conditions de travail pour le personnel sanitaire.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Renforcer les services de santé maternelle et néonatale. "
+      }
+    }
+  },
+  "Abaynou": {
+    "general": [
+      { "label": "Nature", "value": "rural", "icon": "bi bi-building" },
+      {
+        "label": "Superficie (km²)",
+        "value": 417.57,
+        "icon": "bi bi-arrows-fullscreen"
+      },
+      {
+        "label": "Population (2024)",
+        "value": 2932,
+        "icon": "bi bi-people-fill"
+      },
+      {
+        "label": "Population (2014)",
+        "value": 2422,
+        "icon": "bi bi-people-fill"
+      },
+
+      {
+        "label": "Féminins ",
+        "value": 1504,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Masculins ",
+        "value": 1428,
+        "icon": "bi bi-person-bounding-box"
+      },
+      {
+        "label": "Jeunes (< 15 ans) %",
+        "value": 30,
+        "icon": "bi bi-file-earmark-person"
+      },
+      {
+        "label": "Nombre de ménages 2024 ",
+        "value": 543,
+        "icon": "bi bi-house"
+      }
+    ],
+    "manu": {
+      "general": [
+        {
+          "label": "Absence d’espace public structuré et aménagé.",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance d’espaces verts et de jardins publics aménagés. ",
+          "icon": " "
+        },
+        {
+          "label": "Insuffisance de la capacité du réseau électrique existant.",
+          "icon": " "
+        },
+        {
+          "label": "Déficit en infrastructures routières (RC, RNC, Pistes).",
+          "icon": " "
+        },
+        {
+          "label": "Réseau d’assainissement est vétuste, dégradé et insuffisant.",
+          "icon": " "
+        },
+        {
+          "label": "Forte exposition aux risques d’inondation.",
+          "icon": " "
+        },
+        {
+          "label": "Absence (insuffisance) de trottoirs aménagés.",
+          "icon": " "
+        },
+        {
+          "label": "Manque d’espaces de stationnement.",
+          "icon": " "
+        },
+        {
+          "label": "Dégradation de l’aspect architectural et urbain des façades existantes.",
+          "icon": " "
+        }
+      ],
+      "ciblage": {
+        "value": "Aménagement des 03 places publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des trois postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 15km de RC, 10Km de RNC et 15Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 30 Km, devenue vétuste.\n •\tIntervention au niveau de 08 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "emploi": {
+      "general": [
+        {
+          "label": "Taux d’activité %",
+          "value": 37.4,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux d'emploi %",
+          "value": 18.6,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Taux de chômage %",
+          "value": 50.3,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "Jeunes auto-entrepreneurs enregistrés",
+          "value": 19,
+          "icon": "bi bi-person-fill-add"
+        },
+        {
+          "label": "Taux de dépendance à l’agriculture pluviale %",
+          "value": 57,
+          "icon": "bi bi-percent"
+        },
+        {
+          "label": "site touristique dans la commune n’est pas aménagé",
+          "value": 1,
+          "icon": "fi fi-br-loan"
+        },
+        {
+          "label": "zone d’activité économique",
+          "value": 0,
+          "icon": "fi fi-br-loan"
+        }
+      ],
+      "ciblage": {
+        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+      },
+      "actionPropose": {
+        "value": ""
+      }
+    },
+    "education": {
+      "general": [
+        {
+          "label": "Manque de structure de promotion des activités sportives.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "L’ensemble des élèves lycéens de la commune parcourent plus de 20 km pour rejoindre le lycée qualifiant à la commune de Laksabi.",
+          "icon": "bi bi-building-fill"
+        },
+        {
+          "label": "20 élèves parcourent plus de 3 km pour rejoindre l’établissement scolaire.",
+          "icon": "bi bi-building-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport.\n Création d’un lycée qualifiant."
+      }
+    },
+
+    "sante": {
+      "general": [
+        {
+          "label": "Absence du service de maternité.",
+          "icon": "fi fi-sr-exclamation"
+        },
+        {
+          "label": "Couverture en ressources humaines médicale : faible.",
+          "icon": "fi fi-sr-exclamation"
+        }
+      ],
+      "ciblage": {
+        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+      }
+    },
+    "eau": {
+      "general": [
+        {
+          "label": "Taux d'accès à l'eau potable %",
+          "value": 89,
+          "icon": "bi bi-water"
+        },
+        {
+          "label": "Foyer disposant d'un dispositif autonome",
+          "value": 5,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Temps de stockage de l'eau potable (Heures)",
+          "value": 52,
+          "icon": "bi bi-hourglass-split"
+        },
+        {
+          "label": "Longueur du réseau AEP vétuste (Km)",
+          "value": 2,
+          "icon": "bi bi-rulers"
+        },
+        {
+          "label": "Mode de gestion du service",
+          "value": "SRM et les associations",
+          "icon": "bi bi-lightning-charge-fill"
+        }
+      ],
+      "ciblage": {
+        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+      }
+    }
+  }
+}

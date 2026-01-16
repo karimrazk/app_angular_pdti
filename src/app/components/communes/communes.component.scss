@@ -17,6 +17,23 @@ body {
   border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
+.cardLeft_overflow {
+  /* hauteur fixe */
+  overflow-y: auto; /* scroll vertical */
+  overflow-x: hidden;
+}
+.cardLeft_overflow::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cardLeft_overflow::-webkit-scrollbar-thumb {
+  background-color: #ffffff72;
+  border-radius: 4px;
+}
+
+.cardLeft_overflow::-webkit-scrollbar-track {
+  background: transparent;
+}
 /* Navigation */
 .gov-sidebar .nav-link {
   color: #dbe6f1;
@@ -71,4 +88,174 @@ main {
 }
 .borderstylecolor {
   border-color: #0f2a44 !important;
+}
+
+.title-indicateurs {
+  font-weight: 500;
+  text-decoration: underline;
+  margin-bottom: 8px;
+  display: block;
+}
+.indicateurs-list li {
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+
+.title-indicateurs {
+  font-weight: 500;
+  font-size: 20px;
+}
+
+/* Card container */
+
+/* Header */
+.indicateurs-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #0d6efd;
+  margin-bottom: 14px;
+}
+
+.indicateurs-header i {
+  font-size: 18px;
+}
+
+/* List */
+.indicateurs-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Item */
+.indicateurs-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px dashed #e9edf3;
+}
+
+.indicateurs-list li:last-child {
+  border-bottom: none;
+}
+
+/* Text */
+.text-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.text-box .label {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.text-box .value {
+  font-size: 15px;
+  font-weight: 500;
+  color: #212529;
+}
+
+//////
+///
+
+/* Header */
+.indicateurs-header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+  color: #0043a8;
+  margin-bottom: 12px;
+}
+
+/* Horizontal row */
+.indicateurs-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 3px;
+}
+
+/* Item */
+.indicateur-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  border-radius: 10px;
+  background: #ffffffd1;
+  transition: all 0.2s ease;
+  margin: 3px;
+}
+.indicateur-item1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  border-radius: 10px;
+  background: #ffffffd1;
+  transition: all 0.2s ease;
+  margin: 3px;
+}
+
+.indicateur-item:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Icon */
+.icon-box {
+  width: 38px;
+  height: 38px;
+  background: rgba(0, 23, 176, 0.118);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box i {
+  font-size: 18px;
+  color: rgb(0, 23, 176);
+}
+
+/* Icon Province */
+.icon-box-province {
+  width: 38px;
+  height: 38px;
+  background: rgba(190, 100, 4, 0.279);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box-province i {
+  font-size: 18px;
+  color: rgb(190, 100, 4);
+  padding: 10px;
+}
+
+.card-header {
+  padding: 5px 10px;
+}
+.resetButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1000;
+}
+.cardRight {
+  position: absolute;
+  top: 10%;
+  right: 20px;
+  z-index: 1000;
+  width: 450px;
+}
+.colorTransparont {
+  background-color: #fbfdff74;
 }

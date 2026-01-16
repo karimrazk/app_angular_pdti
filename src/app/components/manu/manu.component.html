@@ -1,0 +1,14 @@
+<div class="map-container">
+  <div #mapmanu id="map"></div>
+
+  <!-- LÉGENDE ROUTES -->
+  <div class="legend-routes-ui" *ngIf="showRoutesLegend">
+    <strong> Routes</strong>
+
+    <div *ngFor="let item of legendRoutes" class="legend-item">
+      <span class="legend-line" [style.border-top]="item.dash ? '3px dashed ' + item.color : '3px solid ' + item.color">
+      </span>
+      {{ item.label }}
+    </div>
+  </div>
+</div>

@@ -1,0 +1,120 @@
+<div class="container-fluid py-2 page " style="font-size: 11px !important;">
+  <div class="material-scope">
+    <div class="p-2 align-items-center">
+      <div class="filters">
+        <mat-form-field appearance="outline">
+          <mat-label>Commune</mat-label>
+          <mat-select [(value)]="selectedCommune" (selectionChange)="applyFilters()">
+            <mat-option value="">Toutes</mat-option>
+            <mat-option *ngFor="let c of communes" [value]="c">{{ c }}</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Axe</mat-label>
+          <mat-select [(value)]="selectedAxe" (selectionChange)="applyFilters()">
+            <mat-option value="">Tous</mat-option>
+            <mat-option *ngFor="let a of axes" [value]="a">{{ a }}</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Sous-axe</mat-label>
+          <mat-select [(value)]="selectedSousAxe" (selectionChange)="applyFilters()">
+            <mat-option value="">Tous</mat-option>
+            <mat-option *ngFor="let s of sousAxes" [value]="s">{{ s }}</mat-option>
+          </mat-select>
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>Indicateur</mat-label>
+          <mat-select [(value)]="selectedIndicateur" (selectionChange)="applyFilters()">
+            <mat-option value="">Tous</mat-option>
+            <mat-option *ngFor="let s of indicateursData" [value]="s">{{ s }}</mat-option>
+          </mat-select>
+        </mat-form-field>
+      </div>
+    </div>
+    <table mat-table [dataSource]="dataSource" matSort>
+
+      <ng-container matColumnDef="commune">
+        <th mat-header-cell *matHeaderCellDef mat-sort-header>Commune</th>
+        <td mat-cell *matCellDef="let row">{{ row.commune }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="axe">
+        <th mat-header-cell *matHeaderCellDef mat-sort-header>Axe</th>
+        <td mat-cell *matCellDef="let row">{{ row.axe }}</td>
+      </ng-container>
+      <ng-container matColumnDef="sousAxe">
+        <th mat-header-cell *matHeaderCellDef mat-sort-header>Sous-axe</th>
+        <td mat-cell *matCellDef="let row"> {{ row.sousAxe }} </td>
+      </ng-container>
+      -- autres colonnes identiques -- >
+
+
+
+      <ng-container matColumnDef="indicateur">
+        <th mat-header-cell *matHeaderCellDef mat-sort-header>Indicateur</th>
+        <td mat-cell *matCellDef="let row">{{ row.indicateur }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="valeurGlobale">
+        <th mat-header-cell *matHeaderCellDef>Valeur globale</th>
+        <td mat-cell *matCellDef="let row">{{ row.valeurGlobale }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="valeurHommes">
+        <th mat-header-cell *matHeaderCellDef>valeur / hommes</th>
+        <td mat-cell *matCellDef="let row">{{ row.valeurHommes ?? '-' }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="valeurFemmes">
+        <th mat-header-cell *matHeaderCellDef>valeur / femmes</th>
+        <td mat-cell *matCellDef="let row">{{ row.valeurFemmes ?? '-' }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="valeurProvinciale">
+        <th mat-header-cell *matHeaderCellDef>Valeur Prov.</th>
+        <td mat-cell *matCellDef="let row">{{ row.valeurProvinciale }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="valeurRegionale">
+        <th mat-header-cell *matHeaderCellDef>Valeur Rég.</th>
+        <td mat-cell *matCellDef="let row">{{ row.valeurRegionale }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="valeurNationale">
+        <th mat-header-cell *matHeaderCellDef>Valeur Natio.</th>
+        <td mat-cell *matCellDef="let row">{{ row.valeurNationale }}</td>
+      </ng-container>
+
+      <!--
+    <ng-container matColumnDef="priorite">
+      <th mat-header-cell *matHeaderCellDef>Priorité</th>
+      <td mat-cell *matCellDef="let row">
+        <span class="badge" [ngClass]="row.priorite.toLowerCase()">
+          {{ row.priorite }}
+        </span>
+      </td>
+    </ng-container>
+    -->
+      <ng-container matColumnDef="priorite">
+        <th mat-header-cell *matHeaderCellDef>Priorité</th>
+        <td mat-cell *matCellDef="let row">{{ row.priorite }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="valeurCible">
+        <th mat-header-cell *matHeaderCellDef>Valeur cible de l'indicateur projeté à atteindre</th>
+        <td mat-cell *matCellDef="let row">{{ row.valeurCible }}</td>
+      </ng-container>
+
+      <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+      <tr mat-row *matRowDef="let row; columns: displayedColumns"></tr>
+    </table>
+
+
+    <mat-paginator [pageSizeOptions]="[5,7, 10, 20,50]" showFirstLastButtons
+      aria-label="Select page of periodic elements">
+    </mat-paginator>
+  </div>
+</div>

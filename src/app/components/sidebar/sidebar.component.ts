@@ -1,6 +1,7 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { RouterModule } from '@angular/router';
+import { COMMUNES_GUELMIM } from '../../constants/app.constants';
 
 @Component({
   selector: 'app-sidebar',
@@ -10,12 +11,7 @@ import { RouterModule } from '@angular/router';
 })
 export class SidebarComponent {
 
-  provinces: string[] = [
-    'Guelmim',
-    'Tan-Tan',
-    'Assa-Zag'
-  ];
-
+  communes: string[] = COMMUNES_GUELMIM
   sidebarOpen = false;
 
   toggleSidebar() {

@@ -1,0 +1,19 @@
+<div class="map-container">
+  <div #mapsante id="map"></div>
+
+  <!-- LÉGENDE ÉTABLISSEMENTS -->
+  <div class="legend-etab-ui" *ngIf="showLegend || showLegendDouars">
+    <div *ngIf="showLegend">
+      <strong>Établissements Sanitaires</strong>
+
+      <div *ngFor="let item of santeLegend">
+        <span class="legend-dot" [style.background]="item.color"></span>
+        {{ item.label }}
+      </div>
+    </div>
+    <hr *ngIf="showLegend && showLegendDouars">
+    <div *ngIf="showLegendDouars">
+      <img src="epingle.png" alt="Douars" style="width: 20px; height: 20px;"> Douars
+    </div>
+  </div>
+</div>

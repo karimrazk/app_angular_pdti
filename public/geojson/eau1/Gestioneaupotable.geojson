@@ -1,0 +1,5419 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gestion eau potable",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "xy_coordinate_resolution": 1e-18,
+  "bbox": [
+    -10.857822410000000701, 28.485128750000001219, -9.104110609999999326,
+    29.311787790000000342
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "KASBA",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ALOUAHDA",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "LALA HASNA",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "LALA MARYEM",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.971872,
+        "Longitude / Y": -10.057412,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.057411999999999352, 28.971872000000001179, -10.057411999999999352,
+        28.971872000000001179
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.057411999999999352, 28.971872000000001179]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "TOUAGHIL",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.977272,
+        "Longitude / Y": -10.056663,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.056663000000000352, 28.977271999999999252, -10.056663000000000352,
+        28.977271999999999252
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.056663000000000352, 28.977271999999999252]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ALIDARI",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.972761,
+        "Longitude / Y": -10.051227,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.0512270000000008, 28.972760999999998432, -10.0512270000000008,
+        28.972760999999998432
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.0512270000000008, 28.972760999999998432]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "SIDI ALGHAZI",
+        "Douar_Ar_Quartier_Ar": "???? ??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.982156,
+        "Longitude / Y": -10.055781,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.055780999999999636, 28.982155999999999807, -10.055780999999999636,
+        28.982155999999999807
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.055780999999999636, 28.982155999999999807]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ALFATH",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ALFILAHA",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ALFILA",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.974922,
+        "Longitude / Y": -10.046376,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.046376000000000417, 28.9749219999999994, -10.046376000000000417,
+        28.9749219999999994
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.046376000000000417, 28.9749219999999994]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "TEKNA",
+        "Douar_Ar_Quartier_Ar": "????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ERZAMA",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.984439,
+        "Longitude / Y": -10.06182,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.061820000000000874, 28.984438999999998288, -10.061820000000000874,
+        28.984438999999998288
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.061820000000000874, 28.984438999999998288]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "AGOUIDIR",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "AMHIRICH",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.983542,
+        "Longitude / Y": -10.067836,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.067835999999999785, 28.983542, -10.067835999999999785, 28.983542
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.067835999999999785, 28.983542]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "LAGRAMAZ",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ERRAHMA",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "AL OUAFA",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "AZZAYTOUNE",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.997882,
+        "Longitude / Y": -10.067039,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.067038999999999405, 28.997882000000000602, -10.067038999999999405,
+        28.997882000000000602
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.067038999999999405, 28.997882000000000602]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "OUED NOUN",
+        "Douar_Ar_Quartier_Ar": "??? ???",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.98868,
+        "Longitude / Y": -10.065386,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.065386000000000166, 28.988679999999998671, -10.065386000000000166,
+        28.988679999999998671
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.065386000000000166, 28.988679999999998671]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "PRINCE HIRITIER",
+        "Douar_Ar_Quartier_Ar": "??? ?????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ALFIDA",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ACHAM",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.979026,
+        "Longitude / Y": -10.05238,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.052379999999999427, 28.979026000000001062, -10.052379999999999427,
+        28.979026000000001062
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.052379999999999427, 28.979026000000001062]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ASSAADIYINE",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "BAB SAHARA",
+        "Douar_Ar_Quartier_Ar": "??? ???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.994613,
+        "Longitude / Y": -10.049771,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.049770999999999788, 28.99461300000000108, -10.049770999999999788,
+        28.99461300000000108
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.049770999999999788, 28.99461300000000108]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ASSALAM",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 29.009862,
+        "Longitude / Y": -10.045418,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.045417999999999736, 29.009861999999998261, -10.045417999999999736,
+        29.009861999999998261
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.045417999999999736, 29.009861999999998261]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ACHOUHADA",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 29.003672,
+        "Longitude / Y": -10.040955,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.040955000000000297, 29.003672000000001674, -10.040955000000000297,
+        29.003672000000001674
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.040955000000000297, 29.003672000000001674]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "IBNO ROCHD",
+        "Douar_Ar_Quartier_Ar": "??? ???",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ALMOURABITINE",
+        "Douar_Ar_Quartier_Ar": "?????????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "AL QODS",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 29.001674,
+        "Longitude / Y": -10.051367,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.051367000000000829, 29.001674000000001286, -10.051367000000000829,
+        29.001674000000001286
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.051367000000000829, 29.001674000000001286]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "EL MOUKAOUAMA",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.992668,
+        "Longitude / Y": -10.065461,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.06546100000000088, 28.992667999999998329, -10.06546100000000088,
+        28.992667999999998329
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.06546100000000088, 28.992667999999998329]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ALMASSIRA ALKHADRA",
+        "Douar_Ar_Quartier_Ar": "??????? ???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.992588,
+        "Longitude / Y": -10.061365,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.061365000000000336, 28.992588000000001358, -10.061365000000000336,
+        28.992588000000001358
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.061365000000000336, 28.992588000000001358]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "TAYERTE ALOULYA",
+        "Douar_Ar_Quartier_Ar": "???? ??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.994699,
+        "Longitude / Y": -10.042377,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.042377000000000109, 28.994699000000000666, -10.042377000000000109,
+        28.994699000000000666
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.042377000000000109, 28.994699000000000666]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "TAYERTE ALOULYA",
+        "Douar_Ar_Quartier_Ar": "???? ??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": 28.994526,
+        "Longitude / Y": -10.046351,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.046350999999999587, 28.994526000000000465, -10.046350999999999587,
+        28.994526000000000465
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.046350999999999587, 28.994526000000000465]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "TAYERTE ASSOUFLA",
+        "Douar_Ar_Quartier_Ar": "???? ??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim",
+        "Pachalik/Ca�dat": "Guelmim",
+        "Commune": "Guelmim",
+        "Douar_Fr_Quartier_Fr": "ARAJA FALLAH",
+        "Douar_Ar_Quartier_Ar": "?????? ?? ????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "ADMINISTRATIF",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "AIT TAMZGANTE",
+        "Douar_Ar_Quartier_Ar": "??? ???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "SOUK LAKDIM",
+        "Douar_Ar_Quartier_Ar": "????? ??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "AL AMAL 1",
+        "Douar_Ar_Quartier_Ar": "????? 01",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "ID BEN SALEM",
+        "Douar_Ar_Quartier_Ar": "?? ??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "AL AMAL 2",
+        "Douar_Ar_Quartier_Ar": "????? 02",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "MILITAIRE",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "AL MADANI LAKHSSASSI",
+        "Douar_Ar_Quartier_Ar": "?????? ????????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "AL MADARISSE+BAB ASTATAR",
+        "Douar_Ar_Quartier_Ar": "??????? + ??? ??????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "AL MASSIRA",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Bouizakarne",
+        "Douar_Fr_Quartier_Fr": "LAKHSSASSI",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Quartier",
+        "Latitude / X": null,
+        "Longitude / Y": null,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Aday",
+        "Douar_Fr_Quartier_Fr": "Agadir Ouaman",
+        "Douar_Ar_Quartier_Ar": "?????? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.14376162,
+        "Longitude / Y": -9.296517983,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.296517982999999319, 29.143761619999999368, -9.296517982999999319,
+        29.143761619999999368
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.296517982999999319, 29.143761619999999368]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Aday",
+        "Douar_Fr_Quartier_Fr": "Amzourou",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.148189,
+        "Longitude / Y": -9.298942725,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.298942724999999854, 29.148188999999998572, -9.298942724999999854,
+        29.148188999999998572
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.298942724999999854, 29.148188999999998572]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Aday",
+        "Douar_Fr_Quartier_Fr": "Tkhoulf",
+        "Douar_Ar_Quartier_Ar": "????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.14772631,
+        "Longitude / Y": -9.305260235,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.305260235000000435, 29.147726309999999472, -9.305260235000000435,
+        29.147726309999999472
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.305260235000000435, 29.147726309999999472]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Aday",
+        "Douar_Fr_Quartier_Fr": "Id Lhoucine",
+        "Douar_Ar_Quartier_Ar": "?? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.13935241,
+        "Longitude / Y": -9.293113414,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.293113414000000461, 29.139352410000000759, -9.293113414000000461,
+        29.139352410000000759
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.293113414000000461, 29.139352410000000759]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Aday",
+        "Douar_Fr_Quartier_Fr": "Id Aza",
+        "Douar_Ar_Quartier_Ar": "?? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.1424912,
+        "Longitude / Y": -9.295895687,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.295895686999999796, 29.142491199999998486, -9.295895686999999796,
+        29.142491199999998486
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.295895686999999796, 29.142491199999998486]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Aday",
+        "Douar_Fr_Quartier_Fr": "Tagadirt",
+        "Douar_Ar_Quartier_Ar": "?????? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.14401485,
+        "Longitude / Y": -9.295444409,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.295444409, 29.14401485000000136, -9.295444409, 29.14401485000000136
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.295444409, 29.14401485000000136]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Aday",
+        "Douar_Fr_Quartier_Fr": "Lalla Mellouka",
+        "Douar_Ar_Quartier_Ar": "??????? ????? (???? ?????)",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.20892053,
+        "Longitude / Y": -9.363011337,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.363011336999999656, 29.208920530000000326, -9.363011336999999656,
+        29.208920530000000326
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.363011336999999656, 29.208920530000000326]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Aday",
+        "Douar_Fr_Quartier_Fr": "Taanount",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.21656707,
+        "Longitude / Y": -9.350674379000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.350674379000000869, 29.21656707, -9.350674379000000869, 29.21656707
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.350674379000000869, 29.21656707]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Aday",
+        "Douar_Fr_Quartier_Fr": "Ouawmloukt",
+        "Douar_Ar_Quartier_Ar": "?????? ?????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.19836121,
+        "Longitude / Y": -9.378452497,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.37845249699999961, 29.19836121000000162, -9.37845249699999961,
+        29.19836121000000162
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.37845249699999961, 29.19836121000000162]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Aday",
+        "Douar_Fr_Quartier_Fr": "Ait Iloul",
+        "Douar_Ar_Quartier_Ar": "??? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.12935879,
+        "Longitude / Y": -9.280166026,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.280166025999999846, 29.129358790000001278, -9.280166025999999846,
+        29.129358790000001278
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.280166025999999846, 29.129358790000001278]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Amtdi",
+        "Douar_Fr_Quartier_Fr": "Id Aissa",
+        "Douar_Ar_Quartier_Ar": "?? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.24189499,
+        "Longitude / Y": -9.182031612,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.182031611999999399, 29.2418949899999987, -9.182031611999999399,
+        29.2418949899999987
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.182031611999999399, 29.2418949899999987]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Amtdi",
+        "Douar_Fr_Quartier_Fr": "Aglouy",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.24164609,
+        "Longitude / Y": -9.176101856000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.176101856000000723, 29.241646089999999703, -9.176101856000000723,
+        29.241646089999999703
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.176101856000000723, 29.241646089999999703]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Amtdi",
+        "Douar_Fr_Quartier_Fr": "Tazount",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.28130466,
+        "Longitude / Y": -9.301542466000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.301542466000000786, 29.28130466, -9.301542466000000786, 29.28130466
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.301542466000000786, 29.28130466]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Amtdi",
+        "Douar_Fr_Quartier_Fr": "Targa Ou Khdayr",
+        "Douar_Ar_Quartier_Ar": "???? ?? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.31178779,
+        "Longitude / Y": -9.214990602,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.214990602000000308, 29.311787790000000342, -9.214990602000000308,
+        29.311787790000000342
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.214990602000000308, 29.311787790000000342]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Amtdi",
+        "Douar_Fr_Quartier_Fr": "Agni Mellouln",
+        "Douar_Ar_Quartier_Ar": "???? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.18098422,
+        "Longitude / Y": -9.231520939,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.23152093899999926, 29.180984219999999141, -9.23152093899999926,
+        29.180984219999999141
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.23152093899999926, 29.180984219999999141]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Amtdi",
+        "Douar_Fr_Quartier_Fr": "Talilit",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.17757331,
+        "Longitude / Y": -9.10411061,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.104110609999999326, 29.177573309999999651, -9.104110609999999326,
+        29.177573309999999651
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.104110609999999326, 29.177573309999999651]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Aday",
+        "Commune": "Amtdi",
+        "Douar_Fr_Quartier_Fr": "Abariass",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.15600672,
+        "Longitude / Y": -9.201693537000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.201693537000000589, 29.156006720000000598, -9.201693537000000589,
+        29.156006720000000598
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.201693537000000589, 29.156006720000000598]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Ifrad nd El Houssin",
+        "Douar_Ar_Quartier_Ar": "???? ?? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.30052415,
+        "Longitude / Y": -9.720276345,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.720276345000000262, 29.3005241500000011, -9.720276345000000262,
+        29.3005241500000011
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.720276345000000262, 29.3005241500000011]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Id Ou Belkass",
+        "Douar_Ar_Quartier_Ar": "???? ?????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.29786704,
+        "Longitude / Y": -9.758103141,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.758103140999999425, 29.297867039999999861, -9.758103140999999425,
+        29.297867039999999861
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.758103140999999425, 29.297867039999999861]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Id Biougdar",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.30110988,
+        "Longitude / Y": -9.738301255,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.738301254999999657, 29.301109879999998498, -9.738301254999999657,
+        29.301109879999998498
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.738301254999999657, 29.301109879999998498]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Id Aamer",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.29234024,
+        "Longitude / Y": -9.746097101,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.746097101000000151, 29.292340240000001472, -9.746097101000000151,
+        29.292340240000001472
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.746097101000000151, 29.292340240000001472]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Igourarene",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.26835409,
+        "Longitude / Y": -9.77369959,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.77369958999999966, 29.26835408999999899, -9.77369958999999966,
+        29.26835408999999899
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.77369958999999966, 29.26835408999999899]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Id Ou Belaaid",
+        "Douar_Ar_Quartier_Ar": "??????? ?? ???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.26374302,
+        "Longitude / Y": -9.744949478000001,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.744949478000000553, 29.263743019999999717, -9.744949478000000553,
+        29.263743019999999717
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.744949478000000553, 29.263743019999999717]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Id Boutzoua",
+        "Douar_Ar_Quartier_Ar": "?? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.25719059,
+        "Longitude / Y": -9.766190673000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.766190673000000544, 29.257190590000000441, -9.766190673000000544,
+        29.257190590000000441
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.766190673000000544, 29.257190590000000441]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Id Abla Ou Lhaj",
+        "Douar_Ar_Quartier_Ar": "?? ???? ???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.29363985,
+        "Longitude / Y": -9.726195218000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.726195218000000864, 29.293639850000001701, -9.726195218000000864,
+        29.293639850000001701
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.726195218000000864, 29.293639850000001701]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Id Abla Ou Said",
+        "Douar_Ar_Quartier_Ar": "?????? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.2971156,
+        "Longitude / Y": -9.735649756000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.735649756000000821, 29.297115600000001479, -9.735649756000000821,
+        29.297115600000001479
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.735649756000000821, 29.297115600000001479]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Id Haitouf",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.27623497,
+        "Longitude / Y": -9.740053999000001,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.740053999000000573, 29.276234970000000857, -9.740053999000000573,
+        29.276234970000000857
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.740053999000000573, 29.276234970000000857]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Affa Ikoucharen",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.27138657,
+        "Longitude / Y": -9.707980743,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.707980743000000246, 29.27138657000000066, -9.707980743000000246,
+        29.27138657000000066
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.707980743000000246, 29.27138657000000066]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Tassila",
+        "Douar_Ar_Quartier_Ar": "?????? ???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.21814768,
+        "Longitude / Y": -9.761504796000001,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.761504796000000539, 29.218147680000001287, -9.761504796000000539,
+        29.218147680000001287
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.761504796000000539, 29.218147680000001287]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Ait Boufoulen",
+        "Douar_Fr_Quartier_Fr": "Imdichen",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.2331055,
+        "Longitude / Y": -9.763399636000001,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.763399636000000825, 29.233105500000000632, -9.763399636000000825,
+        29.233105500000000632
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.763399636000000825, 29.233105500000000632]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Tagante",
+        "Douar_Fr_Quartier_Fr": "Timsort",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.23188241,
+        "Longitude / Y": -9.663640492000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.663640492000000748, 29.23188241000000076, -9.663640492000000748,
+        29.23188241000000076
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.663640492000000748, 29.23188241000000076]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Tagante",
+        "Douar_Fr_Quartier_Fr": "Imawn",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.20730635,
+        "Longitude / Y": -9.730304298,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.730304298, 29.20730634999999964, -9.730304298, 29.20730634999999964
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.730304298, 29.20730634999999964]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Tagante",
+        "Douar_Fr_Quartier_Fr": "Ouizgan",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.14854055,
+        "Longitude / Y": -9.694162974,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.694162973999999267, 29.148540549999999882, -9.694162973999999267,
+        29.148540549999999882
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.694162973999999267, 29.148540549999999882]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Bouizakarne",
+        "Commune": "Tagante",
+        "Douar_Fr_Quartier_Fr": "Tagante  Centre",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.12438564,
+        "Longitude / Y": -9.785613969,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.785613969, 29.124385639999999853, -9.785613969, 29.124385639999999853
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.785613969, 29.124385639999999853]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "ifrane centre",
+        "Douar_Ar_Quartier_Ar": "????? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.19845409,
+        "Longitude / Y": -9.541807935,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.541807934999999574, 29.198454089999998473, -9.541807934999999574,
+        29.198454089999998473
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.541807934999999574, 29.198454089999998473]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Ihjamn",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.20649153,
+        "Longitude / Y": -9.49169856,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.491698559999999674, 29.206491530000000978, -9.491698559999999674,
+        29.206491530000000978
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.491698559999999674, 29.206491530000000978]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Id Cheikh Ahmed",
+        "Douar_Ar_Quartier_Ar": "?? ????? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.20066319,
+        "Longitude / Y": -9.498627541,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.498627540999999397, 29.200663190000000213, -9.498627540999999397,
+        29.200663190000000213
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.498627540999999397, 29.200663190000000213]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Id Taleb Ou Said",
+        "Douar_Ar_Quartier_Ar": "?? ?????? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.24609071,
+        "Longitude / Y": -9.453005732,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.453005731999999384, 29.246090710000000712, -9.453005731999999384,
+        29.246090710000000712
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.453005731999999384, 29.246090710000000712]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Idaoumarkt",
+        "Douar_Ar_Quartier_Ar": "?????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.1884293,
+        "Longitude / Y": -9.517396758,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.51739675800000029, 29.188429299999999245, -9.51739675800000029,
+        29.188429299999999245
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.51739675800000029, 29.188429299999999245]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Id Salem",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.18862073,
+        "Longitude / Y": -9.496656371,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.496656371000000263, 29.188620730000000236, -9.496656371000000263,
+        29.188620730000000236
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.496656371000000263, 29.188620730000000236]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Id Ali Ou Lhaj",
+        "Douar_Ar_Quartier_Ar": "????? ?? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.20846899,
+        "Longitude / Y": -9.539222954,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.539222953999999532, 29.20846899, -9.539222953999999532, 29.20846899
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.539222953999999532, 29.20846899]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Id Ichou",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.25152329,
+        "Longitude / Y": -9.448138987,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.4481389870000001, 29.251523290000001509, -9.4481389870000001,
+        29.251523290000001509
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.4481389870000001, 29.251523290000001509]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Irz",
+        "Douar_Ar_Quartier_Ar": "???",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.21108063,
+        "Longitude / Y": -9.49293612,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.492936119999999534, 29.211080630000001435, -9.492936119999999534,
+        29.211080630000001435
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.492936119999999534, 29.211080630000001435]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Assaka",
+        "Douar_Ar_Quartier_Ar": "????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.1869055,
+        "Longitude / Y": -9.528273245,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.528273244999999392, 29.186905500000001723, -9.528273244999999392,
+        29.186905500000001723
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.528273244999999392, 29.186905500000001723]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Aghbalou",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.1923514,
+        "Longitude / Y": -9.500502472000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.500502472000000864, 29.192351399999999728, -9.500502472000000864,
+        29.192351399999999728
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.500502472000000864, 29.192351399999999728]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Agadir Nbouhadma",
+        "Douar_Ar_Quartier_Ar": "?????? ???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.19489251,
+        "Longitude / Y": -9.466814003,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.466814002999999644, 29.194892509999998964, -9.466814002999999644,
+        29.194892509999998964
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.466814002999999644, 29.194892509999998964]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Igaceln",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.22110831,
+        "Longitude / Y": -9.481792704,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.481792704, 29.221108310000001751, -9.481792704, 29.221108310000001751
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.481792704, 29.221108310000001751]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Aguersouak",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.23660253,
+        "Longitude / Y": -9.496441962,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.496441962000000458, 29.236602529999998978, -9.496441962000000458,
+        29.236602529999998978
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.496441962000000458, 29.236602529999998978]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Akchtim",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.2346099,
+        "Longitude / Y": -9.487237636,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.487237635999999696, 29.234609899999998817, -9.487237635999999696,
+        29.234609899999998817
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.487237635999999696, 29.234609899999998817]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Aguemad",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.23562175,
+        "Longitude / Y": -9.450250588,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.450250587999999397, 29.23562175, -9.450250587999999397, 29.23562175
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.450250587999999397, 29.23562175]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Al Handak",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.21258088,
+        "Longitude / Y": -9.489002531000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.489002531000000573, 29.21258088000000086, -9.489002531000000573,
+        29.21258088000000086
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.489002531000000573, 29.21258088000000086]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Elhoust",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.20914535,
+        "Longitude / Y": -9.553929002,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.553929002000000281, 29.20914535, -9.553929002000000281, 29.20914535
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.553929002000000281, 29.20914535]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Anammer",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.24495976,
+        "Longitude / Y": -9.451551044,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.451551044000000346, 29.244959760000000415, -9.451551044000000346,
+        29.244959760000000415
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.451551044000000346, 29.244959760000000415]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Tassila",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.22109092,
+        "Longitude / Y": -9.520835647,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.520835647000000179, 29.221090920000001745, -9.520835647000000179,
+        29.221090920000001745
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.520835647000000179, 29.221090920000001745]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Taghoulast",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.21889918,
+        "Longitude / Y": -9.485913135000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.485913135000000551, 29.218899180000001081, -9.485913135000000551,
+        29.218899180000001081
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.485913135000000551, 29.218899180000001081]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Taghoni",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.21450204,
+        "Longitude / Y": -9.487711742,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.487711742000000115, 29.214502039999999283, -9.487711742000000115,
+        29.214502039999999283
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.487711742000000115, 29.214502039999999283]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Taourirt ",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.23952666,
+        "Longitude / Y": -9.445552004,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.445552003999999613, 29.239526659999999225, -9.445552003999999613,
+        29.239526659999999225
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.445552003999999613, 29.239526659999999225]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Tabahnift",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.24586689,
+        "Longitude / Y": -9.444611905,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.444611905000000363, 29.245866889999998506, -9.444611905000000363,
+        29.245866889999998506
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.444611905000000363, 29.245866889999998506]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Tabasrirte",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.21677345,
+        "Longitude / Y": -9.487208151000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.487208151000000811, 29.216773450000001588, -9.487208151000000811,
+        29.216773450000001588
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.487208151000000811, 29.216773450000001588]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Taddart",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.19834493,
+        "Longitude / Y": -9.4986276,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.498627600000000726, 29.198344930000001085, -9.498627600000000726,
+        29.198344930000001085
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.498627600000000726, 29.198344930000001085]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Tidli",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.2082504,
+        "Longitude / Y": -9.546542494000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.546542494000000545, 29.208250400000000724, -9.546542494000000545,
+        29.208250400000000724
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.546542494000000545, 29.208250400000000724]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Taryal",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.22189178,
+        "Longitude / Y": -9.483115072,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.483115072000000367, 29.22189178, -9.483115072000000367, 29.22189178
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.483115072000000367, 29.22189178]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Taskala",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.23975069,
+        "Longitude / Y": -9.450045026,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.450045025999999737, 29.239750690000001043, -9.450045025999999737,
+        29.239750690000001043
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.450045025999999737, 29.239750690000001043]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Timazguida El Jomouaa",
+        "Douar_Ar_Quartier_Ar": "?????? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.22771503,
+        "Longitude / Y": -9.467556435000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.467556435000000548, 29.227715029999998819, -9.467556435000000548,
+        29.227715029999998819
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.467556435000000548, 29.227715029999998819]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Taourirt Izakarn",
+        "Douar_Ar_Quartier_Ar": "?????? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.23435855,
+        "Longitude / Y": -9.453892225000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.453892225000000593, 29.23435854999999961, -9.453892225000000593,
+        29.23435854999999961
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.453892225000000593, 29.23435854999999961]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Taourirt Ali Majout",
+        "Douar_Ar_Quartier_Ar": "?????? ??? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.19148504,
+        "Longitude / Y": -9.507007055000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.507007055000000761, 29.191485039999999884, -9.507007055000000761,
+        29.191485039999999884
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.507007055000000761, 29.191485039999999884]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Tighira",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.21186276,
+        "Longitude / Y": -9.547426662,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.547426661999999453, 29.211862759999998929, -9.547426661999999453,
+        29.211862759999998929
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.547426661999999453, 29.211862759999998929]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Tighradain",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.23345376,
+        "Longitude / Y": -9.462307075,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.462307075, 29.233453759999999733, -9.462307075, 29.233453759999999733
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.462307075, 29.233453759999999733]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Timoussan",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.18626066,
+        "Longitude / Y": -9.501932003,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.501932003000000293, 29.186260659999998524, -9.501932003000000293,
+        29.186260659999998524
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.501932003000000293, 29.186260659999998524]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Tinzert",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.20511027,
+        "Longitude / Y": -9.493644162000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.493644162000000719, 29.205110269999998707, -9.493644162000000719,
+        29.205110269999998707
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.493644162000000719, 29.205110269999998707]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Zaouia Lhaj Ayoub",
+        "Douar_Ar_Quartier_Ar": "????? ????? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.21999143,
+        "Longitude / Y": -9.478291756000001,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.478291756000000845, 29.219991430000000321, -9.478291756000000845,
+        29.219991430000000321
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.478291756000000845, 29.219991430000000321]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Zaouia Ntzgart",
+        "Douar_Ar_Quartier_Ar": "????? ???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.22210583,
+        "Longitude / Y": -9.477309651000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.477309651000000557, 29.222105830000000282, -9.477309651000000557,
+        29.222105830000000282
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.477309651000000557, 29.222105830000000282]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Souk Oufella",
+        "Douar_Ar_Quartier_Ar": "??? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.19873762,
+        "Longitude / Y": -9.543639199,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.543639198999999351, 29.198737619999999282, -9.543639198999999351,
+        29.198737619999999282
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.543639198999999351, 29.198737619999999282]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Sidi Daoud",
+        "Douar_Ar_Quartier_Ar": "???? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.24068679,
+        "Longitude / Y": -9.452643446,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.452643445999999727, 29.240686790000001594, -9.452643445999999727,
+        29.240686790000001594
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.452643445999999727, 29.240686790000001594]
+      }
+    },
+    {
+          "type": "Feature",
+          "properties": {
+            "Cercle/Pachalik": "Bouizakarne",
+            "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+            "Commune": "Ifrane Atlas Saghir",
+            "Douar_Fr_Quartier_Fr": "Frat",
+            "Douar_Ar_Quartier_Ar": "???? ????",
+            "Type_douar_Quartier": "Douar",
+            "Latitude / X": 29.24068679,
+            "Longitude / Y": -9.452643446,
+            "SRM_oui_non": "non",
+            "Commune_oui_non": "non",
+            "Association_oui_non": "oui",
+            "Individuelle_oui_non": "non"
+          },
+          "bbox": [
+            -9.452643445999999727, 29.240686790000001594, -9.452643445999999727,
+            29.240686790000001594
+          ],
+          "geometry": {
+            "type": "Point",
+            "coordinates": [-9.452643445999999727, 29.240686790000001594]
+          }
+        },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Timoulay",
+        "Douar_Fr_Quartier_Fr": "Id Hit",
+        "Douar_Ar_Quartier_Ar": "?? ???",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.18750749,
+        "Longitude / Y": -9.592176214,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.592176214000000201, 29.187507490000001553, -9.592176214000000201,
+        29.187507490000001553
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.592176214000000201, 29.187507490000001553]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Timoulay",
+        "Douar_Fr_Quartier_Fr": "Igharghar",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.10622515,
+        "Longitude / Y": -9.587492235,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.587492234999999141, 29.106225150000000212, -9.587492234999999141,
+        29.106225150000000212
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.587492234999999141, 29.106225150000000212]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Timoulay",
+        "Douar_Fr_Quartier_Fr": "Ighrem",
+        "Douar_Ar_Quartier_Ar": "????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.00681919,
+        "Longitude / Y": -9.667368775,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.667368775, 29.00681919000000164, -9.667368775, 29.00681919000000164
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.667368775, 29.00681919000000164]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Timoulay",
+        "Douar_Fr_Quartier_Fr": "Ikkam",
+        "Douar_Ar_Quartier_Ar": "????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.10089914,
+        "Longitude / Y": -9.599295464000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.599295464000000777, 29.100899139999999221, -9.599295464000000777,
+        29.100899139999999221
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.599295464000000777, 29.100899139999999221]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Timoulay",
+        "Douar_Fr_Quartier_Fr": "Ait Jerrar",
+        "Douar_Ar_Quartier_Ar": "??? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.13829634,
+        "Longitude / Y": -9.57322591,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.573225909999999672, 29.138296340000000129, -9.573225909999999672,
+        29.138296340000000129
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.573225909999999672, 29.138296340000000129]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Timoulay",
+        "Douar_Fr_Quartier_Fr": "Talaint",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.16877143,
+        "Longitude / Y": -9.567023193000001,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.567023193000000703, 29.168771429999999611, -9.567023193000000703,
+        29.168771429999999611
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.567023193000000703, 29.168771429999999611]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Timoulay",
+        "Douar_Fr_Quartier_Fr": "Tislan",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.11736012,
+        "Longitude / Y": -9.583469291,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.583469291000000112, 29.117360120000000734, -9.583469291000000112,
+        29.117360120000000734
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.583469291000000112, 29.117360120000000734]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Timoulay",
+        "Douar_Fr_Quartier_Fr": "Timoulay Izddar",
+        "Douar_Ar_Quartier_Ar": "??????? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.16790401,
+        "Longitude / Y": -9.575496302,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.57549630199999946, 29.167904010000000881, -9.57549630199999946,
+        29.167904010000000881
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.57549630199999946, 29.167904010000000881]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Timoulay",
+        "Douar_Fr_Quartier_Fr": "Timoulay Oufella",
+        "Douar_Ar_Quartier_Ar": "??????? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.1725059325631,
+        "Longitude / Y": -9.58749309006481,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.587493090000000606, 29.172505929999999807, -9.587493090000000606,
+        29.172505929999999807
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.587493090000000606, 29.172505929999999807]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Id Boulahcen",
+        "Douar_Ar_Quartier_Ar": "?????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.10173774,
+        "Longitude / Y": -9.34819487,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.348194870000000378, 29.101737740000000798, -9.348194870000000378,
+        29.101737740000000798
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.348194870000000378, 29.101737740000000798]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Idkan Lmsouft",
+        "Douar_Ar_Quartier_Ar": "????? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.11717938,
+        "Longitude / Y": -9.515078324,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.515078323999999199, 29.117179379999999611, -9.515078323999999199,
+        29.117179379999999611
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.515078323999999199, 29.117179379999999611]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Azmzki",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.04072003,
+        "Longitude / Y": -9.750759935,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.750759934999999601, 29.040720029999999241, -9.750759934999999601,
+        29.040720029999999241
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.750759934999999601, 29.040720029999999241]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Aarich",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.8062441,
+        "Longitude / Y": -9.736398351,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.736398351, 28.806244100000000685, -9.736398351, 28.806244100000000685
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.736398351, 28.806244100000000685]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Agadir Idran",
+        "Douar_Ar_Quartier_Ar": "?????? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.09023864,
+        "Longitude / Y": -9.355297302,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.355297302000000315, 29.090238639999999037, -9.355297302000000315,
+        29.090238639999999037
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.355297302000000315, 29.090238639999999037]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Imstaln",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.03578558,
+        "Longitude / Y": -9.539178632,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.539178632000000491, 29.035785579999998873, -9.539178632000000491,
+        29.035785579999998873
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.539178632000000491, 29.035785579999998873]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Misgrad",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.824256,
+        "Longitude / Y": -9.668567027,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.668567027, 28.824255999999998323, -9.668567027, 28.824255999999998323
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.668567027, 28.824255999999998323]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Amghjit",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.85047249,
+        "Longitude / Y": -9.635746556000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.635746556000000851, 28.850472490000001358, -9.635746556000000851,
+        28.850472490000001358
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.635746556000000851, 28.850472490000001358]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Inoughran",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.86132151,
+        "Longitude / Y": -9.523534173,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.523534172999999825, 28.86132150999999979, -9.523534172999999825,
+        28.86132150999999979
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.523534172999999825, 28.86132150999999979]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Bouiaala",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.10287344,
+        "Longitude / Y": -9.343842664,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.343842664000000298, 29.102873439999999761, -9.343842664000000298,
+        29.102873439999999761
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.343842664000000298, 29.102873439999999761]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Targamait",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.83503919,
+        "Longitude / Y": -9.567353373,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.56735337299999955, 28.83503918999999982, -9.56735337299999955,
+        28.83503918999999982
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.56735337299999955, 28.83503918999999982]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Taounikht",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.09970851,
+        "Longitude / Y": -9.686802108,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.686802108000000189, 29.099708509999999251, -9.686802108000000189,
+        29.099708509999999251
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.686802108000000189, 29.099708509999999251]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Tagadrine",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.87545444,
+        "Longitude / Y": -9.708252081,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.708252080999999478, 28.875454439999998613, -9.708252080999999478,
+        28.875454439999998613
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.708252080999999478, 28.875454439999998613]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Tikhabrine",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.07235348,
+        "Longitude / Y": -9.37876663,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.378766629999999438, 29.072353480000000303, -9.378766629999999438,
+        29.072353480000000303
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.378766629999999438, 29.072353480000000303]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Tizgui Ntkaboucht",
+        "Douar_Ar_Quartier_Ar": "????? ????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.77715452,
+        "Longitude / Y": -9.619946054,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.619946053999999691, 28.777154519999999849, -9.619946053999999691,
+        28.777154519999999849
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.619946053999999691, 28.777154519999999849]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Taymzrkit",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.9827264,
+        "Longitude / Y": -9.6930192,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.693019200000000168, 28.982726400000000666, -9.693019200000000168,
+        28.982726400000000666
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.693019200000000168, 28.982726400000000666]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Kasbat Id Moussa",
+        "Douar_Ar_Quartier_Ar": "???? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.98466522,
+        "Longitude / Y": -9.591305958,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.591305957999999521, 28.984665220000000119, -9.591305957999999521,
+        28.984665220000000119
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.591305957999999521, 28.984665220000000119]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Mayt Oulia",
+        "Douar_Ar_Quartier_Ar": "???? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.98317412,
+        "Longitude / Y": -9.403206384000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.403206384000000639, 28.983174120000001039, -9.403206384000000639,
+        28.983174120000001039
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.403206384000000639, 28.983174120000001039]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Ouaouzkart",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.93196445,
+        "Longitude / Y": -9.622605504,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.622605503999999144, 28.931964449999998834, -9.622605503999999144,
+        28.931964449999998834
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.622605503999999144, 28.931964449999998834]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Taghjijt",
+        "Commune": "Taghjijt",
+        "Douar_Fr_Quartier_Fr": "Ouaouknikht",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.0603865600133,
+        "Longitude / Y": -9.6468901025772,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.646890103000000494, 29.06038656000000131, -9.646890103000000494,
+        29.06038656000000131
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.646890103000000494, 29.06038656000000131]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Aferkat",
+        "Douar_Fr_Quartier_Fr": "Aferkat",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.67308186,
+        "Longitude / Y": -10.2975532,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.297553199999999407, 28.67308186, -10.297553199999999407, 28.67308186
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.297553199999999407, 28.67308186]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Aferkat",
+        "Douar_Fr_Quartier_Fr": "Hassi Lgah",
+        "Douar_Ar_Quartier_Ar": "???? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.61575766,
+        "Longitude / Y": -10.44220794,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.442207939999999411, 28.615757659999999873, -10.442207939999999411,
+        28.615757659999999873
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.442207939999999411, 28.615757659999999873]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Aferkat",
+        "Douar_Fr_Quartier_Fr": "Ain Ait Yassin",
+        "Douar_Ar_Quartier_Ar": "??? ??? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.7413757404245,
+        "Longitude / Y": -10.3137041140224,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.313704109999999758, 28.741375739999998729, -10.313704109999999758,
+        28.741375739999998729
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.313704109999999758, 28.741375739999998729]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Ait El Khannouss",
+        "Douar_Ar_Quartier_Ar": "??? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.92442016,
+        "Longitude / Y": -10.00365664,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.003656640000000877, 28.924420160000000379, -10.003656640000000877,
+        28.924420160000000379
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.003656640000000877, 28.924420160000000379]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Ait Messaoud",
+        "Douar_Ar_Quartier_Ar": "??? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.84887349,
+        "Longitude / Y": -10.20584875,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.20584874999999947, 28.848873489999999009, -10.20584874999999947,
+        28.848873489999999009
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.20584874999999947, 28.848873489999999009]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Tarmguist",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.94676008,
+        "Longitude / Y": -9.95851888,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.95851887999999974, 28.94676008000000067, -9.95851887999999974,
+        28.94676008000000067
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.95851887999999974, 28.94676008000000067]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Tayssa",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.9425339,
+        "Longitude / Y": -9.91988719,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -9.919887190000000743, 28.942533900000000813, -9.919887190000000743,
+        28.942533900000000813
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.919887190000000743, 28.942533900000000813]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Asrir",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.93857074,
+        "Longitude / Y": -9.956399023,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.95639902299999946, 28.938570739999999404, -9.95639902299999946,
+        28.938570739999999404
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.95639902299999946, 28.938570739999999404]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Zriouila",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.94475967,
+        "Longitude / Y": -9.950215308000001,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.950215308000000647, 28.944759669999999829, -9.950215308000000647,
+        28.944759669999999829
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.950215308000000647, 28.944759669999999829]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Ouzrououalt",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.97222485,
+        "Longitude / Y": -9.924243103,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.924243103000000232, 28.97222485, -9.924243103000000232, 28.97222485
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.924243103000000232, 28.97222485]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Ouaaroun charkia",
+        "Douar_Ar_Quartier_Ar": "?????? ???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.79704507,
+        "Longitude / Y": -10.15561315,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.155613150000000644, 28.797045069999999356, -10.155613150000000644,
+        28.797045069999999356
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.155613150000000644, 28.797045069999999356]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Aouinat Ahl Trikzi",
+        "Douar_Ar_Quartier_Ar": "????? ??? ????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.83127661,
+        "Longitude / Y": -10.23589976,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.235899760000000569, 28.831276609999999749, -10.235899760000000569,
+        28.831276609999999749
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.235899760000000569, 28.831276609999999749]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Ait Mhand",
+        "Douar_Ar_Quartier_Ar": "??? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.90986106,
+        "Longitude / Y": -10.16978834,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.169788340000000204, 28.909861060000000776, -10.169788340000000204,
+        28.909861060000000776
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.169788340000000204, 28.909861060000000776]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Asrir",
+        "Commune": "Asrir",
+        "Douar_Fr_Quartier_Fr": "Ait Bakou",
+        "Douar_Ar_Quartier_Ar": "??? ???",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.9425338994037,
+        "Longitude / Y": -9.1988718992151,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.160023360000000281, 28.947960080000001426, -10.160023360000000281,
+        28.947960080000001426
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.160023360000000281, 28.947960080000001426]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Fask",
+        "Commune": "Fask",
+        "Douar_Fr_Quartier_Fr": "El Borj",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.98360363,
+        "Longitude / Y": -9.830376832000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.830376832000000675, 28.983603630000001061, -9.830376832000000675,
+        28.983603630000001061
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.830376832000000675, 28.983603630000001061]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Fask",
+        "Commune": "Fask",
+        "Douar_Fr_Quartier_Fr": "Taourirt",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.9502155,
+        "Longitude / Y": -9.930949976000001,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.930949976000000845, 28.950215499999998769, -9.930949976000000845,
+        28.950215499999998769
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.930949976000000845, 28.950215499999998769]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Fask",
+        "Commune": "Fask",
+        "Douar_Fr_Quartier_Fr": "Taidalt",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.76065318,
+        "Longitude / Y": -9.772741192,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.772741191999999799, 28.760653179999998486, -9.772741191999999799,
+        28.760653179999998486
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.772741191999999799, 28.760653179999998486]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Fask",
+        "Commune": "Fask",
+        "Douar_Fr_Quartier_Fr": "Fask",
+        "Douar_Ar_Quartier_Ar": "????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.9836036344349,
+        "Longitude / Y": -9.83037683201366,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.889010292, 28.655245140000001669, -9.889010292, 28.655245140000001669
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.889010292, 28.655245140000001669]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Fask",
+        "Commune": "Tiglit",
+        "Douar_Fr_Quartier_Fr": "Bouzerzen",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.55628073,
+        "Longitude / Y": -10.2943674,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.294367400000000501, 28.556280730000001, -10.294367400000000501,
+        28.556280730000001
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.294367400000000501, 28.556280730000001]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Fask",
+        "Commune": "Tiglit",
+        "Douar_Fr_Quartier_Fr": "Talmarst",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.58818726,
+        "Longitude / Y": -10.2779977,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.277997700000000236, 28.588187260000001544, -10.277997700000000236,
+        28.588187260000001544
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.277997700000000236, 28.588187260000001544]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Fask",
+        "Commune": "Tiglit",
+        "Douar_Fr_Quartier_Fr": "Taouzerzant",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.57860264,
+        "Longitude / Y": -10.27956992,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.279569920000000138, 28.578602639999999724, -10.279569920000000138,
+        28.578602639999999724
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.279569920000000138, 28.578602639999999724]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Fask",
+        "Commune": "Tiglit",
+        "Douar_Fr_Quartier_Fr": "Timerghad",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.55432691,
+        "Longitude / Y": -10.30898493,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.30898492999999938, 28.554326910000000339, -10.30898492999999938,
+        28.554326910000000339
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.30898492999999938, 28.554326910000000339]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Fask",
+        "Commune": "Tiglit",
+        "Douar_Fr_Quartier_Fr": "Tiglit",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.48512875,
+        "Longitude / Y": -10.31047062,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.310470620000000253, 28.485128750000001219, -10.310470620000000253,
+        28.485128750000001219
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.310470620000000253, 28.485128750000001219]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Guelmim ",
+        "Pachalik/Ca�dat": "Fask",
+        "Commune": "Tiglit",
+        "Douar_Fr_Quartier_Fr": "Tinkmou",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.5641863160426,
+        "Longitude / Y": -10.2690727069003,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.26907270999999966, 28.564186320000001018, -10.26907270999999966,
+        28.564186320000001018
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.26907270999999966, 28.564186320000001018]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Echatea El Abied",
+        "Commune": "Echatea El Abied",
+        "Douar_Fr_Quartier_Fr": "El Faija",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.89889617,
+        "Longitude / Y": -10.63810357,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.638103570000000175, 28.898896170000000438, -10.638103570000000175,
+        28.898896170000000438
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.638103570000000175, 28.898896170000000438]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Echatea El Abied",
+        "Commune": "Echatea El Abied",
+        "Douar_Fr_Quartier_Fr": "Aguejgal",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.11753537,
+        "Longitude / Y": -10.3878163,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.38781630000000078, 29.117535369999998807, -10.38781630000000078,
+        29.117535369999998807
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.38781630000000078, 29.117535369999998807]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Echatea El Abied",
+        "Commune": "Echatea El Abied",
+        "Douar_Fr_Quartier_Fr": "Ras Etarf",
+        "Douar_Ar_Quartier_Ar": "??? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.8606865,
+        "Longitude / Y": -10.52120546,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.521205459999999121, 28.8606865, -10.521205459999999121, 28.8606865
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.521205459999999121, 28.8606865]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Echatea El Abied",
+        "Commune": "Echatea El Abied",
+        "Douar_Fr_Quartier_Fr": "Sidi Aissa Ou Ali",
+        "Douar_Ar_Quartier_Ar": "???? ???? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.01968825,
+        "Longitude / Y": -10.39755937,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.397559369999999745, 29.019688250000001517, -10.397559369999999745,
+        29.019688250000001517
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.397559369999999745, 29.019688250000001517]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Echatea El Abied",
+        "Commune": "Echatea El Abied",
+        "Douar_Fr_Quartier_Fr": "Ain Errahma",
+        "Douar_Ar_Quartier_Ar": "??? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.85147707,
+        "Longitude / Y": -10.50697131,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.506971310000000841, 28.85147707000000139, -10.506971310000000841,
+        28.85147707000000139
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.506971310000000841, 28.85147707000000139]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Echatea El Abied",
+        "Commune": "Echatea El Abied",
+        "Douar_Fr_Quartier_Fr": "Joui Oumanas",
+        "Douar_Ar_Quartier_Ar": "??? ?? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.8606865046403,
+        "Longitude / Y": -10.521205455861,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.513239499999999182, 28.875238580000001321, -10.513239499999999182,
+        28.875238580000001321
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.513239499999999182, 28.875238580000001321]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Labyar",
+        "Douar_Fr_Quartier_Fr": "Labyar",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.8382826,
+        "Longitude / Y": -10.42135662,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.421356619999999182, 28.838282599999999434, -10.421356619999999182,
+        28.838282599999999434
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.421356619999999182, 28.838282599999999434]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Labyar",
+        "Douar_Fr_Quartier_Fr": "Ras Agouyam",
+        "Douar_Ar_Quartier_Ar": "??? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.74198453,
+        "Longitude / Y": -10.38270488,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.382704880000000358, 28.741984529999999864, -10.382704880000000358,
+        28.741984529999999864
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.382704880000000358, 28.741984529999999864]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Labyar",
+        "Douar_Fr_Quartier_Fr": "Touighit",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.83687285,
+        "Longitude / Y": -10.35632586,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.356325860000000105, 28.836872849999998891, -10.356325860000000105,
+        28.836872849999998891
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.356325860000000105, 28.836872849999998891]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Labyar",
+        "Douar_Fr_Quartier_Fr": "Amaghod",
+        "Douar_Ar_Quartier_Ar": "?? ?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.662714,
+        "Longitude / Y": -10.625404,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.362542870000000406, 28.779234819999999218, -10.362542870000000406,
+        28.779234819999999218
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.362542870000000406, 28.779234819999999218]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Rass Oumlil",
+        "Douar_Fr_Quartier_Fr": "Aourioura",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.75609802,
+        "Longitude / Y": -10.85782241,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.857822410000000701, 28.756098019999999593, -10.857822410000000701,
+        28.756098019999999593
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.857822410000000701, 28.756098019999999593]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Rass Oumlil",
+        "Douar_Fr_Quartier_Fr": "Boulbaz",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.66110823,
+        "Longitude / Y": -10.76254722,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [-10.76254722, 28.66110823, -10.76254722, 28.66110823],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.76254722, 28.66110823]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Rass Oumlil",
+        "Douar_Fr_Quartier_Fr": "Timtnous",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.54763289,
+        "Longitude / Y": -10.783758,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.783758000000000621, 28.547632889999999151, -10.783758000000000621,
+        28.547632889999999151
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.783758000000000621, 28.547632889999999151]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Rass Oumlil",
+        "Douar_Fr_Quartier_Fr": "Khneig Lhmam",
+        "Douar_Ar_Quartier_Ar": "???? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.61187856,
+        "Longitude / Y": -10.60868593,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.60868593, 28.611878560000000959, -10.60868593, 28.611878560000000959
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.60868593, 28.611878560000000959]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Rass Oumlil",
+        "Douar_Fr_Quartier_Fr": "Khneig Laadam",
+        "Douar_Ar_Quartier_Ar": "???? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.5039133,
+        "Longitude / Y": -10.70475203,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.704752029999999863, 28.503913300000000675, -10.704752029999999863,
+        28.503913300000000675
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.704752029999999863, 28.503913300000000675]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Rass Oumlil",
+        "Douar_Fr_Quartier_Fr": "Rass Oumlil",
+        "Douar_Ar_Quartier_Ar": "??? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.66593456,
+        "Longitude / Y": -10.62725255,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.627252549999999687, 28.665934560000000175, -10.627252549999999687,
+        28.665934560000000175
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.627252549999999687, 28.665934560000000175]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Labyar",
+        "Commune": "Rass Oumlil",
+        "Douar_Fr_Quartier_Fr": "Ain Karma",
+        "Douar_Ar_Quartier_Ar": "??? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.5046969602209,
+        "Longitude / Y": -10.8461722504861,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "oui",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.846172250000000403, 28.504696960000000416, -10.846172250000000403,
+        28.504696960000000416
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.846172250000000403, 28.504696960000000416]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Abaynou",
+        "Douar_Fr_Quartier_Fr": "Abaynou",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.09632215,
+        "Longitude / Y": -10.01779515,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.017795149999999538, 29.096322149999998885, -10.017795149999999538,
+        29.096322149999998885
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.017795149999999538, 29.096322149999998885]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Abaynou",
+        "Douar_Fr_Quartier_Fr": "Igissel",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.08138209,
+        "Longitude / Y": -9.982466474000001,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.982466474000000645, 29.081382090000001739, -9.982466474000000645,
+        29.081382090000001739
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.982466474000000645, 29.081382090000001739]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Abaynou",
+        "Douar_Fr_Quartier_Fr": "Toutline",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.1078802511605,
+        "Longitude / Y": -9.89231373637779,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.892313736000000191, 29.107880250000000899, -9.892313736000000191,
+        29.107880250000000899
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.892313736000000191, 29.107880250000000899]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Laqsabi Tagoust",
+        "Douar_Fr_Quartier_Fr": "Laqsabi",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.98954664,
+        "Longitude / Y": -10.17172995,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.171729949999999576, 28.989546640000000366, -10.171729949999999576,
+        28.989546640000000366
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.171729949999999576, 28.989546640000000366]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Laqsabi Tagoust",
+        "Douar_Fr_Quartier_Fr": "Tesgunan",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.00440891,
+        "Longitude / Y": -10.179763,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.179762999999999451, 29.004408909999998656, -10.179762999999999451,
+        29.004408909999998656
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.179762999999999451, 29.004408909999998656]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Laqsabi Tagoust",
+        "Douar_Fr_Quartier_Fr": "Ouaaroun",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.94559701,
+        "Longitude / Y": -10.1656963,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.165696300000000463, 28.945597010000000182, -10.165696300000000463,
+        28.945597010000000182
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.165696300000000463, 28.945597010000000182]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Laqsabi Tagoust",
+        "Douar_Fr_Quartier_Fr": "Ahl Blal",
+        "Douar_Ar_Quartier_Ar": "??? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.00886764,
+        "Longitude / Y": -10.18499311,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.184993110000000627, 29.008867639999998289, -10.184993110000000627,
+        29.008867639999998289
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.184993110000000627, 29.008867639999998289]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Laqsabi Tagoust",
+        "Douar_Fr_Quartier_Fr": "Aabbouda",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.98604768,
+        "Longitude / Y": -10.21772706,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.217727059999999639, 28.98604767999999865, -10.217727059999999639,
+        28.98604767999999865
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.217727059999999639, 28.98604767999999865]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Laqsabi Tagoust",
+        "Douar_Fr_Quartier_Fr": "Oum Iffis",
+        "Douar_Ar_Quartier_Ar": "?? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.99995114,
+        "Longitude / Y": -10.22322942,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.223229419999999124, 28.999951140000000294, -10.223229419999999124,
+        28.999951140000000294
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.223229419999999124, 28.999951140000000294]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Laqsabi Tagoust",
+        "Douar_Fr_Quartier_Fr": "Chouikhat",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.00570128,
+        "Longitude / Y": -10.23286832,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.232868319999999684, 29.005701280000000253, -10.232868319999999684,
+        29.005701280000000253
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.232868319999999684, 29.005701280000000253]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Laqsabi Tagoust",
+        "Douar_Fr_Quartier_Fr": "Mzizoua",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 28.98355464,
+        "Longitude / Y": -10.32041509,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.320415089999999125, 28.983554640000001257, -10.320415089999999125,
+        28.983554640000001257
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.320415089999999125, 28.983554640000001257]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Taliouine Assaka",
+        "Douar_Fr_Quartier_Fr": "Agadir",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.02679195,
+        "Longitude / Y": -10.23186206,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.231862059999999204, 29.026791949999999787, -10.231862059999999204,
+        29.026791949999999787
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.231862059999999204, 29.026791949999999787]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Taliouine Assaka",
+        "Douar_Fr_Quartier_Fr": "Trassime",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.01531241,
+        "Longitude / Y": -10.2342918,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.234291799999999384, 29.01531241, -10.234291799999999384, 29.01531241
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.234291799999999384, 29.01531241]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Taliouine Assaka",
+        "Douar_Fr_Quartier_Fr": "Elmrabitin",
+        "Douar_Ar_Quartier_Ar": "?????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.01851877,
+        "Longitude / Y": -10.23821846,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.238218460000000576, 29.01851877, -10.238218460000000576, 29.01851877
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.238218460000000576, 29.01851877]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Taliouine Assaka",
+        "Douar_Fr_Quartier_Fr": "Elmaader",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.02013145,
+        "Longitude / Y": -10.22493905,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.224939049999999696, 29.020131450000000939, -10.224939049999999696,
+        29.020131450000000939
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.224939049999999696, 29.020131450000000939]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Taliouine Assaka",
+        "Douar_Fr_Quartier_Fr": "Ahl Hmaid",
+        "Douar_Ar_Quartier_Ar": "??? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.01725499,
+        "Longitude / Y": -10.23819645,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.238196450000000226, 29.017254990000001413, -10.238196450000000226,
+        29.017254990000001413
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.238196450000000226, 29.017254990000001413]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Taliouine Assaka",
+        "Douar_Fr_Quartier_Fr": "Ahl Ghomid",
+        "Douar_Ar_Quartier_Ar": "??? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.02328624,
+        "Longitude / Y": -10.23720147,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.237201470000000469, 29.023286240000000902, -10.237201470000000469,
+        29.023286240000000902
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.237201470000000469, 29.023286240000000902]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Taliouine Assaka",
+        "Douar_Fr_Quartier_Fr": "Ioutlan",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.0281929564653,
+        "Longitude / Y": -10.2283052810005,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.228305280000000721, 29.028192959999998379, -10.228305280000000721,
+        29.028192959999998379
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.228305280000000721, 29.028192959999998379]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Igr Moussa",
+        "Douar_Ar_Quartier_Ar": "??? ???? ?? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.07905215,
+        "Longitude / Y": -10.27161562,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.271615620000000391, 29.079052149999998989, -10.271615620000000391,
+        29.079052149999998989
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.271615620000000391, 29.079052149999998989]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Laarigib",
+        "Douar_Ar_Quartier_Ar": "?????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.08912679,
+        "Longitude / Y": -10.26863592,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.268635919999999473, 29.089126790000001677, -10.268635919999999473,
+        29.089126790000001677
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.268635919999999473, 29.089126790000001677]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Lakrakif",
+        "Douar_Ar_Quartier_Ar": "????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.0887814,
+        "Longitude / Y": -10.27317863,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.273178630000000311, 29.088781399999998456, -10.273178630000000311,
+        29.088781399999998456
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.273178630000000311, 29.088781399999998456]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "El Malaab",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.08461361,
+        "Longitude / Y": -10.27456075,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.274560749999999132, 29.084613610000001671, -10.274560749999999132,
+        29.084613610000001671
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.274560749999999132, 29.084613610000001671]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Oum Tfrdine",
+        "Douar_Ar_Quartier_Ar": "?? ???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.08601738,
+        "Longitude / Y": -10.26728725,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.267287250000000753, 29.086017380000001253, -10.267287250000000753,
+        29.086017380000001253
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.267287250000000753, 29.086017380000001253]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Oum Talgatine",
+        "Douar_Ar_Quartier_Ar": "?? ????????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.08859506,
+        "Longitude / Y": -10.25796966,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.257969660000000545, 29.088595059999999393, -10.257969660000000545,
+        29.088595059999999393
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.257969660000000545, 29.088595059999999393]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Ahl Boussalem",
+        "Douar_Ar_Quartier_Ar": "??? ?? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.08936956,
+        "Longitude / Y": -10.26631313,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.266313130000000342, 29.089369560000001513, -10.266313130000000342,
+        29.089369560000001513
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.266313130000000342, 29.089369560000001513]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Boujrif",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.08184567,
+        "Longitude / Y": -10.33123574,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -10.331235740000000334, 29.08184566999999987, -10.331235740000000334,
+        29.08184566999999987
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.331235740000000334, 29.08184566999999987]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Boukhrban",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.09046833,
+        "Longitude / Y": -10.26307374,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.26307373999999939, 29.090468330000000208, -10.26307373999999939,
+        29.090468330000000208
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.26307373999999939, 29.090468330000000208]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Boukerkour",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.09538498,
+        "Longitude / Y": -10.29955427,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "oui"
+      },
+      "bbox": [
+        -10.299554269999999789, 29.09538497999999862, -10.299554269999999789,
+        29.09538497999999862
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.299554269999999789, 29.09538497999999862]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Taroumit",
+        "Douar_Ar_Quartier_Ar": "???????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.07486614,
+        "Longitude / Y": -10.27593799,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.275937989999999189, 29.074866140000001025, -10.275937989999999189,
+        29.074866140000001025
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.275937989999999189, 29.074866140000001025]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Dar Taleb",
+        "Douar_Ar_Quartier_Ar": "??? ??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.07764835,
+        "Longitude / Y": -10.27804861,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.278048610000000807, 29.077648350000000477, -10.278048610000000807,
+        29.077648350000000477
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.278048610000000807, 29.077648350000000477]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Sidi Yennou",
+        "Douar_Ar_Quartier_Ar": "???? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.08094495,
+        "Longitude / Y": -10.28119787,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.281197869999999739, 29.080944949999999238, -10.281197869999999739,
+        29.080944949999999238
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.281197869999999739, 29.080944949999999238]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Abbouda",
+        "Douar_Ar_Quartier_Ar": "?????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.08137938,
+        "Longitude / Y": -10.26946271,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.269462710000000882, 29.081379380000001333, -10.269462710000000882,
+        29.081379380000001333
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.269462710000000882, 29.081379380000001333]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Foum Agni",
+        "Douar_Ar_Quartier_Ar": "?? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.08449834,
+        "Longitude / Y": -10.25072601,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.250726009999999278, 29.084498339999999672, -10.250726009999999278,
+        29.084498339999999672
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.250726009999999278, 29.084498339999999672]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Laqsabi",
+        "Pachalik/Ca�dat": "Laqsabi",
+        "Commune": "Targa Wassay",
+        "Douar_Fr_Quartier_Fr": "Miraman",
+        "Douar_Ar_Quartier_Ar": "??????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.07833046,
+        "Longitude / Y": -10.25347284,
+        "SRM_oui_non": "oui",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "non",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -10.253472840000000588, 29.078330460000000102, -10.253472840000000588,
+        29.078330460000000102
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.253472840000000588, 29.078330460000000102]
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+<div class="container-fluid ">
+  <div class=" py-4  ">
+    <div class="row">
+
+      <!-- MAP -->
+      <div class="col-lg-8 col-sm-12">
+        <div class="card">
+          <div class="card-header headercard">
+            <h6 class="mb-0">Carte Interactive de la Région</h6>
+          </div>
+
+          <div class="card-body">
+            <div class="d-grid gap-2 col-6 mx-auto mb-2" *ngIf="selected?.type ==='Province' ">
+              <a class="btn btn-primary btn-sm px-5" [routerLink]="['/communes']">
+                Voir Détails
+              </a>
+            </div>
+            <iframe [src]="mapUrl" width="100%" height="600" class="border border-1">
+            </iframe>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- INFO -->
+      <div class="col-lg-4 col-sm-12 ">
+        <div class="card">
+          <div class="card-header headercard">
+            <h6 class="mb-0">Informations</h6>
+          </div>
+          <div class="card-body">
+            <ng-container [ngSwitch]="selected?.type">
+
+              <!-- ================= PROVINCE ================= -->
+              <ng-container *ngSwitchCase="'Province'">
+                <div class="d-grid gap-2 d-none">
+                  <a class="btn btn-primary btn-sm px-5" [routerLink]="['/communes']">
+                    Voir Détails
+                  </a>
+                </div>
+
+                <div class="indicateurs-header">
+                  <i class="bi bi-bar-chart-fill"></i>
+                  <span>Indicateurs territoriaux – Province</span>
+                </div>
+
+                <div class="indicateurs-row">
+                  <div class="indicateur-item" *ngFor="let item of dataIndicateurprovince"
+                    [ngStyle]="{ background: !item.icon ? 'rgba(13, 110, 253, 0.12)': null }">
+
+                    <div *ngIf="item.icon" class="icon-box">
+                      <i [class]="item.icon"></i>
+                    </div>
+
+                    <div class="text-box">
+                      <span class="label ">{{
+                        item.label }}</span>
+                      <span class="value">{{
+                        item.value }}</span>
+                    </div>
+
+                  </div>
+                </div>
+
+              </ng-container>
+
+              <!-- ================= REGION ================= -->
+              <ng-container *ngSwitchCase="'Region'">
+
+
+
+                <div class="indicateurs-header " style="color: #e30000;">
+                  <i class="bi bi-bar-chart-fill"></i>
+                  <span>Indicateurs territoriaux – Région</span>
+                </div>
+
+                <div class="indicateurs-row ">
+                  <div class="indicateur-item " *ngFor="let item of dataIndicateurRegion"
+                    [ngStyle]="{ background: !item.icon ? 'rgb(208 6 6 / 28%)': null }">
+
+                    <div *ngIf="item.icon" class="icon-box-region">
+                      <i *ngIf="item.icon" [class]="item.icon"></i>
+                    </div>
+
+                    <div class="text-box">
+                      <span class="label">{{ item.label }}</span>
+                      <span class="value">{{ item.value }}</span>
+                    </div>
+
+                  </div>
+                </div>
+
+              </ng-container>
+
+              <!-- ================= AUCUNE SELECTION ================= -->
+              <ng-container *ngSwitchDefault>
+                <p class="text-muted">
+                  Cette section affiche des informations détaillées sur la région ou la
+                  province sélectionnée dans la carte interactive.
+                </p>
+              </ng-container>
+            </ng-container>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

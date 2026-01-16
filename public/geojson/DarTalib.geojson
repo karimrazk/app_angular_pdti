@@ -1,0 +1,116 @@
+{
+  "type": "FeatureCollection",
+  "name": "Dar talib",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "xy_coordinate_resolution": 1e-6,
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Nom_equipementAR": "دار الطالب اداي",
+        "adresse": "دوار تكاديرت اوهموش اداي",
+        "Région": "كلميم - واد نون",
+        "Province": "كلميم",
+        "Cercle": "بويزكارن",
+        "Commune": "Aday",
+        "X": -9.291336,
+        "Y": 29.144648,
+        "field_9": ""
+      },
+      "geometry": { "type": "Point", "coordinates": [-9.291336, 29.144648] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nom_equipementAR": "الجمعية الخيرية دار الطالب تيمولاي",
+        "adresse": "دوار تيمولاي ازدار جماعة تيمولاي",
+        "Région": "كلميم - واد نون",
+        "Province": "كلميم",
+        "Cercle": "بويزكارن",
+        "Commune": "Timoulay",
+        "X": -9.575967,
+        "Y": 29.167969,
+        "field_9": ""
+      },
+      "geometry": { "type": "Point", "coordinates": [-9.575967, 29.167969] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nom_equipementAR": "دار الطالب تيمولاي",
+        "adresse": " دار الطالب تيمولاي كلميم",
+        "Région": "كلميم - واد نون",
+        "Province": "كلميم",
+        "Cercle": "بويزكارن",
+        "Commune": "Timoulay",
+        "X": -9.575967,
+        "Y": 29.167969,
+        "field_9": ""
+      },
+      "geometry": { "type": "Point", "coordinates": [-9.575967, 29.167969] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nom_equipementAR": "دار الطالب",
+        "adresse": "دوار فاصك المركز",
+        "Région": "كلميم - واد نون",
+        "Province": "كلميم",
+        "Cercle": "كلميم",
+        "Commune": "Fask",
+        "X": -9.826228,
+        "Y": 28.988539,
+        "field_9": ""
+      },
+      "geometry": { "type": "Point", "coordinates": [-9.826228, 28.988539] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nom_equipementAR": "دار الطالبة",
+        "adresse": "دوار فاصك المركز",
+        "Région": "كلميم - واد نون",
+        "Province": "كلميم",
+        "Cercle": "كلميم",
+        "Commune": "Fask",
+        "X": -9.82652,
+        "Y": 28.989961,
+        "field_9": ""
+      },
+      "geometry": { "type": "Point", "coordinates": [-9.82652, 28.989961] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nom_equipementAR": "مؤسسة الرعاية الإجتماعية دار الطالب إكيسل",
+        "adresse": " دار الطالب إكيسل كلميم",
+        "Région": "كلميم - واد نون",
+        "Province": "كلميم",
+        "Cercle": "لقصابي",
+        "Commune": "Abaynou",
+        "X": -9.981852,
+        "Y": 29.081974,
+        "field_9": ""
+      },
+      "geometry": { "type": "Point", "coordinates": [-9.981852, 29.081974] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nom_equipementAR": "دار الطالبة",
+        "adresse": " دار الطالبة أباينو كلميم",
+        "Région": "كلميم - واد نون",
+        "Province": "كلميم",
+        "Cercle": "لقصابي",
+        "Commune": "Abaynou",
+        "X": -9.993551574,
+        "Y": 29.08518463,
+        "field_9": ""
+      },
+      "geometry": { "type": "Point", "coordinates": [-9.993552, 29.085185] }
+    }
+  ]
+}

@@ -1,8 +1,12 @@
+.fontsize {
+  font-size: 15px !important;
+}
+
 .borderstylecolor {
   border-color: #0f2a44 !important;
 }
 .headercard {
-  background-color: #0f2a44;
+  background-color: #ff9800;
   color: #ffffff;
 }
 
@@ -20,8 +24,8 @@
 #sectorTabs .nav-link {
   border-radius: 6px 6px 0 0;
   font-size: 14px;
-  font-weight: 500;
-  color: #0f2a44;
+  font-weight: bold;
+  color: #ffffff;
   background-color: transparent;
   transition: all 0.25s ease;
 }
@@ -104,16 +108,365 @@
 #sectorTabs .nav-link.eau.active {
   background-color: #0dcaf0;
   box-shadow: 0 4px 10px rgba(13, 202, 240, 0.35);
-  color: #003c46;
+  color: #ffffff;
 }
 /* MANU –  */
 #sectorTabs .nav-link.manu.active {
   background-color: #b6a705;
   box-shadow: 0 4px 10px rgba(240, 191, 13, 0.35);
-  color: #000000;
+  color: #ffffff;
 }
 
 /* Hover (optionnel) */
 #sectorTabs .nav-link:not(.active):hover {
-  background-color: rgba(15, 42, 68, 0.08);
+  background-color: rgba(229, 242, 255, 0.08);
+}
+.tab-content {
+  width: 100%;
+}
+.map-wrapper {
+  width: 100%;
+  min-width: 100%;
+  height: 100%;
+  display: block;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Header */
+.indicateurs-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #0d6efd;
+  margin-bottom: 14px;
+}
+
+.indicateurs-header i {
+  font-size: 18px;
+}
+
+/* List */
+.indicateurs-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Item */
+.indicateurs-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px dashed #e9edf3;
+}
+
+.indicateurs-list li:last-child {
+  border-bottom: none;
+}
+
+/* Text */
+.text-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.text-box .label {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.text-box .value {
+  font-size: 15px;
+  font-weight: 500;
+  color: #212529;
+}
+
+/* Header */
+.indicateurs-header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+  color: #0043a8;
+  margin-bottom: 12px;
+}
+
+.indicateurs-row {
+  display: grid;
+  grid-template-columns: 1fr; /* une seule colonne */
+  gap: 7px;
+}
+
+/* Item */
+.indicateur-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 8px;
+  border-radius: 10px;
+  background: #f8f9fb;
+  transition: all 0.2s ease;
+}
+
+.indicateur-item:hover {
+  background: #eef4ff;
+  transform: translateY(-2px);
+}
+
+/* Icon */
+.icon-box {
+  width: 38px;
+  height: 38px;
+  background: rgba(13, 110, 253, 0.12);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box i {
+  font-size: 18px;
+  color: #0d6efd;
+}
+
+.icon-box-region {
+  width: 38px;
+  height: 38px;
+  background: rgba(208, 6, 6, 0.12);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box-region i {
+  font-size: 18px;
+  color: #e30000;
+  padding: 20px;
+}
+
+/* Text */
+.text-box {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+
+.text-box .value {
+  font-size: 16px;
+  font-weight: 500;
+  color: #212529;
+}
+
+.text-box .label {
+  font-size: 14px;
+  color: #252b30;
+}
+.ciblageleft {
+  position: absolute;
+  bottom: 20%;
+  left: 219px;
+  z-index: 1000;
+  width: 530px;
+}
+.colorTransparont {
+  background-color: #fbfdff;
+}
+
+.cardLeft {
+  position: absolute;
+  top: 9%;
+  left: 219px;
+  z-index: 1000;
+  width: 350px;
+}
+
+.cardLeft_overflow {
+  /* hauteur fixe */
+  overflow-y: auto; /* scroll vertical */
+  overflow-x: hidden;
+}
+.cardLeft_overflow::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cardLeft_overflow::-webkit-scrollbar-thumb {
+  background-color: rgb(255, 255, 255);
+  border-radius: 4px;
+}
+
+.cardLeft_overflow::-webkit-scrollbar-track {
+  background: transparent;
+}
+.colorTransparont {
+  background-color: #fbfdff74;
+}
+
+.colorTransparont1 {
+  background-color: #fbfdff74;
+}
+
+.ciblageleft1 {
+  position: absolute;
+  bottom: 2%;
+  left: 219px;
+  z-index: 1000;
+  width: 540px;
+}
+.ciblageleft2 {
+  position: absolute;
+  bottom: 8%;
+  left: 219px;
+  z-index: 1000;
+  width: 500px;
+}
+/* You can add global styles to this file, and also import other style files */
+@import "leaflet/dist/leaflet.css";
+/* Onglet eau */
+#eau {
+  height: calc(100vh - 80px); /* ajuste selon ton header */
+}
+#education {
+  height: calc(100vh - 80px); /* ajuste selon ton header */
+}
+#sante {
+  height: calc(100vh - 80px); /* ajuste selon ton header */
+}
+#emploi {
+  height: calc(100vh - 80px); /* ajuste selon ton header */
+}
+#manu {
+  height: calc(100vh - 80px); /* ajuste selon ton header */
+}
+
+/* le composant eau doit remplir */
+#eau app-eau {
+  display: block;
+  height: 100%;
+}
+
+#education app-education {
+  display: block;
+  height: 100%;
+}
+#sante app-sante {
+  display: block;
+  height: 100%;
+}
+#emploi app-emploi {
+  display: block;
+  height: 100%;
+}
+#manu app-manu {
+  display: block;
+  height: 100%;
+}
+/*supprimer shadow */
+/* Supprimer le cadre noir au clic sur les polygones Leaflet */
+.leaflet-interactive {
+  outline: none !important;
+}
+
+/* Optionnel : supprimer focus clavier */
+.leaflet-interactive:focus {
+  outline: none !important;
+}
+
+.commune-title-marker div {
+  color: #000000;
+  font-size: 18px;
+}
+/* You can add global styles to this file, and also import other style files */
+@import "leaflet/dist/leaflet.css";
+
+:host {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+:host {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+}
+
+.commune-label {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: #000;
+  font-weight: 500;
+  font-size: 14px;
+  text-shadow: 0 0 3px #fff;
+}
+
+.commune-hover-tooltip {
+  background: rgba(255, 255, 255, 0.85);
+  color: #000;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.leaflet-interactive {
+  outline: none !important;
+}
+
+.commune-title-marker div {
+  font-size: 18px;
+  color: #000;
+}
+
+.map-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+/* Légende UI */
+.legend-etab-ui {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  z-index: 10000;
+
+  background: rgba(255, 255, 255, 0.95);
+  color: rgb(13, 13, 13);
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+}
+
+.legend-etab-ui strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
 }

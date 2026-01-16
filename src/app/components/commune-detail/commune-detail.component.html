@@ -1,144 +1,132 @@
-<div class="container  ">
-  <div class=" py-4  ">
-    <div class="row">
-      <div class="col-12">
+<div class="container-fluid fontsize">
+  <div class=" py-4 pt-1  ">
+    <div class="col-12">
+      <!-- NAV TABS -->
+      <ul class="nav nav-pills nav-fill " id="sectorTabs" role="tablist" style="background-color: #0f2a44;">
+        <li class="nav-item">
+          <button class="nav-link emploi active" data-bs-toggle="tab" data-bs-target="#emploi" type="button"
+            (click)="setActiveTab('emploi')">
+            EMPLOI
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link education " data-bs-toggle="tab" data-bs-target="#education" type="button"
+            (click)="setActiveTab('education')">
+            ÉDUCATION
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link sante" data-bs-toggle="tab" data-bs-target="#sante" type="button"
+            (click)="setActiveTab('sante')">
+            SANTÉ
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link eau" data-bs-toggle="tab" data-bs-target="#eau" type="button"
+            (click)="setActiveTab('eau')">
+            EAU
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link manu" data-bs-toggle="tab" data-bs-target="#manu" type="button"
+            (click)="setActiveTab('manu')">
+            MISE A NIVEAU TERRITORIALLE
+          </button>
+        </li>
+      </ul>
+      <!-- TAB CONTENT -->
+      <div class="tab-content py-2 border-0 ">
+        <div class="tab-pane fade show active" id="emploi" role="tabpanel">
+          <app-emploi [commune]="commune"></app-emploi>
+        </div>
+        <div class="tab-pane fade show " id="education" role="tabpanel">
+          <app-education [commune]="commune"></app-education>
+        </div>
 
-        <!-- NAV TABS -->
-        <ul class="nav nav-pills nav-fill" id="sectorTabs" role="tablist">
-
-          <li class="nav-item">
-            <button class="nav-link emploi " data-bs-toggle="tab" data-bs-target="#emploi" type="button"
-              (click)="setActiveTab('emploi')">
-              EMPLOI
-            </button>
-          </li>
-
-          <li class="nav-item">
-            <button class="nav-link education active" data-bs-toggle="tab" data-bs-target="#education" type="button"
-              (click)="setActiveTab('education')">
-              ÉDUCATION
-            </button>
-          </li>
-
-          <li class="nav-item">
-            <button class="nav-link sante" data-bs-toggle="tab" data-bs-target="#sante" type="button"
-              (click)="setActiveTab('sante')">
-              SANTÉ
-            </button>
-          </li>
-
-          <li class="nav-item">
-            <button class="nav-link eau" data-bs-toggle="tab" data-bs-target="#eau" type="button"
-              (click)="setActiveTab('eau')">
-              EAU
-            </button>
-          </li>
-          <li class="nav-item">
-            <button class="nav-link manu" data-bs-toggle="tab" data-bs-target="#manu" type="button"
-              (click)="setActiveTab('manu')">
-              MANU
-            </button>
-          </li>
-        </ul>
-
-
-        <!-- TAB CONTENT -->
-        <div class="tab-content p-3 border rounded-bottom">
-
-          <!-- EMPLOI -->
-          <div class="tab-pane fade" id="emploi" role="tabpanel">
-            <div class="row">
-              <div class="col-6">
-                <h6>Indicateurs de l’emploi</h6>
-                <ul>
-                  <li>Taux d’emploi</li>
-                  <li>Taux de chômage</li>
-                  <li>Secteurs dominants</li>
-                </ul>
-              </div>
-              <div class="col-6">
-                <div class="card borderstylecolor">
-                  <div class="card-header headercard">
-                    <h6 class="mb-0">Carte Interactive des Provinces</h6>
+        <!-- SANTE -->
+        <div class="tab-pane fade show " id="sante" role="tabpanel">
+          <app-sante [commune]="commune"></app-sante>
+        </div>
+        <!-- EAU -->
+        <div class="tab-pane fade show " id="eau" role="tabpanel">
+          <app-eau [commune]="commune"></app-eau>
+        </div>
+        <!-- MANU -->
+        <div class="tab-pane fade show" id="manu" role="tabpanel">
+          <app-manu [commune]="commune"></app-manu>
+        </div>
+        <!-- MANU -->
+      </div>
+    </div>
+    <div class="cardLeft" *ngIf="activeTab">
+      <div class=" col-md-12 col-sm-12 ">
+        <div class=" card borderstylecolor colorTransparont p-0 m-0 cardLeft_overflow   " style="max-height: 397px; ">
+          <div class="card-header headercard  ">
+            <h6 class="mb-0">
+              INDICATEURS ET ETAT DES LIEUX
+              <br> <span class="fst-italic" style="font-size: 11px !important;">(RGPH 2024/Secteur)</span>
+            </h6>
+          </div>
+          <ng-container>
+            <div class="card-body p-0  m-1 ">
+              <div class="indicateurs-row ">
+                <div class="indicateur-item mt-1 mx-1" *ngFor="let item of dataIndicateurCommunebySecteur.general">
+                  <div class="icon-box-region" *ngIf="item.icon && !['education','sante','manu'].includes(activeTab)">
+                    <i [class]="item.icon"></i>
                   </div>
-                  <div class="card-body">
-                    <iframe [src]="mapUrl" width="100%" height="500" class="border border-1">
-                    </iframe>
+                  <div class="text-box">
+                    <span class="label">{{ item.label }}</span>
+                    <span class="value">{{ item.value }}</span>
                   </div>
                 </div>
               </div>
             </div>
-
-          </div>
-
-          <!-- EDUCATION -->
-          <div class="tab-pane fade show active" id="education" role="tabpanel">
-            <h6>Indicateurs de l’éducation</h6>
-            <ul>
-              <li>Écoles primaires</li>
-              <li>Collèges</li>
-              <li>Lycées</li>
-              <li>Taux de scolarisation</li>
-            </ul>
-          </div>
-
-          <!-- SANTE -->
-          <div class="tab-pane fade" id="sante" role="tabpanel">
-            <h6>Indicateurs de la santé</h6>
-            <ul>
-              <li>Centres de santé</li>
-              <li>Hôpitaux</li>
-              <li>Médecins</li>
-            </ul>
-          </div>
-
-          <!-- EAU -->
-          <div class="tab-pane fade" id="eau" role="tabpanel">
-            <h6>Eau & assainissement</h6>
-            <ul>
-              <li>Accès à l’eau potable</li>
-              <li>Réseau d’assainissement</li>
-              <li>Stations de traitement</li>
-            </ul>
-          </div>
-
-          <!-- MANU -->
-          <div class="tab-pane fade" id="manu" role="tabpanel">
-            <h6>Indicateurs de la MAN</h6>
-            <ul>
-              <li>manu</li>
-              <li>manu</li>
-              <li>manu</li>
-              <li>manu</li>
-            </ul>
-          </div>
-
-
+          </ng-container>
         </div>
-
       </div>
     </div>
-    <br>
-    {{activeTab }}<br>
-    {{ provinceData | json }}<br>
-    <div class="row">
+    <div class="ciblageleft1 cardLeft_overflow" style="max-height:250px;" *ngIf="activeTab">
 
-      <!-- MAP
-      <div class="col-12">
-        <div class="card borderstylecolor">
-          <div class="card-header headercard">
-            <h6 class="mb-0">Carte Interactive des Provinces</h6>
-          </div>
-
-          <div class="card-body">
-            <iframe [src]="mapUrl" width="100%" height="500" class="border border-1">
-            </iframe>
+      <div class=" m-1" *ngIf="dataIndicateurCommunebySecteur.ciblage">
+        <div class="col-md-12 col-sm-12  ">
+          <div class="card   colorTransparont p-0 m-0">
+            <div
+              class="card-header headercard colorTransparontcib bg-primary-subtle text-dark  border-success border-0 border-start border-5  "
+              style="background-color:#cfe2ffbd !important;">
+              <strong>Ciblage :</strong><br>
+              <p style=" white-space: pre-line;"> {{dataIndicateurCommunebySecteur.ciblage}}</p>
+            </div>
           </div>
         </div>
       </div>
-
-      -->
     </div>
-
+    <!-- SI secteur EMPLOI -EDCATION
+    <div class="ciblageleft2 cardLeft_overflow" style="max-height:450px;"
+      *ngIf="['manu'].includes(activeTab) && dataIndicateur">
+      <div class=" m-1 " *ngIf="dataIndicateur.indicateur">
+        <div class="col-md-12 col-sm-12  ">
+          <div class="card   colorTransparont p-0 m-0">
+            <div
+              class="card-header headercard colorTransparontcib bg-light-subtle text-dark  border-dark border-0 border-start border-5  "
+              style="background-color:#ffffffbd !important;">
+              <strong>Indicateurs et état des lieux :</strong><br>
+              <p style=" white-space: pre-line;"> {{dataIndicateur.indicateur}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class=" m-1" *ngIf="dataIndicateur.ciblage">
+        <div class="col-md-12 col-sm-12  ">
+          <div class="card   colorTransparont p-0 m-0">
+            <div
+              class="card-header headercard colorTransparontcib bg-primary-subtle text-dark  border-success border-0 border-start border-5  "
+              style="background-color:#cfe2ffbd !important;">
+              <strong>Ciblage :</strong><br>
+              <p style=" white-space: pre-line; "> {{dataIndicateur.ciblage}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>-->
   </div>
 </div>

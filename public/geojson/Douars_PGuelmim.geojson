@@ -1,0 +1,4577 @@
+{
+  "type": "FeatureCollection",
+  "name": "Douars_PGuelmim",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "xy_coordinate_resolution": 1e-18,
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610301201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Aday",
+        "المشي": "أداي",
+        "douar_nom": "أكادير ومان",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.143761624507871,
+        "X_WGS84": -9.2965179832609834
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.296517983260983442, 29.143761624507870778]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610301201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Aday",
+        "المشي": "أداي",
+        "douar_nom": "أمزاورو",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.148188996578931,
+        "X_WGS84": -9.2989427249813552
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.298942724981355212, 29.148188996578930698]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610301201003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Aday",
+        "المشي": "أداي",
+        "douar_nom": "تخلف",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.147726311886039,
+        "X_WGS84": -9.3052602351793592
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.305260235179359185, 29.147726311886039241]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610301201004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Aday",
+        "المشي": "أداي",
+        "douar_nom": "اد الحسين",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.13935241187626,
+        "X_WGS84": -9.2931134135781832
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.293113413578183213, 29.139352411876259907]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610301201005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Aday",
+        "المشي": "أداي",
+        "douar_nom": "اد اعزا",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.142491202613751,
+        "X_WGS84": -9.295895686516582
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.295895686516582046, 29.142491202613751256]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610301201006.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Aday",
+        "المشي": "أداي",
+        "douar_nom": "تكديرت أهموش",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.144014853189208,
+        "X_WGS84": -9.2954444094922692
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.295444409492269244, 29.14401485318920848]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610301202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Aday",
+        "المشي": "تيمولاي",
+        "douar_nom": "تيمولاي تزومت (لالة ملوكة)",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.208920530364988,
+        "X_WGS84": -9.3630113374774346
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.363011337477434637, 29.208920530364988366]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610301202002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Aday",
+        "المشي": "تيمولاي",
+        "douar_nom": "تعنونت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.21656706581464,
+        "X_WGS84": -9.3506743785005852
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.350674378500585249, 29.216567065814640358]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610301202004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Aday",
+        "المشي": "تيمولاي",
+        "douar_nom": "تمولاي واومالوكت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.198361213492021,
+        "X_WGS84": -9.3784524965687233
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.378452496568723262, 29.198361213492020738]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610301203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Aday",
+        "المشي": "ايت ايلول",
+        "douar_nom": "ايت ايلول",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.129358788774766,
+        "X_WGS84": -9.2801660261099972
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.28016602610999719, 29.129358788774769806]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "افرض ند الحسين",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.300524149297431,
+        "X_WGS84": -9.7202763445831604
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.720276344583160366, 29.300524149297430654]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "اكني ادوبلقاسم",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.297867038484409,
+        "X_WGS84": -9.7581031412850585
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.758103141285058513, 29.297867038484408653]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "اذبيكدار",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.30110987651026,
+        "X_WGS84": -9.7383012546135177
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.738301254613517699, 29.301109876510260221]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "ادعمر",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.2923402436302,
+        "X_WGS84": -9.7460971010603412
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.746097101060341217, 29.292340243630199836]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "اكورارن",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.268354089776611,
+        "X_WGS84": -9.7736995896021526
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.773699589602152571, 29.26835408977661146]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201006.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "تافراوت ند اوبلعيد",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.263743022744521,
+        "X_WGS84": -9.7449494782633739
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.744949478263373877, 29.263743022744520772]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201007.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "اد بوتزوا",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.257190588765766,
+        "X_WGS84": -9.7661906726738668
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.766190672673866757, 29.257190588765769945]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201008.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "اد عبلا اوالحاج",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.29363984558324,
+        "X_WGS84": -9.7261952180471312
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.726195218047131164, 29.293639845583239634]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201009.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "ادعبلا اوسعيد",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.297115601720218,
+        "X_WGS84": -9.7356497558437241
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.735649755843724051, 29.297115601720218336]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201010.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "ادحيثوف",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.27623496859723,
+        "X_WGS84": -9.7400539985982029
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.740053998598202867, 29.276234968597229624]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201011.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "اكوشارن",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.271386574625954,
+        "X_WGS84": -9.7079807428047769
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.707980742804776852, 29.271386574625950061]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201012.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "تاسيلا انتانوت",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.218147683413601,
+        "X_WGS84": -9.7615047958767285
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.76150479587672848, 29.218147683413601357]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610303201013.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ait Boufoulen",
+        "المشي": "ايت بوفولن",
+        "douar_nom": "امضيشن",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.233105497739899,
+        "X_WGS84": -9.7633996356982244
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.763399635698224444, 29.233105497739899192]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610305201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Amtdi",
+        "المشي": "أمطضي",
+        "douar_nom": "اد عيسى",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.241894985081274,
+        "X_WGS84": -9.1820316119770986
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.182031611977098606, 29.241894985081270164]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610305201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Amtdi",
+        "المشي": "أمطضي",
+        "douar_nom": "أكلوي",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.241646092393051,
+        "X_WGS84": -9.1761018557262908
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.176101855726290779, 29.241646092393050793]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610305201003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Amtdi",
+        "المشي": "أمطضي",
+        "douar_nom": "تزونت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.281304657078952,
+        "X_WGS84": -9.3015424659431432
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.301542465943143156, 29.281304657078951692]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610305201004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Amtdi",
+        "المشي": "أمطضي",
+        "douar_nom": "تركا او خظير",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.311787786026169,
+        "X_WGS84": -9.2149906015726497
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.214990601572649709, 29.3117877860261693]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610305201005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Amtdi",
+        "المشي": "أمطضي",
+        "douar_nom": "أكني ملولن",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.1809842186154,
+        "X_WGS84": -9.2315209391420314
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.231520939142031423, 29.180984218615400039]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610305201006.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Amtdi",
+        "المشي": "أمطضي",
+        "douar_nom": "تليلت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.177573307272041,
+        "X_WGS84": -9.1041106104354448
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.104110610435444784, 29.177573307272041347]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610305201007.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Amtdi",
+        "المشي": "أمطضي",
+        "douar_nom": "أبرياس",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.156006723583388,
+        "X_WGS84": -9.2016935367267312
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.201693536726731182, 29.156006723583388407]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "ارز",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.25152328568214,
+        "X_WGS84": -9.4481389872342252
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.448138987234225183, 29.251523285682139885]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "تبسررت",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.245866891487481,
+        "X_WGS84": -9.4446119050328665
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.444611905032866517, 29.245866891487480643]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "تاسيلا",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.244959758853131,
+        "X_WGS84": -9.4515510441974353
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.451551044197435303, 29.244959758853131149]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "اداوماركت",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.246090706296101,
+        "X_WGS84": -9.4530057315060816
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.453005731506081588, 29.246090706296101303]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "فراط",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.240686788316939,
+        "X_WGS84": -9.4526434461578166
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.452643446157816598, 29.240686788316939015]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201006.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "تمزكدا الجمعة",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.239750687806701,
+        "X_WGS84": -9.4500450257145481
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.450045025714548075, 29.239750687806701279]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201007.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "تباحنيفت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.239526659815461,
+        "X_WGS84": -9.445552003679758
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.445552003679758002, 29.239526659815460619]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201008.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "الحندق",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.235621751438082,
+        "X_WGS84": -9.4502505876539526
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.45025058765395265, 29.235621751438081617]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201009.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "توريرت علي امجوض",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.234358550028489,
+        "X_WGS84": -9.4538922249020292
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.453892224902029184, 29.234358550028488821]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201010.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "تيموسان",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.233453755834731,
+        "X_WGS84": -9.4623070747987619
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.462307074798761874, 29.233453755834730714]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307201011.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "تنكرت",
+        "douar_nom": "توريرت ازكارن",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.22771502974738,
+        "X_WGS84": -9.4675564345788228
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.467556434578822788, 29.22771502974737956]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "ربع نتزومت",
+        "douar_nom": "أسكا",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.211080628787371,
+        "X_WGS84": -9.4929361199731108
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.49293611997311082, 29.211080628787371438]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307202002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "ربع نتزومت",
+        "douar_nom": "تدارت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.216773447449839,
+        "X_WGS84": -9.4872081509830455
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.487208150983045485, 29.216773447449838841]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307202003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "ربع نتزومت",
+        "douar_nom": "تاغوني",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.218899178735281,
+        "X_WGS84": -9.4859131349371317
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.48591313493713173, 29.218899178735281197]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307202004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "ربع نتزومت",
+        "douar_nom": "تسكالا",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.221891779496769,
+        "X_WGS84": -9.4831150716476813
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.483115071647681305, 29.221891779496768748]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "اغبالو",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.186905496036811,
+        "X_WGS84": -9.5282732448959919
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.528273244895991922, 29.186905496036811059]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "ادسالم",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.188429302792329,
+        "X_WGS84": -9.5173967580057344
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.51739675800573437, 29.188429302792329167]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "تيغرا",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.19148503532308,
+        "X_WGS84": -9.5070070551030454
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.507007055103045445, 29.1914850353230797]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "تينزرت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.186260656861506,
+        "X_WGS84": -9.5019320032436827
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.501932003243682701, 29.186260656861509943]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "ادعلي او الحاج",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.18862073277274,
+        "X_WGS84": -9.4966563710063525
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.496656371006352515, 29.188620732772740496]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203006.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "اكادير نبوهدمة",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.192351401818669,
+        "X_WGS84": -9.5005024724148015
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.500502472414801503, 29.192351401818669387]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203007.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "تديلي",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.19834493129202,
+        "X_WGS84": -9.4986275998213863
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.498627599821386269, 29.198344931292020021]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203008.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "اد الطالب سعيد",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.200663194103139,
+        "X_WGS84": -9.4986275405658542
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.498627540565854233, 29.200663194103139375]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203009.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "زاوية الحاج ايوب",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.205110266773062,
+        "X_WGS84": -9.4936441623449532
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.49364416234495323, 29.205110266773061767]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203010.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "اد الشيخ احمد",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.206491529809881,
+        "X_WGS84": -9.4916985603588699
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.491698560358869941, 29.206491529809881058]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203011.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "الحوست",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.212580884156466,
+        "X_WGS84": -9.4890025314917192
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.489002531491719239, 29.212580884156469807]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203012.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "تاوريرت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.214502042206082,
+        "X_WGS84": -9.4877117415562644
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.4877117415562644, 29.214502042206081711]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307203013.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "اداوشقرا",
+        "douar_nom": "اكاسلن",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.19489250538053,
+        "X_WGS84": -9.4668140028502794
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.466814002850279408, 29.194892505380529713]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307204001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "امسرا",
+        "douar_nom": "اديشو",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.20846899147632,
+        "X_WGS84": -9.5392229539211133
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.539222953921113302, 29.208468991476319587]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307204002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "امسرا",
+        "douar_nom": "تيغرداين",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.21186275657552,
+        "X_WGS84": -9.5474266622513788
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.547426662251378815, 29.21186275657552045]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307204003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "امسرا",
+        "douar_nom": "تاغلاست",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.221090921590449,
+        "X_WGS84": -9.5208356466445654
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.520835646644565387, 29.22109092159044863]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307205001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "ربع نتزومت المركز",
+        "douar_nom": "اكرسواك",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.221108310465251,
+        "X_WGS84": -9.4817927038195169
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.481792703819516888, 29.221108310465250923]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307205002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "ربع نتزومت المركز",
+        "douar_nom": "زاوية نتزكارت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.21999143413106,
+        "X_WGS84": -9.4782917561778923
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.478291756177892324, 29.219991434131060259]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307205003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "ربع نتزومت المركز",
+        "douar_nom": "سوق اوفلا",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.222105828701771,
+        "X_WGS84": -9.4773096505038019
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.477309650503801919, 29.222105828701771202]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307205004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "ربع نتزومت المركز",
+        "douar_nom": "اكماض",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.234609897138899,
+        "X_WGS84": -9.4872376356046288
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.487237635604628849, 29.234609897138899015]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307205005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "ربع نتزومت المركز",
+        "douar_nom": "اكشتيم",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.236602528455322,
+        "X_WGS84": -9.4964419620990963
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.496441962099096301, 29.236602528455321703]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307206001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "انامر",
+        "douar_nom": "انامر",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.209145349987949,
+        "X_WGS84": -9.5539290018991654
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.553929001899165385, 29.209145349987949203]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307206002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "انامر",
+        "douar_nom": "تريال",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.208250402555951,
+        "X_WGS84": -9.5465424941520425
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.54654249415204248, 29.208250402555950842]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307206003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "انامر",
+        "douar_nom": "سيدي داود",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.198737617233508,
+        "X_WGS84": -9.5436391988458382
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.543639198845838223, 29.198737617233508246]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610307206004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Ifrane Atlas Saghir",
+        "المشي": "انامر",
+        "douar_nom": "احجامن",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.198454091137169,
+        "X_WGS84": -9.5418079348687179
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.541807934868717922, 29.198454091137168831]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610309201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Tagante",
+        "المشي": "تكانت",
+        "douar_nom": "تيمسورت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.231882409360711,
+        "X_WGS84": -9.6636404922662162
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.663640492266216242, 29.23188240936071125]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610309201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Tagante",
+        "المشي": "تكانت",
+        "douar_nom": "اماون",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.207306351160469,
+        "X_WGS84": -9.7303042981865602
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.730304298186560175, 29.207306351160468694]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610309201003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Tagante",
+        "المشي": "تكانت",
+        "douar_nom": "أوزكان",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.148540546586581,
+        "X_WGS84": -9.6941629739612019
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.694162973961201857, 29.148540546586581002]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610309201004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Tagante",
+        "المشي": "تكانت",
+        "douar_nom": "تكانت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.124385638851791,
+        "X_WGS84": -9.7856139686321004
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.785613968632100423, 29.124385638851791214]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "اذ سعيد او براهيم ( تاغجيجت)",
+        "douar_nom": "تيخابرين",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.072353483418581,
+        "X_WGS84": -9.3787666297744128
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.378766629774412777, 29.072353483418581277]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311202005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "اذ سعيد او براهيم ( تاغجيجت)",
+        "douar_nom": "مايت العليا",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.983174122394239,
+        "X_WGS84": -9.4032063837644166
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.403206383764416643, 28.983174122394238736]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311203007.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "اذ سعيد او براهيم",
+        "douar_nom": "ادكان لمسوفت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.11717937963795,
+        "X_WGS84": -9.5150783239716237
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.515078323971623675, 29.117179379637949665]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311204001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "اذ سعيد او لحسن( تاكموت)",
+        "douar_nom": "امستالن",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 29.035785578805694,
+        "X_WGS84": -9.539178631515016
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.539178631515015994, 29.035785578805690221]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311207001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "تاينزرت اذاولكان",
+        "douar_nom": "بويعلا",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.102873441439879,
+        "X_WGS84": -9.3438426643243826
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.343842664324382596, 29.102873441439879088]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311207002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "تاينزرت اذاولكان",
+        "douar_nom": "اكادير ادران",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.090238642590599,
+        "X_WGS84": -9.3552973017676493
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.355297301767649287, 29.090238642590598772]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311207003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "تاينزرت اذاولكان",
+        "douar_nom": "ادبوالحسن",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.10173773842946,
+        "X_WGS84": -9.3481948698114294
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.348194869811429442, 29.101737738429459768]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311208001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "ادموسى اوداود",
+        "douar_nom": "قصبة ادموسى",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.984665216386212,
+        "X_WGS84": -9.5913059581964557
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.591305958196455705, 28.984665216386211739]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311208002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "ادموسى اوداود",
+        "douar_nom": "تاوينغت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.099708512759246,
+        "X_WGS84": -9.6868021078266704
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.686802107826670394, 29.099708512759249857]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311208005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "ادموسى اوداود",
+        "douar_nom": "ازمزكي",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 29.040720032696019,
+        "X_WGS84": -9.7507599346082952
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.750759934608295154, 29.040720032696018649]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311208014.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "ادموسى اوداود",
+        "douar_nom": "واوكيخت",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 29.06038656001326,
+        "X_WGS84": -9.6468901025772027
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.646890102577202697, 29.060386560013260038]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311208016.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "ادموسى اوداود",
+        "douar_nom": "تيمزركيت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.982726403636214,
+        "X_WGS84": -9.6930192000491733
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.693019200049173278, 28.982726403636210222]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311209001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "تاركمايت",
+        "douar_nom": "تاركمايت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.835039186133891,
+        "X_WGS84": -9.5673533730655524
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.567353373065552447, 28.83503918613389061]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311209002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "تاركمايت",
+        "douar_nom": "امسكراد",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.824256001585859,
+        "X_WGS84": -9.6685670270009307
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.668567027000930736, 28.824256001585858655]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311209003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "تاركمايت",
+        "douar_nom": "اومغجيط",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.850472487152551,
+        "X_WGS84": -9.6357465561897939
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.635746556189793921, 28.850472487152551082]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311209004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "تاركمايت",
+        "douar_nom": "اعريش",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.806244096182049,
+        "X_WGS84": -9.7363983509512533
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.736398350951253278, 28.806244096182048509]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311209005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "تاركمايت",
+        "douar_nom": "تيزكي نتكنبوشت",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.77715452467671,
+        "X_WGS84": -9.6199460540742248
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.619946054074224762, 28.777154524676710423]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311209006.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "تاركمايت",
+        "douar_nom": "اينوغران",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.86132151362558,
+        "X_WGS84": -9.5235341729738821
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.52353417297388205, 28.861321513625579627]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311210001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "إد سعيد اوالحسن",
+        "douar_nom": "تكادرين",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.87545444197222,
+        "X_WGS84": -9.7082520808819872
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.708252080881987212, 28.87545444197222011]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610311210003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Taghjijt",
+        "المشي": "إد سعيد اوالحسن",
+        "douar_nom": "واوزكارت",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.931964445728429,
+        "X_WGS84": -9.6226055036262004
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.622605503626200374, 28.93196444572842907]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610313201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Timoulay",
+        "المشي": "تيمولاي إزدار",
+        "douar_nom": "تيمولاي ازدار",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.167904006270039,
+        "X_WGS84": -9.5754963021734785
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.575496302173478469, 29.167904006270038764]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610313201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Timoulay",
+        "المشي": "تيمولاي إزدار",
+        "douar_nom": "تالعينت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.168771428277349,
+        "X_WGS84": -9.5670231929559666
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.567023192955966593, 29.168771428277349145]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610313202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Timoulay",
+        "المشي": "تيمولاي اوفلا",
+        "douar_nom": "تيمولاي اوفلا",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.172505932563091,
+        "X_WGS84": -9.5874930900648145
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.587493090064814538, 29.17250593256309088]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610313202002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Timoulay",
+        "المشي": "تيمولاي اوفلا",
+        "douar_nom": "اد هيط",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.18750748581278,
+        "X_WGS84": -9.5921762135917668
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.592176213591766754, 29.187507485812780317]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610313203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Timoulay",
+        "المشي": "ايت جرار",
+        "douar_nom": "ايت جرار",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.138296338181274,
+        "X_WGS84": -9.5732259099940737
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.573225909994073746, 29.138296338181270073]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610313204001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Timoulay",
+        "المشي": "إغرغار",
+        "douar_nom": "تسلان",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.117360119636881,
+        "X_WGS84": -9.5834692906636185
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.583469290663618523, 29.117360119636881421]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610313204002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Timoulay",
+        "المشي": "إغرغار",
+        "douar_nom": "اكام",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.10089913873616,
+        "X_WGS84": -9.5992954642155794
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.599295464215579443, 29.10089913873616041]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610313204003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Timoulay",
+        "المشي": "إغرغار",
+        "douar_nom": "اغرغار",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.106225153875169,
+        "X_WGS84": -9.5874922349637703
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.587492234963770343, 29.106225153875168843]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610313204004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "بويزكارن",
+        "douar_commune": "Timoulay",
+        "المشي": "إغرغار",
+        "douar_nom": "اغرم",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.0068191887603,
+        "X_WGS84": -9.6673687750568593
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.66736877505685932, 29.006819188760299966]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610503201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Aferkat",
+        "المشي": "افركط",
+        "douar_nom": "افركط",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.673081856164806,
+        "X_WGS84": -10.29755319947442
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.297553199474419827, 28.673081856164809977]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610503202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Aferkat",
+        "المشي": "حاسي لكاح",
+        "douar_nom": "حاسي لكاح",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.615757660774118,
+        "X_WGS84": -10.44220793949748
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.442207939497480496, 28.61575766077411842]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610503203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Aferkat",
+        "المشي": "عين ايت ياسين",
+        "douar_nom": "عين أيت ياسين",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.741375740424466,
+        "X_WGS84": -10.3137041140224
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.313704114022399949, 28.741375740424469853]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "ايت الخنوس",
+        "douar_nom": "ايت الخنوس",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.946760076987651,
+        "X_WGS84": -9.9585188801951716
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.958518880195171619, 28.946760076987651189]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "ايت مسعود",
+        "douar_nom": "ايت مسعود",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.944759673611738,
+        "X_WGS84": -9.9502153081101774
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.950215308110177403, 28.944759673611738293]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "تارمكيست",
+        "douar_nom": "تارمكيست",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.97222485413824,
+        "X_WGS84": -9.9242431032848319
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.924243103284831946, 28.972224854138239891]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505204001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "تايسا",
+        "douar_nom": "تايسا",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.797045074026801,
+        "X_WGS84": -10.15561315136256
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.155613151362560487, 28.797045074026801359]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505205001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "أسرير",
+        "douar_nom": "اسرير",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.924420161545068,
+        "X_WGS84": -10.00365664246611
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.003656642466109972, 28.924420161545068453]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505205002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "أسرير",
+        "douar_nom": "زريويلة",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.831276608705959,
+        "X_WGS84": -10.235899761679089
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.235899761679089437, 28.831276608705959319]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505205003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "أسرير",
+        "douar_nom": "أوزروالت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.84887348673961,
+        "X_WGS84": -10.205848746166099
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.205848746166099161, 28.848873486739609717]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505205004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "أسرير",
+        "douar_nom": "واعرون الشرقية",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.94796007979954,
+        "X_WGS84": -10.160023363049991
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.160023363049990763, 28.947960079799539557]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505205005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "أسرير",
+        "douar_nom": "عونية اهل التريكزي",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.909861055087639,
+        "X_WGS84": -10.16978834465675
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.169788344656749857, 28.909861055087638704]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505206001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "ايت محند",
+        "douar_nom": "ايت محند",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.938570744667711,
+        "X_WGS84": -9.9563990230382924
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.956399023038292384, 28.938570744667710954]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610505207001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Asrir",
+        "المشي": "ايت بكو",
+        "douar_nom": "ايت بكو",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.94253389940372,
+        "X_WGS84": -9.9198871899215142
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.919887189921514192, 28.942533899403720454]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610509201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Fask",
+        "المشي": "ايت حماد",
+        "douar_nom": "فاصك",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.983603634434932,
+        "X_WGS84": -9.8303768320136626
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.830376832013662636, 28.983603634434931706]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610509201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Fask",
+        "المشي": "ايت حماد",
+        "douar_nom": "تاوريرت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.950215503940981,
+        "X_WGS84": -9.9309499759178657
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.930949975917865657, 28.950215503940981421]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610509202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Fask",
+        "المشي": "اولاد بوعشرة",
+        "douar_nom": "تيدالت",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.760653181082951,
+        "X_WGS84": -9.7727411915222504
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.772741191522250404, 28.76065318108295088]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610509203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Fask",
+        "المشي": "ايت زكري",
+        "douar_nom": "البرج",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.655245137909041,
+        "X_WGS84": -9.8890102922478516
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.889010292247851552, 28.655245137909041375]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610521201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Tiglit",
+        "المشي": "ايت بوهو",
+        "douar_nom": "تيكليت",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.485128746036981,
+        "X_WGS84": -10.31047062480943
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.310470624809429552, 28.485128746036981084]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610521201003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Tiglit",
+        "المشي": "ايت بوهو",
+        "douar_nom": "تاوزرزنت",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.578602644056069,
+        "X_WGS84": -10.279569921067701
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.279569921067700733, 28.578602644056068982]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610521201004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Tiglit",
+        "المشي": "ايت بوهو",
+        "douar_nom": "بوزرزنت",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.556280730164094,
+        "X_WGS84": -10.294367397607511
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.294367397607510739, 28.556280730164090187]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610521201005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Tiglit",
+        "المشي": "ايت بوهو",
+        "douar_nom": "تالمرست",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.58818726447074,
+        "X_WGS84": -10.2779976978725
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.277997697872500282, 28.58818726447073999]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610521201006.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Tiglit",
+        "المشي": "ايت بوهو",
+        "douar_nom": "تمرغاد",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.554326913146934,
+        "X_WGS84": -10.308984927967019
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.308984927967019374, 28.554326913146930167]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610521201007.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "كلميم",
+        "douar_commune": "Tiglit",
+        "المشي": "ايت بوهو",
+        "douar_nom": "تينكموا",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.564186316042608,
+        "X_WGS84": -10.269072706900269
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.269072706900269409, 28.564186316042608382]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610701201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Abaynou",
+        "المشي": "اباينو",
+        "douar_nom": "اباينو",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.096322145450941,
+        "X_WGS84": -10.017795148984669
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.017795148984669495, 29.096322145450940866]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610701202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Abaynou",
+        "المشي": "اكيسل",
+        "douar_nom": "إكيسل",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.081382086842346,
+        "X_WGS84": -9.982466474267472
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.982466474267472023, 29.081382086842349821]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610701203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Abaynou",
+        "المشي": "توتلين",
+        "douar_nom": "توتلين",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.107880251160466,
+        "X_WGS84": -9.8923137363777869
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.892313736377786881, 29.107880251160469953]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610707201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Echatea El Abied",
+        "المشي": "اولاد بوعيطة",
+        "douar_nom": "الفيجة",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.117535372530654,
+        "X_WGS84": -10.387816296629969
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.387816296629969415, 29.117535372530650051]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610707201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Echatea El Abied",
+        "المشي": "اولاد بوعيطة",
+        "douar_nom": "اكجكال",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.898896174371259,
+        "X_WGS84": -10.63810356913825
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.638103569138250393, 28.898896174371259349]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610707202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Echatea El Abied",
+        "المشي": "راس الطرف",
+        "douar_nom": "رأس الطرف",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.019688253222409,
+        "X_WGS84": -10.397559372123601
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.397559372123600596, 29.019688253222408747]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610707203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Echatea El Abied",
+        "المشي": "سيدي عيسى اوعلي",
+        "douar_nom": "سيدي عيسى اوعلي",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.851477066191212,
+        "X_WGS84": -10.506971311095491
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.506971311095490762, 28.851477066191211662]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610707204001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Echatea El Abied",
+        "المشي": "عين الرحمة",
+        "douar_nom": "عين الرحمة",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.875238577427801,
+        "X_WGS84": -10.513239504352031
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.513239504352030806, 28.87523857742780109]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610707205001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Echatea El Abied",
+        "المشي": "جوي أم الناس",
+        "douar_nom": "جوي أم الناس",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.86068650464027,
+        "X_WGS84": -10.521205455861001
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.521205455861000644, 28.8606865046402703]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610711201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Labyar",
+        "المشي": "ايت موسى اوعلي",
+        "douar_nom": "لبيار",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.838282599775074,
+        "X_WGS84": -10.421356619887449
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.421356619887449213, 28.838282599775070025]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610711202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Labyar",
+        "المشي": "افركط الساحل",
+        "douar_nom": "رأس اكويام",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.74198452866781,
+        "X_WGS84": -10.38270488447397
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.382704884473969997, 28.741984528667810395]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610711202002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Labyar",
+        "المشي": "افركط الساحل",
+        "douar_nom": "تويغيط",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.83687284881022,
+        "X_WGS84": -10.35632586082688
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.356325860826880003, 28.836872848810219949]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610711202004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Labyar",
+        "المشي": "افركط الساحل",
+        "douar_nom": "أم الرجم",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.779234815513242,
+        "X_WGS84": -10.362542874555331
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.362542874555330741, 28.779234815513241585]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610713201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Laqsabi Tagoust",
+        "المشي": "لقصابي",
+        "douar_nom": "لقصابي",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.989546636017231,
+        "X_WGS84": -10.17172995422329
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.171729954223289738, 28.989546636017230696]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610713202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Laqsabi Tagoust",
+        "المشي": "تسكنان",
+        "douar_nom": "تسكنان",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.00440891493005,
+        "X_WGS84": -10.17976299884841
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.179762998848410405, 29.00440891493004969]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610713203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Laqsabi Tagoust",
+        "المشي": "واعرون",
+        "douar_nom": "واعرون",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.94559700762542,
+        "X_WGS84": -10.165696302572121
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.165696302572120757, 28.94559700762541965]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610713204001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Laqsabi Tagoust",
+        "المشي": "اهل بلال",
+        "douar_nom": "اهل بلال",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.008867640150271,
+        "X_WGS84": -10.18499310640437
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.184993106404370167, 29.008867640150270972]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610713205001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Laqsabi Tagoust",
+        "المشي": "عبودة",
+        "douar_nom": "عبودة",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.986047681082951,
+        "X_WGS84": -10.21772706356357
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.217727063563570411, 28.986047681082951044]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610713206001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Laqsabi Tagoust",
+        "المشي": "ام افيس",
+        "douar_nom": "ام افيس",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 28.99995114054148,
+        "X_WGS84": -10.223229420256081
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.223229420256080502, 28.999951140541480044]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610713207001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Laqsabi Tagoust",
+        "المشي": "الشويخات",
+        "douar_nom": "الشويخات",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.005701275966679,
+        "X_WGS84": -10.23286832299277
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.23286832299277016, 29.00570127596667902]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610713208001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Laqsabi Tagoust",
+        "المشي": "مزيزوا",
+        "douar_nom": "مزيزوا",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.983554636259171,
+        "X_WGS84": -10.320415093042859
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.320415093042859311, 28.983554636259171389]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610715201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Rass Oumlil",
+        "المشي": "راس اومليل",
+        "douar_nom": "راس اومليل",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.66593455913938,
+        "X_WGS84": -10.627252554600441
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.627252554600440604, 28.665934559139380156]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610715201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Rass Oumlil",
+        "المشي": "راس اومليل",
+        "douar_nom": "خنيك الحمام",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.611878555989026,
+        "X_WGS84": -10.608685927580581
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.60868592758058071, 28.611878555989029849]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610715202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Rass Oumlil",
+        "المشي": "افرا",
+        "douar_nom": "بولباز",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.661108232622158,
+        "X_WGS84": -10.762547218825789
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.76254721882578913, 28.661108232622158454]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610715203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Rass Oumlil",
+        "المشي": "خنيك العظام",
+        "douar_nom": "خنيك العظام",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.503913303703474,
+        "X_WGS84": -10.704752033934829
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.704752033934829214, 28.503913303703470206]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610715203002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Rass Oumlil",
+        "المشي": "خنيك العظام",
+        "douar_nom": "تيمتنوس",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 28.547632887916208,
+        "X_WGS84": -10.783758004539431
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.783758004539430786, 28.547632887916208233]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610715203003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Rass Oumlil",
+        "المشي": "خنيك العظام",
+        "douar_nom": "عين كرمة",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.50469696022094,
+        "X_WGS84": -10.846172250486079
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.846172250486079136, 28.504696960220940127]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610715204001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Rass Oumlil",
+        "المشي": "اولاد بوعيطة",
+        "douar_nom": "اوريورا",
+        "douar_type": "دوار مشتت",
+        "typ": 2,
+        "Y_WGS84": 28.756098017041449,
+        "X_WGS84": -10.857822413554519
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.857822413554519159, 28.756098017041448855]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610717201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Taliouine Assaka",
+        "المشي": "تلوين",
+        "douar_nom": "إوتلان",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.02819295646534,
+        "X_WGS84": -10.228305281000461
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.22830528100046088, 29.028192956465339591]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610717201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Taliouine Assaka",
+        "المشي": "تلوين",
+        "douar_nom": "أكادير",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.026791951962679,
+        "X_WGS84": -10.23186205725864
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.231862057258640064, 29.026791951962678695]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610717201003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Taliouine Assaka",
+        "المشي": "تلوين",
+        "douar_nom": "اهل غميض",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.0232862417859,
+        "X_WGS84": -10.237201470424861
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.237201470424860617, 29.02328624178590033]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610717201004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Taliouine Assaka",
+        "المشي": "تلوين",
+        "douar_nom": "المرابطين",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.018518771051841,
+        "X_WGS84": -10.238218460109531
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.238218460109530739, 29.018518771051841298]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610717201005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Taliouine Assaka",
+        "المشي": "تلوين",
+        "douar_nom": "اهل حميد",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.017254987776582,
+        "X_WGS84": -10.23819644506229
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.238196445062289541, 29.017254987776581743]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610717201006.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Taliouine Assaka",
+        "المشي": "تلوين",
+        "douar_nom": "التراسيم",
+        "douar_type": "دوار مجزأ",
+        "typ": 3,
+        "Y_WGS84": 29.01531240824167,
+        "X_WGS84": -10.23429180454788
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.234291804547879678, 29.015312408241669573]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610717201007.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Taliouine Assaka",
+        "المشي": "تلوين",
+        "douar_nom": "المعدر",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.020131453124279,
+        "X_WGS84": -10.224939054172721
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.224939054172720532, 29.020131453124278664]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719201001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاركا وساي",
+        "douar_nom": "إݣر موسى او ساعد",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.079052151211702,
+        "X_WGS84": -10.27161561620585
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.271615616205849619, 29.079052151211701727]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719201002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاركا وساي",
+        "douar_nom": "عبودة",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.081379380118609,
+        "X_WGS84": -10.269462705842241
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.269462705842240524, 29.08137938011860868]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719201003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاركا وساي",
+        "douar_nom": "ام نتفرضين",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.086017384617001,
+        "X_WGS84": -10.26728725111138
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.267287251111380186, 29.086017384617001369]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719201004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاركا وساي",
+        "douar_nom": "ام نتلكاطين",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.08859505926922,
+        "X_WGS84": -10.257969664550981
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.257969664550980582, 29.0885950592692204]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719201005.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاركا وساي",
+        "douar_nom": "ميرمان",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.078330461808779,
+        "X_WGS84": -10.25347284345786
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.253472843457860364, 29.078330461808779006]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719201006.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاركا وساي",
+        "douar_nom": "تاروميت",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.07486613759616,
+        "X_WGS84": -10.27593798836366
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.275937988363660125, 29.074866137596160343]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719201007.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاركا وساي",
+        "douar_nom": "دار الطالب",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.07764835068394,
+        "X_WGS84": -10.27804861359076
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.278048613590760496, 29.077648350683940492]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719201008.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاركا وساي",
+        "douar_nom": "بوجريف",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.081845666623131,
+        "X_WGS84": -10.331235744025379
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.331235744025379475, 29.081845666623131308]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719202001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاخلطيت (التحانية)",
+        "douar_nom": "الملعب",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.08461360926287,
+        "X_WGS84": -10.27456074792317
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.274560747923169757, 29.084613609262870426]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719202002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاخلطيت (التحانية)",
+        "douar_nom": "سيدي يانو",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.080944947777219,
+        "X_WGS84": -10.28119786643035
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.281197866430350274, 29.080944947777219056]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719202003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاخلطيت (التحانية)",
+        "douar_nom": "الكراكيف",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.08878140410944,
+        "X_WGS84": -10.273178631453961
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.273178631453960818, 29.088781404109440132]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719202004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاخلطيت (التحانية)",
+        "douar_nom": "بوكركور",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.09538498384897,
+        "X_WGS84": -10.29955427141654
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.299554271416539564, 29.09538498384896954]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719203001.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاخلطيت (الفوقانية)",
+        "douar_nom": "بوخربان",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.09046832558159,
+        "X_WGS84": -10.263073744079451
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.263073744079450833, 29.090468325581589681]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719203002.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاخلطيت (الفوقانية)",
+        "douar_nom": "فم أكني",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.08449833979822,
+        "X_WGS84": -10.250726014478589
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.250726014478589221, 29.084498339798219746]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719203003.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاخلطيت (الفوقانية)",
+        "douar_nom": "العرايكيب",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.08912678661499,
+        "X_WGS84": -10.268635920671841
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.268635920671840722, 29.089126786614990294]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": 2610719203004.0,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "لقصابي",
+        "douar_commune": "Targa Wassay",
+        "المشي": "تاخلطيت (الفوقانية)",
+        "douar_nom": "أهل بو سالم",
+        "douar_type": "دوار مجمع",
+        "typ": 1,
+        "Y_WGS84": 29.08936956373034,
+        "X_WGS84": -10.26631313088272
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-10.266313130882720017, 29.089369563730340218]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "KASBA",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ALOUAHDA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "LALA HASNA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "LALA MARYEM\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "TOUAGHIL\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ALIDARI\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "SIDI ALGHAZI\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ALFATH\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ALFILAHA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ALFILA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "TEKNA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ERZAMA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "AGOUIDIR\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "AMHIRICH\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "LAGRAMAZ\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ERRAHMA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "AL OUAFA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "AZZAYTOUNE\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "OUED NOUN\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "PRINCE HIRITIER\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ALFIDA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ACHAM\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ASSAADIYINE\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "BAB SAHARA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ASSALAM\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ACHOUHADA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "IBNO ROCHD\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ALMOURABITINE\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "AL QODS\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "EL MOUKAOUAMA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ALMASSIRA ALKHADRA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "TAYERTE ALOULYA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "TAYERTE ALOULYA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "TAYERTE ASSOUFLA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Guelmim",
+        "الدائ": "Guelmim",
+        "douar_commune": "Guelmim",
+        "المشي": null,
+        "douar_nom": "ARAJA FALLAH\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "ADMINISTRATIF\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "AIT TAMZGANTE\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "SOUK LAKDIM\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "AL AMAL 1\n",
+        "douar_type": "حي حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "ID BEN SALEM\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "AL AMAL 2\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "MILITAIRE\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "AL MADANI LAKHSSASSI\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "AL MADARISSE+BAB ASTATAR\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "AL MASSIRA\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "الرمز": null,
+        "الجهة": "كلميم - واد نون",
+        "douar_province": "كلميم",
+        "Province": "Bouizakarne",
+        "الدائ": "Bouizakarne",
+        "douar_commune": "Bouizakarne",
+        "المشي": null,
+        "douar_nom": "LAKHSSASSI\n",
+        "douar_type": "حي",
+        "typ": null,
+        "Y_WGS84": null,
+        "X_WGS84": null
+      },
+      "geometry": null
+    }
+  ]
+}
