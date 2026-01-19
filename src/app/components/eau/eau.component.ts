@@ -576,15 +576,14 @@ export class EauComponent implements AfterViewInit, OnChanges {
         layer.bindPopup(`
       <strong>💧 Systeme d'adduction AEP des foyers</strong><br>
       <hr style="margin:4px 0">
-      <b>Commune :</b> ${feature.properties?.['Commune'] ?? '-'}<br>
-      <b>Douar  :</b> ${feature.properties?.['Douar_Fr_Quartier_Fr'] ?? '-'}<br>
-
-      <b>Nbre foyers disposants de Branchement Individuel (BI)  :</b> ${feature.properties?.['Nbre_foyers_disposants_de_Branchement_Individuel'] ?? '-'}<br>
-      <b>Nbre foyers desservis par Borne Fontaine (BF) :</b> ${feature.properties?.['Nbrefoyers_desservis_par_Borne_Fontaine'] ?? '-'}<br>
-      <b>Nbre foyers avec un dispositif Autonome (Matfya,Citernes,…) :</b> ${feature.properties?.['Nbrefoyersavecun_dispositif_Autonome'] ?? '-'}<br>
-      <b>Temps de stockage de l'eau potable (en heure) :</b> ${feature.properties?.['Tempsde_stockage_eaupotable'] ?? '-'}<br>
-      <b>Longueur de réseau AEP vétuste  :</b> ${feature.properties?.['Longueurde_reseauAEPvetuste'] ?? '-'}<br>
-      <b>Taux d’accès à l’eau potable (%) :</b> ${feature.properties?.['Taux_dacces_a_Eaupotable'] ?? '-'}<br>
+      Commune :<b> ${feature.properties?.['Commune'] ?? '-'}</b><br>
+      Douar  :<b> ${feature.properties?.['Douar_Fr_Quartier_Fr'] ?? '-'}</b><br>
+      Nbre foyers disposants de Branchement Individuel (BI)  :<b> ${feature.properties?.['Nbre_foyers_disposants_de_Branchement_Individuel'] ?? '-'}</b><br>
+      Nbre foyers desservis par Borne Fontaine (BF) :<b> ${feature.properties?.['Nbrefoyers_desservis_par_Borne_Fontaine'] ?? '-'}</b><br>
+      Nbre foyers avec un dispositif Autonome (Matfya,Citernes,…) :<b> ${feature.properties?.['Nbrefoyersavecun_dispositif_Autonome'] ?? '-'}</b><br>
+      Temps de stockage de l'eau potable (en heure) :<b> ${feature.properties?.['Tempsde_stockage_eaupotable'] ?? '-'}</b><br>
+      Longueur de réseau AEP vétuste  :<b> ${feature.properties?.['Longueurde_reseauAEPvetuste'] ?? '-'}</b><br>
+      Taux d’accès à l’eau potable (%) :<b> ${feature.properties?.['Taux_dacces_a_Eaupotable'] ?? '-'}</b><br>
 
     `);
 
@@ -615,26 +614,26 @@ export class EauComponent implements AfterViewInit, OnChanges {
   <strong>⚙️ Système d'assainissement des foyers</strong><br>
   <hr style="margin:4px 0">
 
-  <b>Douar :</b> ${feature.properties?.['Douar_Fr_Quartier_Fr'] ?? '-'}<br>
-  <b>Commune :</b> ${feature.properties?.['Commune'] ?? '-'}<br>
+  Douar : <b>${feature.properties?.['Douar_Fr_Quartier_Fr'] ?? '-'} </b><br>
+  Commune :<b> ${feature.properties?.['Commune'] ?? '-'} </b><br>
 
-  <b>Foyers raccordés aux réseaux publics :</b>
-  ${feature.properties?.['Nbre_foyers_raccordes_aux_reseaux_publics'] ?? '-'}<br>
+  Foyers raccordés aux réseaux publics :<b>
+  ${feature.properties?.['Nbre_foyers_raccordes_aux_reseaux_publics'] ?? '-'} </b><br>
 
-  <b>Foyers avec dispositif autonome (fosse / puits perdus) :</b>
-  ${feature.properties?.['Nbre_foyers_avec_un_dispositif_Autonome_(Fosse_puits_perdus)'] ?? '-'}<br>
+  Foyers avec dispositif autonome (fosse / puits perdus) :<b>
+  ${feature.properties?.['Nbre_foyers_avec_un_dispositif_Autonome_Fosse_puits_perdus'] ?? '-'} </b><br>
 
-  <b>Foyers sans aucun dispositif :</b>
-  ${feature.properties?.['Nbre_foyers_ne_disposant_daucun_dispositif'] ?? '-'}<br>
+  Foyers sans aucun dispositif :<b>
+  ${feature.properties?.['Nbre_foyers_ne_disposant_daucun_dispositif'] ?? '-'} </b><br>
 
-  <b>Longueur du réseau vétuste (m) :</b>
-  ${feature.properties?.['Longueur_du_reseau_dassainissement_liquide_existant_en_etat_vetuste'] ?? '-'}<br>
+  Longueur du réseau vétuste (m) :<b>
+  ${feature.properties?.['Longueur_du_reseau_dassainissement_liquide_existant_en_etat_vetuste'] ?? '-'} </b><br>
 
-  <b>Taux de raccordement :</b>
-  ${feature.properties?.['Taux_de_raccordement_a_lassainissement_liquide'] ?? '-'}<br>
+  Taux de raccordement :<b>
+  ${feature.properties?.['Taux_de_raccordement_a_lassainissement_liquide'] ?? '-'} </b><br>
 
   ${feature.properties?.['Nombre_des_STEP_existantes'] > 0
-            ? `<b>Nombre des STEP existantes :</b> ${feature.properties['Nombre_des_STEP_existantes']}<br>`
+            ? `Nombre des STEP existantes :<b> ${feature.properties['Nombre_des_STEP_existantes']} </b><br>`
             : ''
           }
 `);

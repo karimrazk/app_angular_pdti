@@ -2804,30 +2804,30 @@
       }
     },
     {
-          "type": "Feature",
-          "properties": {
-            "Cercle/Pachalik": "Bouizakarne",
-            "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
-            "Commune": "Ifrane Atlas Saghir",
-            "Douar_Fr_Quartier_Fr": "Frat",
-            "Douar_Ar_Quartier_Ar": "???? ????",
-            "Type_douar_Quartier": "Douar",
-            "Latitude / X": 29.24068679,
-            "Longitude / Y": -9.452643446,
-            "SRM_oui_non": "non",
-            "Commune_oui_non": "non",
-            "Association_oui_non": "oui",
-            "Individuelle_oui_non": "non"
-          },
-          "bbox": [
-            -9.452643445999999727, 29.240686790000001594, -9.452643445999999727,
-            29.240686790000001594
-          ],
-          "geometry": {
-            "type": "Point",
-            "coordinates": [-9.452643445999999727, 29.240686790000001594]
-          }
-        },
+      "type": "Feature",
+      "properties": {
+        "Cercle/Pachalik": "Bouizakarne",
+        "Pachalik/Ca�dat": "Ifrane Atlas Saghir",
+        "Commune": "Ifrane Atlas Saghir",
+        "Douar_Fr_Quartier_Fr": "Frat",
+        "Douar_Ar_Quartier_Ar": "???? ????",
+        "Type_douar_Quartier": "Douar",
+        "Latitude / X": 29.24068679,
+        "Longitude / Y": -9.452643446,
+        "SRM_oui_non": "non",
+        "Commune_oui_non": "non",
+        "Association_oui_non": "oui",
+        "Individuelle_oui_non": "non"
+      },
+      "bbox": [
+        -9.452643445999999727, 29.240686790000001594, -9.452643445999999727,
+        29.240686790000001594
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.452643445999999727, 29.240686790000001594]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -3148,7 +3148,7 @@
       ],
       "geometry": {
         "type": "Point",
-        "coordinates": [-9.736398351, 28.806244100000000685]
+        "coordinates": [-9.736398351, 28.806244]
       }
     },
     {
@@ -3920,7 +3920,7 @@
       ],
       "geometry": {
         "type": "Point",
-        "coordinates": [-9.830376832000000675, 28.983603630000001061]
+        "coordinates": [-9.830376832013662636, 28.983603634434931706]
       }
     },
     {
@@ -4169,7 +4169,7 @@
       ],
       "geometry": {
         "type": "Point",
-        "coordinates": [-10.638103570000000175, 28.898896170000000438]
+        "coordinates": [-10.38781630000000078, 29.117535369999998807]
       }
     },
     {
@@ -4194,7 +4194,7 @@
       ],
       "geometry": {
         "type": "Point",
-        "coordinates": [-10.38781630000000078, 29.117535369999998807]
+        "coordinates": [-10.638103570000000175, 28.898896170000000438]
       }
     },
     {
@@ -4243,7 +4243,7 @@
       ],
       "geometry": {
         "type": "Point",
-        "coordinates": [-10.397559369999999745, 29.019688250000001517]
+        "coordinates": [-10.506971310000000841, 28.85147707000000139]
       }
     },
     {
@@ -4268,7 +4268,7 @@
       ],
       "geometry": {
         "type": "Point",
-        "coordinates": [-10.506971310000000841, 28.85147707000000139]
+        "coordinates": [-10.513239499999999182, 28.875238580000001321]
       }
     },
     {
@@ -4293,7 +4293,7 @@
       ],
       "geometry": {
         "type": "Point",
-        "coordinates": [-10.513239499999999182, 28.875238580000001321]
+        "coordinates": [-10.521205459999999121, 28.8606865]
       }
     },
     {
