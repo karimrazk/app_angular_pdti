@@ -71,7 +71,10 @@ export class SanteComponent implements AfterViewInit, OnChanges {
     "CSU2": "#66BB6A",   // vert clair
     "CSR1": "#ff0000",   // bleu foncé
     "CSR2": "#d64a4a",   // bleu clair
-    "Dispensaire": "#5356f0",   // jaune/or
+    "Dispensaire": "#0307fd",   // jaune/or
+    "CHU": "#f2ff00",
+    "CHR": "#ff00ff",
+    "HP": "#00ddff",
     "Autre": "#9E9E9E"
   };
 
@@ -396,6 +399,9 @@ export class SanteComponent implements AfterViewInit, OnChanges {
     if (props?.CSU2) return "CSU2";
     if (props?.CSR1) return "CSR1";
     if (props?.CSR2) return "CSR2";
+    if (props?.CHR) return "CHR";
+    if (props?.HP) return "HP";
+    if (props?.CHU) return "CHU";
     if (props?.Dispensaire) return "Dispensaire";
     return "Autre";
   }
@@ -411,6 +417,7 @@ export class SanteComponent implements AfterViewInit, OnChanges {
     const sante = this.SANTE_DATA.features.filter((f: any) =>
       this.normalize(f.properties?.Commune) === this.normalize(communeName)
     );
+
 
 
     this.santeLayer && this.santeGroup.removeLayer(this.santeLayer);
@@ -440,14 +447,12 @@ export class SanteComponent implements AfterViewInit, OnChanges {
     <div style="font-size:13px"> 🏥 <br>
       <b>Type :</b> ${this.getSanteType(properties)}<br>
       <b>Commune :</b> ${properties?.Commune || '-'}<br>
-      <b>Douar :</b> ${properties?.douar || '-'}<br>
-
-
+      <b>Adresse / douar :</b> ${properties?.douar || '-'}<br>
     </div>
   `);
         /*
-        
-        
+
+
               <b>👨‍⚕️ Médecins :</b> ${properties?.Medecins ?? 0}<br>
               <b>👨‍⚕️ Population / Médecins local :</b> ${properties?.pop_medcinslocal ?? 0}<br>
               <b>👨‍⚕️ Population / Médecins régional :</b> ${properties?.pop_medcinsregio ?? 0}<br>
@@ -457,10 +462,10 @@ export class SanteComponent implements AfterViewInit, OnChanges {
               <b>👩‍⚕️ Population / Infirmiers régional :</b> ${properties?.pop_infirmierregio ?? 0}<br>
               <b>👩‍⚕️ Population / Infirmiers national :</b> ${properties?.pop_infirmiernatio ?? 0}
               <hr>
-        
+
               <b>🚑 Ambulances (Délégation):</b> ${properties?.['Ambulances_delegation'] || 0}<br>
                <b>🚑 Ambulances (Commune):</b> ${properties?.['Ambulances_commune'] || 0}
-        
+
         */
 
 

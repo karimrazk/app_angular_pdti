@@ -1,0 +1,80 @@
+<div class="container-fluid ">
+  <div class=" py-2  ">
+
+
+
+    <div class="cardRight " *ngIf="dataIndicateurprovince||dataIndicateurRegion">
+      <div class="col-md-12 col-sm-12  ">
+        <div class="card borderstylecolor colorTransparont p-0 m-0">
+          <div class="card-header headercard">
+            <h6 class="mb-0">
+              Données spatiales et démographiques
+              <span class="fst-italic" style="font-size: 11px !important;">(RGPH 2024)</span>
+            </h6>
+          </div>
+          <ng-container [ngSwitch]="selected?.type">
+
+            <ng-container *ngSwitchCase="'Province'">
+
+              <div class="card-body p-0  m-1 ">
+                <div class="indicateurs-row cardLeft_overflow   " style="height: 500px; ">
+                  <div class="indicateur-item mt-1" *ngFor="let item of dataIndicateurprovince ">
+                    <div class="icon-box">
+                      <i *ngIf="item.icon" [class]="item.icon"></i>
+                    </div>
+                    <div class="text-box">
+                      <span class="label">{{ item.label }}</span>
+                      <span class="value">{{ item.value }}</span>
+                    </div>
+                  </div>
+
+                </div>
+                <div class="   mt-3 d-grid gap-2" *ngIf="selected.nomFr">
+                  <a class="btn btn-danger btn-lg btn-sm px-5 " [routerLink]="['/communes']">
+                    Voir Détails
+                  </a>
+                </div>
+              </div>
+            </ng-container>
+            <ng-container *ngSwitchCase="'Region'">
+
+              <div class="card-body p-0  m-1 cardLeft_overflow   " style="height: 500px; ">
+                <div class="indicateurs-row">
+                  <div class="indicateur-item mt-1 mx-1" *ngFor="let item of dataIndicateurRegion ">
+                    <div class="icon-box-region" *ngIf="item.icon">
+                      <i [class]="item.icon"></i>
+                    </div>
+                    <div class="text-box">
+                      <span class="label">{{ item.label }}</span>
+                      <span class="value">{{ item.value }}</span>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+            </ng-container>
+          </ng-container>
+          <ng-template #province>
+            <div class="card-body p-0  m-1 ">
+              <div class="indicateurs-row">
+                <div class="indicateur-item mt-1" *ngFor="let item of dataIndicateurprovince">
+                  <div class="icon-box-province">
+                    <i *ngIf="item.icon" [class]="item.icon"></i>
+                  </div>
+                  <div class="text-box">
+                    <span class="label">{{ item.label }}</span>
+                    <span class="value">{{ item.value }}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </ng-template>
+
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>

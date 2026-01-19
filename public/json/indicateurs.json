@@ -71,6 +71,11 @@
   ],
   "province": [
     {
+      "label": "Région",
+      "value": "Guelmim Oued Noun",
+      "icon": "fi fi-rr-world"
+    },
+    {
       "label": "Province",
       "value": "Guelmim",
       "icon": "bi bi-geo-alt-fill"
@@ -80,51 +85,87 @@
       "value": " CT. Guelmim",
       "icon": "bi bi-geo-alt-fill"
     },
-    {
-      "label": "Superficie (km²)",
-      "value": 10783,
-      "icon": "bi bi-arrows-fullscreen"
-    },
     { "label": "Communes", "value": 20, "icon": "fi fi-rr-apps" },
     {
       "label": "Population (2024)",
-      "value": 196267,
+      "value": "193 061",
       "icon": "bi bi-people-fill"
     },
     {
-      "label": "Densité (hab/km²)",
-      "value": 18.2,
+      "label": "Superficie ",
+      "value": "10 783 km²",
+      "icon": "bi bi-arrows-fullscreen"
+    },
+    {
+      "label": "Densité ",
+      "value": "18.2 hab/km²",
       "icon": "bi bi-person-bounding-box"
     },
     {
-      "label": "Population active de 15 ans et plus",
-      "value": 141462,
+      "label": "Ménages",
+      "value": "47 250",
+      "icon": "fi fi-br-home"
+    },
+    {
+      "label": "Population urbaine",
+      "value": "150 767",
+      "icon": "fi fi-ss-users-alt"
+    },
+    {
+      "label": "Population rural",
+      "value": "42 294",
+      "icon": "fi fi-ss-users-alt"
+    },
+    {
+      "label": "Taux d'accroissement de la population légale (2024)",
+      "value": "0,44 %",
       "icon": "bi bi-people-fill"
     },
     {
-      "label": "Taux d'activité des 15 ans et plus (%)",
-      "value": 37,
+      "label": "Population active de 15 ans et plus",
+      "value": "141 462",
       "icon": "bi bi-people-fill"
     },
+
     {
       "label": "Population inactive de 15 ans et plus",
-      "value": 89157,
-      "icon": "bi bi-people-fill"
+      "value": "89 157",
+      "icon": "fi fi-rr-chart-histogram"
     },
     {
-      "label": "Taux de chômage (%)",
-      "value": 31.7,
-      "icon": "bi bi-people-fill"
+      "label": "Taux de chômage",
+      "value": "31.7 %",
+      "icon": "fi fi-rr-analyse-alt"
     },
     {
-      "label": "Taux d'activité des 15 ans et plus (%)",
-      "value": 37,
-      "icon": "bi bi-people-fill"
+      "label": "Taux d’emploi",
+      "value": "24.5 %",
+      "icon": "fi fi-rr-analyse-alt"
     },
     {
-      "label": "Femmes %",
-      "value": 51.1,
-      "icon": "bi bi-people-fill"
+      "label": "Taux de pauvreté multidimentionnelle",
+      "value": "3.6 %",
+      "icon": "fi fi-rr-chart-histogram"
+    },
+    {
+      "label": "Femmes ",
+      "value": "51.1 %",
+      "icon": "fi fi-ss-woman-head"
+    },
+    {
+      "label": "Taux de scolarisation (primaire)",
+      "value": "99,77 %",
+      "icon": "fi fi-rr-analyse-alt"
+    },
+    {
+      "label": "Taux d'analphabétisme des 10 ans et plus",
+      "value": "24 %",
+      "icon": "fi fi-rr-analyse-alt"
+    },
+    {
+      "label": "Taux de vulnérabilité  (%)",
+      "value": "3.6 %",
+      "icon": "fi fi-rr-chart-histogram"
     }
   ],
   "Guelmim": {
@@ -189,7 +230,7 @@
     "eau": {
       "general": [
         {
-          "label": "Taux d'accéès à l'eau potable %",
+          "label": "Taux d'accés à l'eau potable %",
           "value": 98,
           "icon": "bi bi-water"
         },
@@ -215,7 +256,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des step pour la réutilisation des eaux usées"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Optimisation des STEP pour la réutilisation des eaux usées."
       }
     },
     "sante": {
@@ -250,7 +291,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer l’accès aux soins de santé de proximité pour la population.\n-Renforcer la capacité du Centre Hospitalier Régional en modernisant ses infrastructures.\n-équipements et services, afin d'améliorer la qualité des soins.\n-Renforcer la capacité de transport médical d’urgence -Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n-Fournir une structure adaptée pour la conservation temporaire des corps (morgue) dans le respect\n-des normes sanitaires et religieuses."
+        "value": "-Améliorer l’accès aux soins de santé de proximité pour la population.\n-Renforcer la capacité du Centre Hospitalier Régional en modernisant ses infrastructures.\n-équipements et services, afin d'améliorer la qualité des soins.\n-Renforcer la capacité de transport médical d’urgence •\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé..\n-Fournir une structure adaptée pour la conservation temporaire des corps (morgue) dans le respect\n-des normes sanitaires et religieuses."
       }
     },
     "manu": {
@@ -293,7 +334,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\t Aménagement des 11  places publiques.\n•\tAménagement ou création d’espaces verts et jardins publics. \n•\tInstallation des douze postes de transformation de 450 KVA. \n•\tAménagement de routes sur un linéaire de 62Km de RNC.\n•\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 130 Km, devenue vétuste.\n•\tIntervention au niveau de 03 zones vulnérables exposées aux risques d’inondation.\n•\tTravaux d’aménagement de trottoirs.\n•\tAménagement de parcs de stationnement.\n•\tTravaux de ravalement des façades."
+        "value": "•\t Aménagement des 11  places publiques.\n•\tAménagement ou création d’espaces verts et jardins publics. \n•\tInstallation des 12 postes de transformation de 450 KVA. \n•\tAménagement des routes non classés.\n•\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 130 Km, devenue vétuste.\n•\tIntervention au niveau de 03 zones vulnérables exposées aux risques d’inondation.\n•\tTravaux d’aménagement de trottoirs.\n•\tAménagement de parcs de stationnement.\n•\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -338,7 +379,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n•\tL'accès au financement surtout pour les TPME.\n•\t La disponibilité des infrastructures (Zone industrielle, ZAE,...).\n•\t La formation et l'adéquation des compétences avec les besoins du marché du travail.\n•\t La promotion de l’entrepreneuriat.\n•\t Valorisation des savoir-faire locaux.\n•\t Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n•\t •\tRenforcement de l'économie solidaire à travers les coopératives.."
       }
     }
   },
@@ -407,7 +448,7 @@
         }
       ],
       "ciblage": {
-        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Offrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n Renforcer le transport scolaire.\n Renforcer la prise en charge des enfants à besoins spécifiques."
+        "value": "•\t Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n •\tOffrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n •\t Renforcer le transport. scolaire.\n Renforcer la prise en charge des enfants à besoins spécifiques."
       }
     },
     "eau": {
@@ -439,7 +480,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des step pour la réutilisation des eaux usées"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Optimisation des STEP pour la réutilisation des eaux usées."
       }
     },
     "sante": {
@@ -458,7 +499,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Assurer le suivi sanitaire et la prévention des risques au niveau communal.\n-Mettre en place un service de contrôle et gestion des chiens errants pour la sécurité et la santé publique.\n-Offrir un espace fonctionnel pour le personnel sanitaire et les interventions sur le terrain.\n-Renforcement du suivi sanitaire et de la prévention des risques.\n- Amélioration des conditions de travail pour le personnel sanitaire.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale."
+        "value": "•\t -Assurer le suivi sanitaire et la prévention des risques au niveau communal.\n•\t Mettre en place un service de contrôle et gestion des chiens errants pour la sécurité et la santé publique.\n•\t Offrir un espace fonctionnel pour le personnel sanitaire et les interventions sur le terrain.\n•\t Renforcement du suivi sanitaire et de la prévention des risques.\n•\t Amélioration des conditions de travail pour le personnel sanitaire.\n•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé..\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n•\t Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale."
       }
     },
 
@@ -502,7 +543,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement des quatre places publiques. \n•\tAménagement ou création d’espaces verts et jardins publics.\n•\tInstallation des trois postes de transformation de 450 KVA.\n•\tAménagement de routes sur un linéaire de 62km de RC, 41Km de RNC et 80Km de pistes.\n•\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n•\tIntervention au niveau de 08 zones vulnérables exposées aux risques d’inondation. \n•\tTravaux d’aménagement de trottoirs. \n•\tAménagement de parcs de stationnement. \n•\tTravaux de ravalement des façades. "
+        "value": "•\tAménagement des quatre places publiques. \n•\tAménagement ou création d’espaces verts et jardins publics.\n•\tInstallation des trois postes de transformation de 450 KVA.\n•\tAménagement des routes classées et routes non classées et des pistes.\n•\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n•\tIntervention au niveau de 08 zones vulnérables exposées aux risques d’inondation. \n•\tTravaux d’aménagement de trottoirs. \n•\tAménagement de parcs de stationnement. \n•\tTravaux de ravalement des façades. "
       },
       "actionPropose": {
         "value": ""
@@ -552,7 +593,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n•\t L'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     }
   },
@@ -636,7 +677,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement de 06 places publiques (06ha).\n •\tAménagement ou création d’espaces verts et jardins publics (50.000m²).\n •\tInstallation de 07 postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 56Km  RNC et 20Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 40 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs (449.200 m²).\n •\tAménagement de parcs de stationnement sur une superficie de 950.000m².\n •\tTravaux de ravalement des façades (81.000m²)."
+        "value": "•\tAménagement de 06 places publiques (06ha).\n •\tAménagement ou création d’espaces verts et jardins publics (50.000m²).\n •\tInstallation de 07 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 40 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs (449.200 m²).\n •\tAménagement de parcs de stationnement sur une superficie de 950.000m².\n •\tTravaux de ravalement des façades (81.000m²)."
       },
       "actionPropose": {
         "value": ""
@@ -676,7 +717,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
     "education": {
@@ -695,7 +736,7 @@
         }
       ],
       "ciblage": {
-        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Offrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n Renforcer le transport scolaire.\n Renforcer la prise en charge des enfants à besoins spécifiques."
+        "value": "•\t Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n •\tOffrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n •\t Renforcer le transport. scolaire.\n Renforcer la prise en charge des enfants à besoins spécifiques."
       }
     },
 
@@ -727,7 +768,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé de proximité pour les habitants."
+        "value": "-•\t Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé de proximité pour les habitants."
       }
     },
 
@@ -760,7 +801,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des step pour la réutilisation des eaux usées"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Optimisation des STEP pour la réutilisation des eaux usées."
       }
     }
   },
@@ -816,7 +857,7 @@
         }
       ],
       "ciblage": {
-        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport scolaire."
+        "value": "•\t Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n •\t Renforcer le transport. scolaire."
       }
     },
     "manu": {
@@ -859,7 +900,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement de 01 places publiques (01ha).\n •\tAménagement ou création d’espaces verts et jardins publics (20.000m²).\n •\tInstallation de 01 poste de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 46Km  RC ,16 km RNC et 11Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 10 Km, devenue vétuste.\n •\tIntervention au niveau des 06 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs (50.600 m²).\n •\tAménagement de parcs de stationnement sur une superficie de 14.000m².\n •\tTravaux de ravalement des façades (41.000m²)."
+        "value": "•\tAménagement d'une place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation d'un poste de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 10 Km, devenue vétuste.\n •\tIntervention au niveau des 06 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -899,7 +940,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
     "sante": {
@@ -918,7 +959,7 @@
         }
       ],
       "ciblage": {
-        "value": "- Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
+        "value": "- Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\t Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
       }
     },
 
@@ -951,7 +992,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des step pour la réutilisation des eaux usées"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Optimisation des STEP pour la réutilisation des eaux usées."
       }
     }
   },
@@ -1012,7 +1053,7 @@
         }
       ],
       "ciblage": {
-        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport scolaire.\n Création d’un internat au lycée qualifiant d’Aferket."
+        "value": "•\t Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n •\t Renforcer le transport scolaire.\n Création d’un internat au lycée qualifiant d’Aferket."
       }
     },
     "manu": {
@@ -1051,7 +1092,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\t Aménagement de 01 place publique (01ha).\n •\t Aménagement ou création d’espaces verts et jardins publics (20.000m²).\n •\t Installation de 01 poste de transformation de 450 KVA.\n •\t Aménagement de routes sur un linéaire de 39Km de RC de 12km de RNC et 13Km de pistes.\n •\t Intervention au niveau de 01 zones vulnérables exposées aux risques d’inondation.\n •\t Travaux d’aménagement de trottoirs (21.960m²).\n •\t Aménagement de parcs de stationnement sur une superficie de 2.000m².\n •\t Travaux de ravalement des façades (14.000m²)."
+        "value": "•\t Aménagement d'une place publique.\n •\t Aménagement ou création d’espaces verts et jardins publics.\n •\t Installation d'un poste de transformation de 450 KVA.\n •\t Aménagement des routes classées et routes non classées et des pistes.\n •\t Intervention au niveau de 01 zones vulnérables exposées aux risques d’inondation.\n •\t Travaux d’aménagement de trottoirs (21.960m²).\n •\t Aménagement de parcs de stationnement sur une superficie de 2.000m².\n •\t Travaux de ravalement des façades (14.000m²)."
       },
       "actionPropose": {
         "value": ""
@@ -1091,7 +1132,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
     "eau": {
@@ -1128,7 +1169,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Réalisation d'une STEP."
       }
     },
     "sante": {
@@ -1147,7 +1188,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Renforcer les services de santé maternelle et néonatale."
+        "value": "•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Renforcer les services de santé maternelle et néonatale."
       }
     }
   },
@@ -1199,7 +1240,7 @@
         }
       ],
       "ciblage": {
-        "value": "Renforcer le transport scolaire."
+        "value": "•\t Renforcer le transport. scolaire."
       }
     },
     "manu": {
@@ -1238,7 +1279,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\t Aménagement de 01 place publique.\n •\t Aménagement ou création d’espaces verts et jardins publics.\n •\t Installation de 02 postes de transformation de 450 KVA. \n •\t Aménagement des routes et des pistes.\n •\t Réhabilitation et extension du réseau d’assainissement liquide d’existant sur 02 Km, devenue vétuste.\n •\t Travaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\t Travaux de ravalement des façades."
+        "value": "•\t Aménagement d'une place publique.\n •\t Aménagement ou création d’espaces verts et jardins publics.\n •\t Installation de 02 postes de transformation de 450 KVA. \n •\t Aménagement des routes classées et routes non classées et des pistes.\n •\t Réhabilitation et extension du réseau d’assainissement liquide d’existant sur 02 Km, devenue vétuste.\n •\t Travaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\t Travaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -1283,7 +1324,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
     "eau": {
@@ -1315,7 +1356,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Réalisation d'une STEP."
       }
     },
 
@@ -1331,7 +1372,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
+        "value": "•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\t Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
       }
     }
   },
@@ -1415,7 +1456,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement de 01 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 01 poste de transformation de 450 KVA.\n •\tAménagement des routes et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 16 Km, devenue vétuste. \n •\tIntervention au niveau des 06 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "•\tAménagement de 01 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 01 poste de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 16 Km, devenue vétuste. \n •\tIntervention au niveau des 06 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -1460,7 +1501,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
     "education": {
@@ -1475,7 +1516,7 @@
         }
       ],
       "ciblage": {
-        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport scolaire."
+        "value": "•\t Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n •\t Renforcer le transport. scolaire."
       }
     },
 
@@ -1491,7 +1532,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale."
+        "value": "•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\t Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale."
       }
     },
     "eau": {
@@ -1523,7 +1564,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Réalisation d'une STEP."
       }
     }
   },
@@ -1607,7 +1648,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement de 03 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 04 postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 17Km  RC ,49 km RNC et 61Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 30 Km, devenue vétuste.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "•\tAménagement de 03 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 04 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et des pistes (RNC).\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 30 Km, devenue vétuste.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -1652,7 +1693,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
     "education": {
@@ -1671,7 +1712,7 @@
         }
       ],
       "ciblage": {
-        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Offrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n Renforcer le transport scolaire."
+        "value": "•\t Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n •\tOffrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n •\t Renforcer le transport. scolaire."
       }
     },
 
@@ -1691,7 +1732,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Renforcer les services de santé maternelle et néonatale."
+        "value": "•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Renforcer les services de santé maternelle et néonatale."
       }
     },
     "eau": {
@@ -1728,7 +1769,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Réalisation d'une STEP."
       }
     }
   },
@@ -1808,7 +1849,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement de 02 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 02 postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 45Km de RC , 60km de RNC et 30Km de pistes.\n •\tIntervention au niveau de 06 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "•\tAménagement de 02 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 02 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tIntervention au niveau de 06 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -1848,7 +1889,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
 
@@ -1873,7 +1914,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+        "value": "•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
       }
     },
     "eau": {
@@ -1910,7 +1951,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Réalisation d'une STEP."
       }
     }
   },
@@ -1994,7 +2035,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement des quatre places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des trois postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 19Km de RNC et 29Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "•\tAménagement de 4 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 3 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -2034,7 +2075,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
 
@@ -2050,7 +2091,7 @@
         }
       ],
       "ciblage": {
-        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport"
+        "value": "•\t Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n •\t•\t Renforcer le transport."
       }
     },
     "sante": {
@@ -2065,7 +2106,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+        "value": "•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
       }
     },
     "eau": {
@@ -2097,7 +2138,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Optimisation des STEP pour la réutilisation des eaux usées."
       }
     }
   },
@@ -2154,7 +2195,7 @@
         }
       ],
       "ciblage": {
-        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport"
+        "value": "•\t Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n •\t Renforcer le transport."
       }
     },
 
@@ -2174,7 +2215,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Assurer le suivi sanitaire et la prévention des risques au niveau communal.\n-Mettre en place un service de contrôle et gestion des chiens errants pour la sécurité et la santé publique.\n-Offrir un espace fonctionnel pour le personnel sanitaire et les interventions sur le terrain.\n-Renforcement du suivi sanitaire et de la prévention des risques.\n-Amélioration des conditions de travail pour le personnel sanitaire et vétérinaire.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+        "value": "-•\t Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n•\t -Assurer le suivi sanitaire et la prévention des risques au niveau communal.\n•\t Mettre en place un service de contrôle et gestion des chiens errants pour la sécurité et la santé publique.\n•\t Offrir un espace fonctionnel pour le personnel sanitaire et les interventions sur le terrain.\n•\t Renforcement du suivi sanitaire et de la prévention des risques.\n-Amélioration des conditions de travail pour le personnel sanitaire et vétérinaire.\n•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé..\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
       }
     },
     "eau": {
@@ -2206,7 +2247,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Optimisation des STEP pour la réutilisation des eaux usées."
       }
     },
     "manu": {
@@ -2249,7 +2290,7 @@
         }
       ],
       "ciblage": {
-        "value": "\n •\tAménagement des six  places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des six postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 6km de RC, 50Km de RNC et 46Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 35 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.Aménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "\n •\tAménagement de 6 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 6 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 35 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.Aménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -2294,7 +2335,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     }
   },
@@ -2383,7 +2424,7 @@
         }
       ],
       "ciblage": {
-        "value": "Aménagement de 01 place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de poste de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 16km de RC, 07Km de RNC et 05Km de pistes.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\t Travaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "Aménagement d'une place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation d'un poste de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\t Travaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -2418,7 +2459,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
 
@@ -2446,7 +2487,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+        "value": "•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
       }
     },
     "eau": {
@@ -2478,7 +2519,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Réalisation d'une STEP."
       }
     }
   },
@@ -2535,7 +2576,7 @@
         }
       ],
       "ciblage": {
-        "value": "Offrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n Renforcer le transport"
+        "value": "\n•\tOffrir un espace structuré favorisant l’éveil, le développement personnel et la créativité des enfants et des jeunes et encourageant la pratique d’activités culturelles, artistiques et éducatives.\n •\t Renforcer le transport."
       }
     },
     "manu": {
@@ -2578,7 +2619,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement des 02 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des trois postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 15km de RC, 07Km de RNC et 50Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 15 Km, devenue vétuste.\n •\tIntervention au niveau de 08 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "•\tAménagement de 2 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 3 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 15 Km, devenue vétuste.\n •\tIntervention au niveau de 08 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -2613,7 +2654,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
 
@@ -2641,7 +2682,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
+        "value": "•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\t Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
       }
     },
     "eau": {
@@ -2678,7 +2719,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Optimisation des STEP pour la réutilisation des eaux usées."
       }
     }
   },
@@ -2767,7 +2808,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement de 01 place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de deux postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 06km de RNC et 06Km de pistes.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "•\tAménagement d'une place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 2 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tIntervention au niveau de 02 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -2807,7 +2848,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
     "sante": {
@@ -2826,7 +2867,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+        "value": "•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
       }
     },
     "eau": {
@@ -2863,7 +2904,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Réalisation d'une STEP."
       }
     }
   },
@@ -2959,7 +3000,7 @@
         }
       ],
       "ciblage": {
-        "value": "\n •\tAménagement de 01 place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des 02 postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 23Km de RC de 26km de RNC et 21Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "\n •\tAménagement d'une place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 02 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -2994,7 +3035,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       },
       "actionPropose": {
         "value": ""
@@ -3016,7 +3057,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
+        "value": "•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\t Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle."
       }
     },
     "eau": {
@@ -3048,7 +3089,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Optimisation des STEP pour la réutilisation des eaux usées."
       }
     }
   },
@@ -3100,7 +3141,7 @@
         }
       ],
       "ciblage": {
-        "value": "Renforcer le transport"
+        "value": "•\t Renforcer le transport."
       }
     },
     "manu": {
@@ -3143,7 +3184,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement des 02 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des deux postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 03km de RC, 12Km de RNC et 11Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "•\tAménagement de 02 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 2 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 25 Km, devenue vétuste.\n •\tIntervention au niveau de 12 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -3178,7 +3219,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       },
       "actionPropose": {
         "value": ""
@@ -3209,7 +3250,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+        "value": "•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
       }
     },
     "eau": {
@@ -3241,7 +3282,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP."
       }
     }
   },
@@ -3294,7 +3335,7 @@
         }
       ],
       "ciblage": {
-        "value": "Renforcer le transport"
+        "value": "•\t Renforcer le transport."
       }
     },
     "manu": {
@@ -3333,7 +3374,7 @@
         }
       ],
       "ciblage": {
-        "value": "Aménagement de 01 place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des deux postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 20km de RC, 28Km de RNC et 18Km de pistes.\n •\tIntervention au niveau de 18 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "Aménagement d'une place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 2 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tIntervention au niveau de 18 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -3368,7 +3409,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       },
       "actionPropose": {
         "value": ""
@@ -3394,7 +3435,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+        "value": "•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
       }
     },
     "eau": {
@@ -3431,7 +3472,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP."
       }
     }
   },
@@ -3523,7 +3564,7 @@
         }
       ],
       "ciblage": {
-        "value": "\n •\tAménagement de 01 place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 01 poste de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 18Km de RC et 35Km de pistes.\n •\tIntervention au niveau de 09 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "\n •\tAménagement d'une place publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation d'un poste de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tIntervention au niveau de 09 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -3568,7 +3609,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       }
     },
     "sante": {
@@ -3583,7 +3624,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+        "value": "•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
       }
     },
     "eau": {
@@ -3620,7 +3661,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Réalisation d'une STEP"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Réalisation d'une STEP."
       }
     }
   },
@@ -3677,7 +3718,7 @@
         }
       ],
       "ciblage": {
-        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport"
+        "value": "•\t Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n •\t Renforcer le transport."
       }
     },
     "manu": {
@@ -3720,7 +3761,7 @@
         }
       ],
       "ciblage": {
-        "value": "•\tAménagement des trois places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des trois postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 30km de RC, 15Km de RNC et 05Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 20 Km, devenue vétuste.\n •\tIntervention au niveau de 03 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "•\tAménagement de 3 places publiques.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation de 3 postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 20 Km, devenue vétuste.\n •\tIntervention au niveau de 03 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -3760,7 +3801,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       },
       "actionPropose": {
         "value": ""
@@ -3795,7 +3836,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Optimisation des STEP pour la réutilisation des eaux usées."
       }
     },
     "sante": {
@@ -3810,7 +3851,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Assurer le suivi sanitaire et la prévention des risques au niveau communal.\n-Mettre en place un service de contrôle et gestion des chiens errants pour la sécurité et la santé publique.\n-Offrir un espace fonctionnel pour le personnel sanitaire et les interventions sur le terrain.\n-Amélioration des conditions de travail pour le personnel sanitaire.\n-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n-Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Renforcer les services de santé maternelle et néonatale. "
+        "value": "•\t -Assurer le suivi sanitaire et la prévention des risques au niveau communal.\n•\t Mettre en place un service de contrôle et gestion des chiens errants pour la sécurité et la santé publique.\n•\t Offrir un espace fonctionnel pour le personnel sanitaire et les interventions sur le terrain.\n-Amélioration des conditions de travail pour le personnel sanitaire.\n•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population.\n•\t Améliorer l'accès à la prise en charge des patients nécessitant des soins de rééducation fonctionnelle.\n-Améliorer l’accès aux soins de santé primaires pour la population locale.\n-Renforcer les services de santé maternelle et néonatale. "
       }
     }
   },
@@ -3894,7 +3935,7 @@
         }
       ],
       "ciblage": {
-        "value": "Aménagement des 03 places publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des trois postes de transformation de 450 KVA.\n •\tAménagement de routes sur un linéaire de 15km de RC, 10Km de RNC et 15Km de pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 30 Km, devenue vétuste.\n •\tIntervention au niveau de 08 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
+        "value": "Aménagement des 03 places publique.\n •\tAménagement ou création d’espaces verts et jardins publics.\n •\tInstallation des trois postes de transformation de 450 KVA.\n •\tAménagement des routes classées et routes non classées et des pistes.\n •\tRéhabilitation et extension du réseau d’assainissement liquide d’existant sur 30 Km, devenue vétuste.\n •\tIntervention au niveau de 08 zones vulnérables exposées aux risques d’inondation.\n •\tTravaux d’aménagement de trottoirs.\n •\tAménagement de parcs de stationnement.\n •\tTravaux de ravalement des façades."
       },
       "actionPropose": {
         "value": ""
@@ -3939,7 +3980,7 @@
         }
       ],
       "ciblage": {
-        "value": "La résolution de la problématique du foncier,\n L'accès au financement surtout pour les PME,\n La disponibilité des infrastructures (Zone industrielle, ZAE,...),\n La formation et l'adéquation des compétences avec les besoins du marché du travail,\n La promotion de l’entrepreneuriat,\n Valorisation des savoir-faire locaux,\n Généralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses,\n Renforcement de l'économie solidaire à travers les coopératives"
+        "value": "•\tLa résolution de la problématique du foncier.\n •\tL'accès au financement surtout pour les TPME.\n •\tLa disponibilité des infrastructures (Zone industrielle, ZAE,...).\n •\tLa formation et l'adéquation des compétences avec les besoins du marché du travail.\n •\tLa promotion de l’entrepreneuriat.\n •\tValorisation des savoir-faire locaux.\n •\tGénéralisation des emplois locaux et durables, notamment dans les zones rurales, oisiennes et montagneuses.\n •\tRenforcement de l'économie solidaire à travers les coopératives."
       },
       "actionPropose": {
         "value": ""
@@ -3961,7 +4002,7 @@
         }
       ],
       "ciblage": {
-        "value": "Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n Renforcer le transport.\n Création d’un lycée qualifiant."
+        "value": "•\t Promouvoir le sport en offrant aux jeunes un espace de pratique sportive de base sécurisé et accessible.\n •\t Renforcer le transport..\n Création d’un lycée qualifiant."
       }
     },
 
@@ -3977,7 +4018,7 @@
         }
       ],
       "ciblage": {
-        "value": "-Améliorer les conditions de vie et assurer la stabilité du personnel de la Santé\n-Renforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
+        "value": "•\tAméliorer les conditions de vie et assurer la stabilité du personnel de la Santé.\n•\tRenforcer la capacité de transport médical d’urgence et améliorer l’accès rapide aux soins de santé pour la population."
       }
     },
     "eau": {
@@ -4009,7 +4050,7 @@
         }
       ],
       "ciblage": {
-        "value": "1-Réhabilitation du réseau AEP vétuste\n 2-Extension du réseau AEP\n  3-Optimisation des STEP pour la réutilisation des eaux usées"
+        "value": "•\tRéhabilitation du réseau AEP vétuste.\n •\t Extension du réseau AEP.\n  •\t Optimisation des STEP pour la réutilisation des eaux usées."
       }
     }
   }

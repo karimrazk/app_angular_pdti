@@ -167,8 +167,8 @@ export class EauComponent implements AfterViewInit, OnChanges {
       'Douars ': this.douarsGroup,
       'Sources d’eau potable': this.waterGroup,
       'Gestion eau potable': this.gestionGroup,
-      'système d\'assainissement des foyers': this.systemedassainissementdesfoyersGroup,
-      'système d\'adduction AEP des foyers': this.systemedadductionAEPdesfoyersGroup,
+      'Système d\'assainissement des foyers': this.systemedassainissementdesfoyersGroup,
+      'Système d\'adduction AEP des foyers': this.systemedadductionAEPdesfoyersGroup,
 
     }, { collapsed: false }).addTo(this.map);
 
@@ -217,14 +217,8 @@ export class EauComponent implements AfterViewInit, OnChanges {
           color: '#00820b'
         }
       ]
-
     // legendSante.addTo(this.map);
   }
-
-
-
-
-
 
   /* ================= UTILS ================= */
   normalize(v: any) {
@@ -519,12 +513,8 @@ export class EauComponent implements AfterViewInit, OnChanges {
   }
 
   async showCommuneWithsystemedassainissementdesfoyers(communeName: string) {
-    console.log("ttttttttttttttttttttttttttttttttttt")
+
     this.systemedadductionAEPdesfoyers_DATA ??= await this.fetchJSON('geojson/eau1/systemedadductionAEPdesfoyers1.geojson');
-    console.log(
-      'systemedadductionAEPdesfoyers_DATA =',
-      JSON.stringify(this.systemedadductionAEPdesfoyers_DATA, null, 2)
-    );
     this.systemedassainissementdesfoyers_DATA ??= await this.fetchJSON('geojson/eau1/systemedassainissementdesfoyers1.geojson');
 
     const systeme_dadductionAEPdesfoyers = this.systemedadductionAEPdesfoyers_DATA.features.filter((f: any) =>

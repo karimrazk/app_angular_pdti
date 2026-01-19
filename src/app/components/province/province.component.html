@@ -5,6 +5,9 @@
   <!-- BOUTONS SUR LA CARTE -->
   <div class="positionbuttons">
     <div class="d-flex w-100 gap-2">
+      <button class="btn  flex-fill border  shadow-lg" style="background-color: #009688; color:white;"
+        data-bs-toggle="modal" data-bs-target="#IndicateursModal" (click)="getDataIndicateur()">Indicateurs
+        démographiques et territoriaux</button>
       <button class="btn btn-light flex-fill border border-warning shadow-lg" data-bs-toggle="modal"
         data-bs-target="#EmploiModal" (click)="getDataIndicateurCiblageProvince('EMPLOI')">EMPLOI</button>
       <button class="btn btn-light flex-fill border border-warning shadow-lg" data-bs-toggle="modal"
@@ -17,12 +20,114 @@
         data-bs-target="#MANTModal" (click)="getDataIndicateurCiblageProvince('MANT')">
         MISE A NIVEAU TERRITORIALE
       </button>
+      <!--button class="btn btn-primary flex-fill border border-warning shadow-lg" [routerLink]="['/communes']">
+        Communes
+      </--button-->
     </div>
   </div>
 </div>
+<div class="modal fade fs-5" id="IndicateursModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Indicateurs
+          démographiques et territoriaux – Province</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body bg-light">
+        <div class="col-md-12 col-sm-12  ">
+          <div class="indicateurs-row">
+            <div class="indicateur-item mt-1" *ngFor="let item of dataIndicateurprovince">
+              <div class="icon-box-province">
+                <i *ngIf="item.icon" [class]="item.icon"></i>
+              </div>
+              <div class="text-box">
+                <span class="label">{{ item.label }}</span>
+                <span class="value">{{ item.value }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer p-1 pe-2">
+        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!--
+<div class="modal fade" id="IndicateursModal2" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-xl">
+    <div class="modal-content indicator-modal">
+
+      <!-- HEADER -- >
+      <div class="modal-header">
+        <h5 class="modal-title">
+          📊 Indicateurs territoriaux – Province
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <!--Région-- >
+      <div class="modal-body">
+        <div class="indicateurs-row ">
+
+          <div class="indicateur-item " *ngFor="let item of dataIndicateurRegion"
+            [ngStyle]="{ background: !item.icon ? 'rgb(208 6 6 / 28%)': null }">
+
+            <div *ngIf="item.icon" class="icon-box-region">
+              <i [class]="item.icon"></i>
+            </div>
+
+            <div class="text-box">
+              <span class="label">{{ item.label }}</span>
+              <span class="value">{{ item.value }}</span>
+            </div>
+
+          </div>
+        </div>
 
 
-<div class="modal fade" id="EmploiModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      </div>
+      <hr>
+      <!-- Province -- >
+      <div class="modal-body">
+
+        <div class="indicateurs-row">
+          <div class="indicateur-item" *ngFor="let item of dataIndicateurprovince">
+            <!-- ICON -- >
+            <div class="icon-box-province">
+              <i *ngIf="item.icon" [class]="item.icon"></i>
+            </div>
+
+            <!-- TEXT -- >
+            <div class="text-box">
+              <span class="label">{{ item.label }}</span>
+              <span class="value">
+                {{ item.value }}
+                <small *ngIf="item.unit" class="unit">
+                  {{ item.unit }}
+                </small>
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FOOTER -- >
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+          Fermer
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+-->
+
+<div class="modal fade fs-5" id="EmploiModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
   <div class="modal-dialog modal-dialog-scrollable modal-xl">
     <div class="modal-content">
       <div class="modal-header">
@@ -41,10 +146,12 @@
               </div>
 
               <div class="card-body">
-                <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
-                  <li class="list-group-item" style="white-space: pre-line">
 
-                    {{dataIndicateursCiblageProv.Indicateur}}
+                <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
+                  <li class="list-group-item fs-6" style="white-space: pre-line">
+                    <span class="fw-medium"> {{dataIndicateursCiblageProv.Indicateur}}</span>
+                    <hr>
+                    {{dataIndicateursCiblageProv.Etatdeslieux}}
                   </li>
                 </ul>
               </div>
@@ -61,7 +168,7 @@
 
               <div class="card-body">
                 <ul class="list-group list-group-flush ciblage-list" *ngIf="dataIndicateursCiblageProv">
-                  <li class="list-group-item" style="white-space: pre-line">
+                  <li class="list-group-item fs-6" style="white-space: pre-line">
 
                     {{dataIndicateursCiblageProv.Ciblage}}
                   </li>
@@ -80,7 +187,7 @@
   </div>
 </div>
 
-<div class="modal fade" id="EDUCATIONModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+<div class="modal fade fs-5" id="EDUCATIONModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
   <div class="modal-dialog   modal-dialog-scrollable modal-xl">
     <div class="modal-content">
       <div class="modal-header ">
@@ -100,8 +207,10 @@
 
               <div class="card-body">
                 <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
-                  <li class="list-group-item" style="white-space: pre-line">
-                    {{dataIndicateursCiblageProv.Indicateur}}
+                  <li class="list-group-item fs-6" style="white-space: pre-line">
+                    <span class="fw-medium"> {{dataIndicateursCiblageProv.Indicateur}}</span>
+                    <hr>
+                    {{dataIndicateursCiblageProv.Etatdeslieux}}
                   </li>
                 </ul>
               </div>
@@ -118,7 +227,7 @@
 
               <div class="card-body">
                 <ul class="list-group list-group-flush ciblage-list" *ngIf="dataIndicateursCiblageProv">
-                  <li class="list-group-item" style="white-space: pre-line">
+                  <li class="list-group-item fs-6" style="white-space: pre-line">
                     {{dataIndicateursCiblageProv.Ciblage}}
                   </li>
                 </ul>
@@ -136,7 +245,7 @@
   </div>
 </div>
 
-<div class="modal fade" id="SANTEModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+<div class="modal fade fs-5" id="SANTEModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
   <div class="modal-dialog   modal-dialog-scrollable modal-xl">
     <div class="modal-content">
       <div class="modal-header">
@@ -156,8 +265,10 @@
 
               <div class="card-body">
                 <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
-                  <li class="list-group-item" style="white-space: pre-line">
-                    {{dataIndicateursCiblageProv.Indicateur}}
+                  <li class="list-group-item fs-6" style="white-space: pre-line">
+                    <span class="fw-medium"> {{dataIndicateursCiblageProv.Indicateur}}</span>
+                    <hr>
+                    {{dataIndicateursCiblageProv.Etatdeslieux}}
                   </li>
                 </ul>
               </div>
@@ -172,9 +283,9 @@
                 <h6 class="mb-0 fw-bold">Ciblage</h6>
               </div>
 
-              <div class="card-body">
+              <div class="card-body ">
                 <ul class="list-group list-group-flush ciblage-list" *ngIf="dataIndicateursCiblageProv">
-                  <li class="list-group-item" style="white-space: pre-line">
+                  <li class="list-group-item fs-6" style="white-space: pre-line">
                     {{dataIndicateursCiblageProv.Ciblage}}
                   </li>
                 </ul>
@@ -192,7 +303,7 @@
   </div>
 </div>
 
-<div class="modal fade" id="EAUModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+<div class="modal fade fs-5" id="EAUModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
   <div class="modal-dialog   modal-dialog-scrollable modal-xl">
     <div class="modal-content">
       <div class="modal-header">
@@ -212,8 +323,10 @@
 
               <div class="card-body">
                 <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
-                  <li class="list-group-item" style="white-space: pre-line">
-                    {{dataIndicateursCiblageProv.Indicateur}}
+                  <li class="list-group-item fs-6" style="white-space: pre-line">
+                    <span class="fw-medium"> {{dataIndicateursCiblageProv.Indicateur}}</span>
+                    <hr>
+                    {{dataIndicateursCiblageProv.Etatdeslieux}}
                   </li>
                 </ul>
               </div>
@@ -230,7 +343,7 @@
 
               <div class="card-body">
                 <ul class="list-group list-group-flush ciblage-list" *ngIf="dataIndicateursCiblageProv">
-                  <li class="list-group-item" style="white-space: pre-line">
+                  <li class="list-group-item fs-6" style="white-space: pre-line">
                     {{dataIndicateursCiblageProv.Ciblage}}
                   </li>
                 </ul>
@@ -248,7 +361,7 @@
   </div>
 </div>
 
-<div class="modal fade" id="MANTModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+<div class="modal fade fs-5" id="MANTModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
   <div class="modal-dialog   modal-dialog-scrollable modal-xl">
     <div class="modal-content">
       <div class="modal-header">
@@ -268,8 +381,9 @@
 
               <div class="card-body">
                 <ul class="list-group list-group-flush indicator-list" *ngIf="dataIndicateursCiblageProv">
-                  <li class="list-group-item" style="white-space: pre-line">
-                    {{dataIndicateursCiblageProv.Indicateur}}
+                  <li class="list-group-item fs-6" style="white-space: pre-line;  ">
+
+                    {{dataIndicateursCiblageProv.Etatdeslieux}}
                   </li>
                 </ul>
               </div>
@@ -286,7 +400,7 @@
 
               <div class="card-body">
                 <ul class="list-group list-group-flush ciblage-list" *ngIf="dataIndicateursCiblageProv">
-                  <li class="list-group-item" style="white-space: pre-line">
+                  <li class="list-group-item fs-6" style="white-space: pre-line">
                     {{dataIndicateursCiblageProv.Ciblage}}
                   </li>
                 </ul>

@@ -42,10 +42,12 @@ export class DataServiceService {
   }
   getDataIndicateurCiblageProvince(): Observable<Record<string, {
     Indicateur: string;
+    Etatdeslieux: string;
     Ciblage: string;
   }>> {
     return this.http.get<Record<string, {
       Indicateur: string;
+      Etatdeslieux: string;
       Ciblage: string;
     }>>('json/IndicateurCiblageProvince.json');
   }

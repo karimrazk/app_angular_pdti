@@ -13,6 +13,7 @@ import * as L from 'leaflet';
 import * as GeoJSON from 'geojson';
 import { CommonModule } from '@angular/common';
 import { DataServiceService } from '../../services/data-service.service';
+import { Router, RouterLink } from "@angular/router";
 
 
 
@@ -50,6 +51,10 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
   DOUARS_DATA: any;
   icon: any;
 
+  dataIndicateurprovince: any = null;
+  dataIndicateurRegion: any = null;
+
+
   etabLegend: any;
   showLegend = true
   showLegendDouars = true
@@ -57,6 +62,7 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
 
   dataIndicateursCiblageProv!: {
     Indicateur: string | null;
+    Etatdeslieux: string | null;
     Ciblage: string | null;
   };
   secteurSelected: any
@@ -69,7 +75,9 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
       fillColor: '#dfdfdfc8',
       fillOpacity: 0.6
     },
-    hover: { weight: 2 },
+    hover: {
+      weight: 2,
+    },
     select: {
       color: '#00ff00',
       weight: 2,
@@ -102,7 +110,7 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
     requestAnimationFrame(() => {
       setTimeout(() => {
         this.initMap();
-        console.log("initmap")
+
         //this.loadCommunes();
         this.loadProvinces();
         //this.loadOnlyCommune(this.commune);
@@ -119,8 +127,11 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
 
     requestAnimationFrame(() => {
       setTimeout(() => {
+        if (this.map) {
+          this.map.remove(); // ✅ TRÈS IMPORTANT
+        }
         this.initMap();
-        console.log("initmap")
+
         //this.loadCommunes();
         this.loadProvinces();
         //this.loadOnlyCommune(this.commune);
@@ -133,7 +144,7 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
       }, 300);
     });
   }
-  constructor(private dataService: DataServiceService) {
+  constructor(private dataService: DataServiceService, private router: Router) {
   }
 
   ngOnChanges(changes: SimpleChanges): void {
@@ -158,11 +169,39 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
     });
   }
 
+
+  //import data indicateur province
+  getDataIndicateurProvince() {
+    return this.dataService.getDataIndicateurprovince().subscribe({
+      next: data => {
+        this.dataIndicateurprovince = data;
+      },
+      error: err => console.log("erreur getDataIndicateurprovince ", err)
+    });
+  }
+
+  // import data indicateur region
+  getDataIndicateurRegion() {
+    return this.dataService.getDataIndicateurRegion().subscribe({
+      next: data => {
+        this.dataIndicateurRegion = data;
+
+      },
+      error: err => console.log("erreur dataIndicateurRegion ", err)
+    });
+  }
+
+  getDataIndicateur() {
+    this.getDataIndicateurRegion();
+
+    this.getDataIndicateurProvince()
+  }
   /* ================= MAP ================= */
   initMap() {
     this.map = L.map(this.mapEl.nativeElement, {
       zoomControl: false, maxZoom: 8, minZoom: 7
     }).fitBounds([[27.853446850416578, -10.075024883810658], [29.347395162958822, -8.312120474470477]]);
+
 
     L.tileLayer(
       'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
@@ -199,7 +238,7 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
     */
   }
   getDataIndicateurCiblageProvince(secteur: string) {
-    console.log('Secteur:', secteur);
+
     this.secteurSelected = secteur
     this.dataService.getDataIndicateurCiblageProvince().subscribe({
       next: (data) => {
@@ -207,11 +246,10 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
 
         this.dataIndicateursCiblageProv = {
           Indicateur: secteurData?.Indicateur ?? null,
+          Etatdeslieux: secteurData?.Etatdeslieux ?? null,
           Ciblage: secteurData?.Ciblage ?? null
         };
 
-        // ✅ ici seulement
-        console.log("==== " + this.dataIndicateursCiblageProv.Indicateur);
       },
       error: err =>
         console.error('Erreur getDataIndicateurCiblageProvince', err)
@@ -332,7 +370,7 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
             })
           });
           this.icon = L.icon({
-            iconUrl: 'epingle1.png',
+            iconUrl: 'epingle2.png',
             iconSize: [40, 40],
             iconAnchor: [80, 26], // pointe en bas
           });
@@ -360,6 +398,9 @@ export class ProvinceComponent implements OnInit, AfterViewInit, OnChanges {
               layer.setStyle(
                 isTarget ? this.provinceSpecialStyle : this.styles.normal
               );
+            },
+            click: () => {
+              this.router.navigate(['/communes']);
             }
           });
         }

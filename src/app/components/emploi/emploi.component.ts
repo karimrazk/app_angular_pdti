@@ -72,11 +72,12 @@ export class EmploiComponent implements AfterViewInit, OnChanges {
       fillOpacity: 0.9
     }
   };
-  constructor() {
 
+  constructor() {
   }
+
   ngAfterViewInit(): void {
-    console.log('ngAfterViewInit')
+
     requestAnimationFrame(() => {
       setTimeout(() => {
         this.initMap();
@@ -312,7 +313,7 @@ export class EmploiComponent implements AfterViewInit, OnChanges {
 
 
     this.DOUARS_DATA ??= await this.fetchJSON('geojson/Douars_PGuelmim.geojson');
-    console.log('DATA DOUARS :    ' + this.DOUARS_DATA)
+
     const douar = this.DOUARS_DATA.features.filter((f: any) =>
       this.normalize(f.properties?.douar_commune) === this.normalize(communeName)
     );
@@ -356,14 +357,13 @@ export class EmploiComponent implements AfterViewInit, OnChanges {
     this.douarsGroup.addLayer(this.douarsLayer);
   }
   async showCommuneWithSante(communeName: string) {
-    console.log('Commune demandée:', communeName);
+
     this.SANTE_DATA ??= await this.fetchJSON('geojson/Sante.geojson');
-    console.log('Exemple feature santé:', this.SANTE_DATA.features[0]);
-    console.log('Exemple feature santé:', this.SANTE_DATA.features[0]);
+
     const sante = this.SANTE_DATA.features.filter((f: any) =>
       this.normalize(f.properties?.Commune) === this.normalize(communeName)
     );
-    console.log(' santé:', this.SANTE_DATA.features[0]);
+
 
     this.santeLayer && this.santeGroup.removeLayer(this.santeLayer);
     this.douarIcon = L.icon({

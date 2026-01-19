@@ -91,7 +91,7 @@ export class IndicateursTableComponent implements OnInit, AfterViewInit {
       .get<Indicateur[]>(this.URL)
       .subscribe(data => {
         this.dataSource.data = data;
-        console.log(this.dataSource.data)
+
 
         this.communes = [...new Set(data.map(d => d.commune))];
         this.axes = [...new Set(data.map(d => d.axe))];

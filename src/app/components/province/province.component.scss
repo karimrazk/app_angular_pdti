@@ -132,7 +132,10 @@
   white-space: nowrap !important;
   pointer-events: none !important;
 
-  text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff,
+  text-shadow:
+    -1px -1px 0 #fff,
+    1px -1px 0 #fff,
+    -1px 1px 0 #fff,
     1px 1px 0 #fff;
 }
 .colorTransparont {
@@ -187,4 +190,211 @@
 /* Icônes Bootstrap */
 .bi {
   vertical-align: middle;
+}
+
+//indicateur demoghraphiques
+
+/* Horizontal row */
+.indicateurs-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 3px;
+}
+
+/* Item */
+.indicateur-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 8px;
+  border-radius: 10px;
+  background: #f8f9fb;
+  transition: all 0.2s ease;
+}
+
+.indicateur-item:hover {
+  background: #eef4ff;
+  transform: translateY(-2px);
+}
+
+/* Icon Province */
+.icon-box-province {
+  width: 38px;
+  height: 38px;
+  background: rgba(190, 100, 4, 0.279);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box-province i {
+  font-size: 18px;
+  color: rgb(190, 100, 4);
+  padding: 10px;
+}
+
+/* Text */
+.text-box {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+
+.text-box .value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #212529;
+}
+
+.text-box .label {
+  font-size: 14px;
+  color: #252b30;
+}
+
+/* =======================
+   VARIABLES
+======================= */
+:root {
+  --primary: rgb(190, 100, 4);
+  --primary-soft: rgb(0, 6, 115);
+  --card-bg: #ffffff;
+  --card-hover: #f3f6ff;
+  --text-main: #004f9d;
+  --text-muted: #6c757d;
+  --border-radius: 14px;
+}
+
+/* =======================
+   MODAL
+======================= */
+.indicator-modal {
+  border-radius: 18px;
+  border: none;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+  border-bottom: 1px solid #eee;
+}
+
+.modal-title {
+  font-weight: 500;
+}
+
+.modal-body {
+  background: #f8f9fb;
+  padding: 18px;
+}
+
+.modal-footer {
+  padding: 8px 16px;
+}
+
+/* =======================
+   GRID
+======================= */
+.indicateurs-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+/* =======================
+   CARD
+======================= */
+.indicateur-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+
+  background: linear-gradient(135deg, lavender, #ffffff);
+  border-radius: var(--border-radius);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.25s ease;
+  border-left: 4;
+}
+
+.indicateur-item:hover {
+  //background: var(--card-hover);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+/* =======================
+   ICON
+======================= */
+.icon-box-province {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  background: #009688;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box-province i {
+  font-size: 18px;
+  color: #fff;
+}
+
+/* =======================
+   TEXT
+======================= */
+.text-box {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.text-box .label {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.text-box .value {
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.text-box .unit {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-left: 4px;
+}
+
+/* =======================
+   MODAL ANIMATION
+======================= */
+.modal.fade .modal-dialog {
+  transform: scale(0.96);
+  transition: transform 0.25s ease;
+}
+
+.modal.show .modal-dialog {
+  transform: scale(1);
+}
+
+/* =======================
+   MOBILE
+======================= */
+@media (max-width: 576px) {
+  .indicateur-item {
+    padding: 12px;
+  }
+
+  .text-box .value {
+    font-size: 16px;
+  }
+}
+hr {
+  margin: 10px !important;
+}
+
+.card-body {
+  text-align: justify;
 }
